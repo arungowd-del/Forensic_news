@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T04:53:24.376917+00:00",
+  "updated": "2026-11-29T14:50:25.683033+00:00",
   "country": "India",
   "collection": "Indian Forensic Research",
   "window_days": 30,
@@ -55,22 +55,32 @@
       "country": "India"
     },
     {
-      "title": "Genetic diversity and phylogenetic analysis of 24 autosomal STR loci in the Santhal population of Bihar, India",
-      "journal": "International Journal of Legal Medicine",
-      "published": "2026-11-14",
-      "authors": "Brajesh Kumar, Amitabh Biswas, Shivani Dixit, Shivkant Sharma, Rajendra V. E. Chilukuri, Vikash Sharma, Pankaj Shrivastava",
-      "url": "https://doi.org/10.1007/s00414-026-04068-6",
-      "doi": "10.1007/s00414-026-04068-6",
-      "source": "Crossref",
-      "country": "India"
-    },
-    {
       "title": "Association of body mass index with morphology of various organs in autopsy-proven sudden natural death cases: an autopsy-based study from Southern India",
       "journal": "Egyptian Journal of Forensic Sciences",
       "published": "2026-11-19",
       "authors": "Vishal Rangsa Marak, Pavanchand Shetty, B Suresh Kumar Shetty, Jagadish Rao Padubidri, Mayur Sudhir Balbudhe, Deepa Adiga S A, Prateek Rastogi",
       "url": "https://doi.org/10.1186/s41935-026-00597-8",
       "doi": "10.1186/s41935-026-00597-8",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Autopsy Findings in Pressure over Neck Deaths: A Cross-Sectional Autopsy Study from Western India",
+      "journal": "",
+      "published": "2026-11-04",
+      "authors": "HARDIK UPADHYAY, DEVKISHAN AHIR, CHANDRESH TAILOR, JIGNESH PATEL, PRATIK PATEL",
+      "url": "https://doi.org/10.21203/rs.3.rs-11212935/v1",
+      "doi": "10.21203/rs.3.rs-11212935/v1",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Navigating ethical and medicolegal challenges in obstetrics and gynecology: A review of case studies and best practices in India",
+      "journal": "Indian Journal of Obstetrics and Gynecology Research",
+      "published": "2026-11-17",
+      "authors": "Shiva Shiva, Medha Rai, Singupuram Naimisha Priya, Manas Ranjan Sahu, Manoj Kumar Mohanty, Saubhagya Kumar Jena",
+      "url": "https://doi.org/10.18231/j.ijogr.10406.1791969736",
+      "doi": "10.18231/j.ijogr.10406.1791969736",
       "source": "Crossref",
       "country": "India"
     },
@@ -111,16 +121,6 @@
       "authors": "Sarasa Kumar Sahoo, Pinky Jena",
       "url": "https://doi.org/10.1016/j.jflm.2026.103301",
       "doi": "10.1016/j.jflm.2026.103301",
-      "source": "Crossref",
-      "country": "India"
-    },
-    {
-      "title": "Applicability of Snodgrass method for age estimation from thoracic osteophytes: A computed tomographic study in an Indian population",
-      "journal": "Legal Medicine",
-      "published": "2026-11-01",
-      "authors": "Kamsalem Guite, Tanuj Kanchan, Pawan Kumar Garg",
-      "url": "https://doi.org/10.1016/j.legalmed.2026.103040",
-      "doi": "10.1016/j.legalmed.2026.103040",
       "source": "Crossref",
       "country": "India"
     },
