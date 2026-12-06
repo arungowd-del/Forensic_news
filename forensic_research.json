@@ -1,14 +1,22 @@
 {
-  "updated": "2026-12-06T14:46:52.979876Z",
+  "updated": "2026-12-06T23:41:19.552452Z",
   "source": "PubMed",
   "items": [
     {
-      "title": "Multiclass screening and quantification of drugs and toxicants in whole blood using high-resolution multiple reaction monitoring and information-dependent acquisition under negative electrospray ionization.",
-      "authors": "Wu M, Hu K, Qiao Z, Zhao J, Zhao L",
+      "title": "Identification of 6-hydroxyflavone as a natural product-derived tryptophan hydroxylase 1 (Tph-1) inhibitory scaffold for osteoporosis-related drug discovery.",
+      "authors": "Ke RJ, Zhang ZG, Wang J, Meng XY, Liu HF",
       "published": "2026-12-06",
-      "journal": "Journal of chromatography. A",
-      "pmid": "43002981",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43002981/"
+      "journal": "Molecular diversity",
+      "pmid": "43144474",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144474/"
+    },
+    {
+      "title": "Rare earth element signatures in human scalp hair as geochemical fingerprints of residential region in Eastern China.",
+      "authors": "Ding Z, Zhu J, Qu R, Liu J, Wang D",
+      "published": "2026-12-06",
+      "journal": "Environmental geochemistry and health",
+      "pmid": "43144489",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144489/"
     },
     {
       "title": "Treasure Hunt: Finding the Right Antigen for Fungal Vaccine Development.",
@@ -19,6 +27,14 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43143100/"
     },
     {
+      "title": "Multiclass screening and quantification of drugs and toxicants in whole blood using high-resolution multiple reaction monitoring and information-dependent acquisition under negative electrospray ionization.",
+      "authors": "Wu M, Hu K, Qiao Z, Zhao J, Zhao L",
+      "published": "2026-12-06",
+      "journal": "Journal of chromatography. A",
+      "pmid": "43002981",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43002981/"
+    },
+    {
       "title": "Rapid ultrasound-assisted enzymatic hydrolysis coupled with LC-MS/MS for sensitive detection of tyrosine adducts in OPNAs-exposed plants.",
       "authors": "Mo H, Kong L, Xue J, Li Y, Yang Y",
       "published": "2026-12-06",
@@ -27,68 +43,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42933326/"
     },
     {
-      "title": "Fc gamma receptor IIa-dependent glycoprotein VI shedding and the association of soluble glycoprotein VI in suspected heparin-induced thrombocytopenia.",
-      "authors": "Lee CSM, Al-Tamimi M, Baker RI, Andrews RK, Cuker A",
-      "published": "2026-12-05",
-      "journal": "Journal of thrombosis and haemostasis : JTH",
-      "pmid": "43143307",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143307/"
-    },
-    {
-      "title": "Europium(III)-functionalized covalent organic frameworks as fluorescent switches toward ultrasensitive detection of oxytetracycline.",
-      "authors": "Ren X, Zhang W, Wang Y, Xu Y, Wang Y",
-      "published": "2026-12-05",
-      "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
-      "pmid": "42309028",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42309028/"
-    },
-    {
-      "title": "Gold-nanocube-based SERS sensor for accurate detection of Alzheimer's disease biomarkers: Aβ42 and MAO-B.",
-      "authors": "Wang C, Song X, Chen D, Su J, Wang Y",
-      "published": "2026-12-05",
-      "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
-      "pmid": "42259049",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42259049/"
-    },
-    {
-      "title": "A biomimetic nanoplatform for targeted co-delivery of ABT-199 and ATRA potentiates acute myeloid leukemia therapy via DNA damage response suppression.",
-      "authors": "He Z, Xu Y, Tian Z, Chen D, Dong Z",
-      "published": "2026-12-05",
-      "journal": "International journal of pharmaceutics",
-      "pmid": "42833361",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42833361/"
-    },
-    {
-      "title": "STR profile discordance in breast cancer FFPE tissues: comparative analysis with matched blood samples and implications for forensic identification.",
-      "authors": "Gupta N, Eeman M, Ghosh S, Desai C, Patel BC",
-      "published": "2026-12-05",
-      "journal": "International journal of legal medicine",
-      "pmid": "43139968",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139968/"
-    },
-    {
-      "title": "Mapping taxonomic shifts and metabolic dynamics: microbial bioindicators for forensic investigations.",
-      "authors": "Dash HR, Pradhan T, Das S",
-      "published": "2026-12-05",
-      "journal": "International journal of legal medicine",
-      "pmid": "43142450",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43142450/"
-    },
-    {
-      "title": "From hydrogen-bond networks to multilevel encryption: Full-color fluorescence and controllable RTP activation of arylboronic acids via solvent-mediated cocrystal engineering.",
-      "authors": "Di L, Yang C, Cao Q, Zhao M, Zhang Y",
-      "published": "2026-12-05",
-      "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
-      "pmid": "42235449",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42235449/"
-    },
-    {
-      "title": "Psychosocial vulnerability and inflammatory blood-based biomarkers in postpartum depression.",
-      "authors": "Libano-Rodrigues C, Aguilar E, Besa ME, González MD, Martí L",
-      "published": "2026-12-05",
-      "journal": "Brain, behavior, and immunity",
-      "pmid": "43143260",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143260/"
+      "title": "Comparing Forensic Medical Evaluations Across Regions with Differing Asylum Grant Rates: A Multi-Site Thematic Analysis of Forensic Medical Evaluations.",
+      "authors": "Goodall H, Chancellor J, Cohodes M, McKenzie K, Schneberk T",
+      "published": "2026-12-06",
+      "journal": "Journal of immigrant and minority health",
+      "pmid": "43144514",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144514/"
     },
     {
       "title": "Visualizing hydrogen sulfide dynamics in crop roots under heavy metal and salt stress using a selective fluorescent probe.",
@@ -99,6 +59,14 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42251772/"
     },
     {
+      "title": "Psychosocial vulnerability and inflammatory blood-based biomarkers in postpartum depression.",
+      "authors": "Libano-Rodrigues C, Aguilar E, Besa ME, González MD, Martí L",
+      "published": "2026-12-05",
+      "journal": "Brain, behavior, and immunity",
+      "pmid": "43143260",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143260/"
+    },
+    {
       "title": "Coenzyme Q10 attenuates melamine-induced nephrotoxicity in rats by modulating oxidative stress and p38 MAPK-related inflammatory responses.",
       "authors": "Mohamed SM, Rashad MM, Youssef H, Abdelrahman RE, Hashim AR",
       "published": "2026-12-05",
@@ -107,12 +75,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43139912/"
     },
     {
-      "title": "Engineering smart polymeric lipid nanoparticles for breast cancer: The convergence of AI and medical personalization to enhance efficacy and safety.",
-      "authors": "Sayed U, Azamova D, Abdulqader AF, Kadhim AA, Jamuna KV",
+      "title": "STR profile discordance in breast cancer FFPE tissues: comparative analysis with matched blood samples and implications for forensic identification.",
+      "authors": "Gupta N, Eeman M, Ghosh S, Desai C, Patel BC",
       "published": "2026-12-05",
-      "journal": "International journal of pharmaceutics",
-      "pmid": "42829010",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42829010/"
+      "journal": "International journal of legal medicine",
+      "pmid": "43139968",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139968/"
     },
     {
       "title": "Aetiological diagnosis of pneumonia: advances, limits and unresolved questions.",
@@ -123,20 +91,52 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43052180/"
     },
     {
-      "title": "Non-invasive urinary FTIR spectroscopy for early diagnosis and monitoring of diabetic nephropathy.",
-      "authors": "Ding J, Fang Z, Feng L, Li X, Shi J",
-      "published": "2026-12-05",
-      "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
-      "pmid": "42242141",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42242141/"
-    },
-    {
       "title": "Evaluation of the Suchey-Brooks method for age estimation using PMCT of the pubic symphysis in a contemporary Indian population.",
       "authors": "Gokul G, Kumar A, Gamangatti S, Raj KKV, Gupta SK",
       "published": "2026-12-05",
       "journal": "Medicine, science, and the law",
       "pmid": "43142205",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43142205/"
+    },
+    {
+      "title": "Europium(III)-functionalized covalent organic frameworks as fluorescent switches toward ultrasensitive detection of oxytetracycline.",
+      "authors": "Ren X, Zhang W, Wang Y, Xu Y, Wang Y",
+      "published": "2026-12-05",
+      "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
+      "pmid": "42309028",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42309028/"
+    },
+    {
+      "title": "Fc gamma receptor IIa-dependent glycoprotein VI shedding and the association of soluble glycoprotein VI in suspected heparin-induced thrombocytopenia.",
+      "authors": "Lee CSM, Al-Tamimi M, Baker RI, Andrews RK, Cuker A",
+      "published": "2026-12-05",
+      "journal": "Journal of thrombosis and haemostasis : JTH",
+      "pmid": "43143307",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143307/"
+    },
+    {
+      "title": "A biomimetic nanoplatform for targeted co-delivery of ABT-199 and ATRA potentiates acute myeloid leukemia therapy via DNA damage response suppression.",
+      "authors": "He Z, Xu Y, Tian Z, Chen D, Dong Z",
+      "published": "2026-12-05",
+      "journal": "International journal of pharmaceutics",
+      "pmid": "42833361",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42833361/"
+    },
+    {
+      "title": "Engineering smart polymeric lipid nanoparticles for breast cancer: The convergence of AI and medical personalization to enhance efficacy and safety.",
+      "authors": "Sayed U, Azamova D, Abdulqader AF, Kadhim AA, Jamuna KV",
+      "published": "2026-12-05",
+      "journal": "International journal of pharmaceutics",
+      "pmid": "42829010",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42829010/"
+    },
+    {
+      "title": "Gold-nanocube-based SERS sensor for accurate detection of Alzheimer's disease biomarkers: Aβ42 and MAO-B.",
+      "authors": "Wang C, Song X, Chen D, Su J, Wang Y",
+      "published": "2026-12-05",
+      "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
+      "pmid": "42259049",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42259049/"
     },
     {
       "title": "Glutamate regulates cGAS activity and antiviral type I interferon responses.",
@@ -147,60 +147,28 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43142631/"
     },
     {
-      "title": "Harm Criteria, Standards of Proof, and Decision Rules for Civil Commitment in Eight Jurisdictions.",
-      "authors": "Lee K, Balles JZ, Mokhber N",
-      "published": "2026-12-04",
-      "journal": "Behavioral sciences & the law",
-      "pmid": "43136163",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43136163/"
+      "title": "Non-invasive urinary FTIR spectroscopy for early diagnosis and monitoring of diabetic nephropathy.",
+      "authors": "Ding J, Fang Z, Feng L, Li X, Shi J",
+      "published": "2026-12-05",
+      "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
+      "pmid": "42242141",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42242141/"
     },
     {
-      "title": "Green-synthesized ZnO@DTZ Nanohybrid for Efficient Latent Fingerprint Development on Multiple Substrates.",
-      "authors": "Raza MJ, Neha, Pandey CM, Raza K",
-      "published": "2026-12-04",
-      "journal": "Applied biochemistry and biotechnology",
-      "pmid": "43137864",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43137864/"
+      "title": "From hydrogen-bond networks to multilevel encryption: Full-color fluorescence and controllable RTP activation of arylboronic acids via solvent-mediated cocrystal engineering.",
+      "authors": "Di L, Yang C, Cao Q, Zhao M, Zhang Y",
+      "published": "2026-12-05",
+      "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
+      "pmid": "42235449",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42235449/"
     },
     {
-      "title": "Coordination-Activated Molecular-to-Interface Transduction in Metalloporphyrinic COF/TiO(2) Nanotubes for Selective Nerve Agent Simulant Sensing.",
-      "authors": "Zhang Y, Zheng J, Cai Y, Zhao C, Ji W",
-      "published": "2026-12-04",
-      "journal": "Advanced materials (Deerfield Beach, Fla.)",
-      "pmid": "43139782",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139782/"
-    },
-    {
-      "title": "Using injury patterns to reconstruct impact posture for fatal falls into water: a comparative forensic case report.",
-      "authors": "Yatsushiro M, Kai K, Katsuyama M, Nakamae T, Miyamoto M",
-      "published": "2026-12-04",
-      "journal": "Forensic science, medicine, and pathology",
-      "pmid": "43137927",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43137927/"
-    },
-    {
-      "title": "Forensic and developmental characteristics of fatal pediatric burns: A 15-year retrospective study.",
-      "authors": "Erkman FT, Ateş BÖ, Dinçer B, İğde EN, Başarır M",
-      "published": "2026-12-04",
-      "journal": "Legal medicine (Tokyo, Japan)",
-      "pmid": "43143016",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143016/"
-    },
-    {
-      "title": "Imaging features and clinical outcomes of Chlamydia abortus pneumonia: a case series of three patients and literature review.",
-      "authors": "Zhou B, Cheng R, Zhang W, Liu J",
-      "published": "2026-12-04",
-      "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
-      "pmid": "43139200",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139200/"
-    },
-    {
-      "title": "Forensic utility, kinship inference, and population genetic structure of 57 autosomal InDels in the Inner Mongolia Han population.",
-      "authors": "Bai X, Tian L, Chen M, Cai M, Cui W",
-      "published": "2026-12-04",
+      "title": "Mapping taxonomic shifts and metabolic dynamics: microbial bioindicators for forensic investigations.",
+      "authors": "Dash HR, Pradhan T, Das S",
+      "published": "2026-12-05",
       "journal": "International journal of legal medicine",
-      "pmid": "43132876",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43132876/"
+      "pmid": "43142450",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142450/"
     },
     {
       "title": "The protective effects of nifuroxazide and famotidine in NSAIDs-induced gastric ulcer: The impact of ASC/NLRP3/IRF3/cleaved-caspase - 1, NF-κB, and STAT3 signals.",
@@ -211,20 +179,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43137826/"
     },
     {
-      "title": "Opportunities to Keep Frail Older Adults Safe in Their Home: A Closed-Loop Model Linking B4911, RAbbIT, CALM, and HOME.",
-      "authors": "Stefanacci RG",
+      "title": "Coordination-Activated Molecular-to-Interface Transduction in Metalloporphyrinic COF/TiO(2) Nanotubes for Selective Nerve Agent Simulant Sensing.",
+      "authors": "Zhang Y, Zheng J, Cai Y, Zhao C, Ji W",
       "published": "2026-12-04",
-      "journal": "Journal of the American Medical Directors Association",
-      "pmid": "43138732",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43138732/"
-    },
-    {
-      "title": "Hit identification and optimization in the era of AI/ML-powered drug discovery.",
-      "authors": "Kombo DC, Gkeka P, Davis BJ, Lainchbury MD, Wilt IK",
-      "published": "2026-12-04",
-      "journal": "Expert opinion on drug discovery",
-      "pmid": "43134081",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43134081/"
+      "journal": "Advanced materials (Deerfield Beach, Fla.)",
+      "pmid": "43139782",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139782/"
     },
     {
       "title": "Proceedings From Nonclinical Signals to Clinical Risk: Advancing Cardiovascular Safety Assessment.",
@@ -235,12 +195,52 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43136135/"
     },
     {
-      "title": "Angiopep-2-conjugated, SMCC-crosslinked phycocyanin nanoparticles promote scarless-like wound healing in mice via LRP1-targeted intracellular delivery.",
-      "authors": "Zhuo X, Yao J, Cheng S, Qiao L, Jiang Z",
+      "title": "Four ordered gut microbiome trophotypes recur across cohorts in predicted functional-contributor-richness space.",
+      "authors": "Mendoza M",
       "published": "2026-12-04",
-      "journal": "Nanomedicine : nanotechnology, biology, and medicine",
-      "pmid": "43139190",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139190/"
+      "journal": "mSystems",
+      "pmid": "43136544",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136544/"
+    },
+    {
+      "title": "Development of an Ethylenediaminetetraacetic Acid-Enhanced Deep Proteomic Profiling Method for Dried Blood Spots and its Application in Mouse Disease Models.",
+      "authors": "Nakajima D, Kanno T, Okuda Y, Mitsui H, Konno R",
+      "published": "2026-12-04",
+      "journal": "Analytical chemistry",
+      "pmid": "43137322",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137322/"
+    },
+    {
+      "title": "Near infrared nerve-specific fluorophores enable intraoperative cranial nerve identification and visualization.",
+      "authors": "Masillati AM, Greer WS, Montaño AR, Maher AM, Rizvi SZH",
+      "published": "2026-12-04",
+      "journal": "Nature biomedical engineering",
+      "pmid": "43139926",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139926/"
+    },
+    {
+      "title": "Sub-acute oral exposure to Acanthus montanus aqueous leaf extract is associated with sex-dependent responses in reproductive endocrine function and biochemical homeostasis in wistar rats.",
+      "authors": "Idu M, Ojoba PO, Nwawuba SU, Gabriel BO",
+      "published": "2026-12-04",
+      "journal": "Journal of ethnopharmacology",
+      "pmid": "43139083",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139083/"
+    },
+    {
+      "title": "Forensic and developmental characteristics of fatal pediatric burns: A 15-year retrospective study.",
+      "authors": "Erkman FT, Ateş BÖ, Dinçer B, İğde EN, Başarır M",
+      "published": "2026-12-04",
+      "journal": "Legal medicine (Tokyo, Japan)",
+      "pmid": "43143016",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143016/"
+    },
+    {
+      "title": "Forensic utility, kinship inference, and population genetic structure of 57 autosomal InDels in the Inner Mongolia Han population.",
+      "authors": "Bai X, Tian L, Chen M, Cai M, Cui W",
+      "published": "2026-12-04",
+      "journal": "International journal of legal medicine",
+      "pmid": "43132876",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132876/"
     }
   ]
 }
