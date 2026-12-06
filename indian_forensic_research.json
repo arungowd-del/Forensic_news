@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T23:40:25.845047+00:00",
+  "updated": "2026-12-06T05:07:43.992027+00:00",
   "country": "India",
   "collection": "Indian Forensic Research",
   "window_days": 30,
@@ -155,6 +155,16 @@
       "country": "India"
     },
     {
+      "title": "Navigating ethical and medicolegal challenges in obstetrics and gynecology: A review of case studies and best practices in India",
+      "journal": "Indian Journal of Obstetrics and Gynecology Research",
+      "published": "2026-11-17",
+      "authors": "Shiva Shiva, Medha Rai, Singupuram Naimisha Priya, Manas Ranjan Sahu, Manoj Kumar Mohanty, Saubhagya Kumar Jena",
+      "url": "https://doi.org/10.18231/j.ijogr.10406.1791969736",
+      "doi": "10.18231/j.ijogr.10406.1791969736",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
       "title": "Child Sexual Abuse under India’s POCSO Act: A Scoping Review of Clinical and Medico-legal Characteristics",
       "journal": "International Journal on Child Maltreatment: Research, Policy and Practice",
       "published": "2026-11-13",
@@ -171,16 +181,6 @@
       "authors": "Ashok Narayan, Ishita Manral, Pratush Singh, Rahul Manral, Prakamya Sud, Seema Patrikar, CS Makhani, Ravinder Sahdev",
       "url": "https://doi.org/10.1177/19253621261501401",
       "doi": "10.1177/19253621261501401",
-      "source": "Crossref",
-      "country": "India"
-    },
-    {
-      "title": "Perspectives of Medical Practitioners in India on Medicolegal Teleguidance by Forensic Medical Experts: A Mixed-Methods Approach",
-      "journal": "Cureus",
-      "published": "2026-11-05",
-      "authors": "Mukesh R, Amaravathi Uthayakumar, Ambika Prasad Patra, Gautam Roy, Kumaran M",
-      "url": "https://doi.org/10.7759/cureus.119177",
-      "doi": "10.7759/cureus.119177",
       "source": "Crossref",
       "country": "India"
     }
