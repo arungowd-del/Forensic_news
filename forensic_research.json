@@ -1,22 +1,102 @@
 {
-  "updated": "2026-12-09T02:57:46.086319Z",
+  "updated": "2026-12-09T19:31:51.302157Z",
   "source": "PubMed",
   "items": [
     {
-      "title": "Extended Hospitalization After Achieving Clinical Readiness for Discharge in Patients with Complicated Urinary Tract Infections Treated with Intravenous Carbapenems.",
-      "authors": "Koenig SP, Ellis JJ, Chang R, Boettner DR, Yu L",
-      "published": "2026-12-08",
-      "journal": "Infectious diseases and therapy",
-      "pmid": "43149902",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149902/"
+      "title": "Late-life trajectories of nighttime sleep and daytime napping duration in relation to neuropathologic findings at autopsy: the Honolulu-Asia Aging Study.",
+      "authors": "Huang T, Redline S, Ragab A, Launer LJ",
+      "published": "2026-12-09",
+      "journal": "Sleep",
+      "pmid": "43158607",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158607/"
     },
     {
-      "title": "Clinical Risk Factors for Suicide in Persons With Epilepsy: A Nationwide Population-Based Case-Control Study.",
-      "authors": "Melin S, Tomson T, Sveinsson O, Carlsson S, Andersson T",
+      "title": "Concentration-response relationships in analytically confirmed gamma-hydroxybutyrate poisoning: a multicentre emergency department cohort.",
+      "authors": "Greene SL, Hampton S, Koutsogiannis Z, White J, Abouchedid R",
+      "published": "2026-12-09",
+      "journal": "Clinical toxicology (Philadelphia, Pa.)",
+      "pmid": "43158614",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158614/"
+    },
+    {
+      "title": "ADHD medication use in individuals with schizophrenia-spectrum disorders and comorbid ADHD and substance use disorders: nationwide within-individual cohort study.",
+      "authors": "Corbeil O, Mustonen AJ, Luykx JJ, Correll CU, Cortese S",
+      "published": "2026-12-09",
+      "journal": "The British journal of psychiatry : the journal of mental science",
+      "pmid": "43157954",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157954/"
+    },
+    {
+      "title": "Understanding PD-L1 expression in the thyroid gland: From benign lesions to highly aggressive carcinomas.",
+      "authors": "Spiric S, Rancic B, Supic G, Karajovic J, Cerovic S",
+      "published": "2026-12-09",
+      "journal": "Histology and histopathology",
+      "pmid": "43156104",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156104/"
+    },
+    {
+      "title": "Postmortem cerebral CT angiography for localization of the bleeding source in hemorrhagic moyamoya disease: a forensic autopsy case report.",
+      "authors": "Inokuchi G, Kojima M, Chiba F, Yoshida M, Hoshioka Y",
+      "published": "2026-12-09",
+      "journal": "International journal of legal medicine",
+      "pmid": "43155287",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155287/"
+    },
+    {
+      "title": "Two-Stage Machine Learning-Assisted Multiplex Catecholamine Quantification in Artificial Urine on a Surface-Enhanced Raman Scattering Paper.",
+      "authors": "Liu X, Song J, Fan L, Su Z, Xie H",
+      "published": "2026-12-09",
+      "journal": "ACS applied materials & interfaces",
+      "pmid": "43074516",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43074516/"
+    },
+    {
+      "title": "Mixture Complexity Drives Species- and Tissue-Specific Toxicity of Psychiatric Pharmaceuticals in Earthworms.",
+      "authors": "Zhang C, Barron LP, Stürzenbaum SR",
+      "published": "2026-12-09",
+      "journal": "Environmental science & technology",
+      "pmid": "43156227",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156227/"
+    },
+    {
+      "title": "Creutzfeldt-Jakob disease associated with a T193I mutation: a case report.",
+      "authors": "Vachon E, Llano DA, Lewis M, Cohen M, Appleby B",
+      "published": "2026-12-09",
+      "journal": "Neurogenetics",
+      "pmid": "43155246",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155246/"
+    },
+    {
+      "title": "Association of LATE-NC With Neuropathologic Lesions and Cognitive Abilities: A Population-Based Autopsy Study.",
+      "authors": "Matos Silva C, Justo AFO, Ribeiro Paes V, Grinberg LT, Pasqualucci CA",
       "published": "2026-12-08",
       "journal": "Neurology",
-      "pmid": "43013790",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43013790/"
+      "pmid": "42987245",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42987245/"
+    },
+    {
+      "title": "Pesticide residues and dietary risk assessment in apricots imported to Egypt.",
+      "authors": "Malhat F, Abdeen A, Ibrahim SF, Eissa F",
+      "published": "2026-12-08",
+      "journal": "Regulatory toxicology and pharmacology : RTP",
+      "pmid": "43154453",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154453/"
+    },
+    {
+      "title": "Enhanced Electrolyte Atmospheric Liquid Discharge via Three-Dimensional Synergistic Effect for Trace Multielement Optical Emission Spectrometry.",
+      "authors": "Shen H, Xin YH, Xu JN, Yu YL, Liu S",
+      "published": "2026-12-08",
+      "journal": "Analytical chemistry",
+      "pmid": "43124928",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124928/"
+    },
+    {
+      "title": "Microglial STING signaling mediates chemotherapy-related cognitive impairment in oxaliplatin-treated mice.",
+      "authors": "Gao Y, Yang L, Wang P, Fang J, Wang W",
+      "published": "2026-12-08",
+      "journal": "The Journal of clinical investigation",
+      "pmid": "43153251",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153251/"
     },
     {
       "title": "Genome-wide CRISPRa screens identify modulators of CAR T survival across diverse tumor cytokine milieus.",
@@ -27,44 +107,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42927201/"
     },
     {
-      "title": "Evaluation of Submandibular Gland Biopsies With Real-Time Quaking-Induced Conversion in Clinical Parkinson Disease.",
-      "authors": "Jürgens-Wemheuer WM, Martens D, Nessis L, Kulas P, Pillong L",
+      "title": "Concentration-Dependent Performance Reversal of Functionalized Carbon Nanotube Flow Electrodes for Simultaneous Nitrogen and Phosphorus Removal by Flow-Electrode Capacitive Deionization.",
+      "authors": "Zhao J, Song Y, Zhou Z, Tang H, Bai X",
       "published": "2026-12-08",
-      "journal": "Neurology",
-      "pmid": "43013791",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43013791/"
-    },
-    {
-      "title": "Oxygen Vacancies in Metal-Based Catalysts for Advanced Oxidation Processes: From Defect States to Reaction Pathways.",
-      "authors": "Wu L, Pan Z, Zhao C, She Y, Lyu C",
-      "published": "2026-12-08",
-      "journal": "Environmental science & technology",
-      "pmid": "43070433",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43070433/"
-    },
-    {
-      "title": "Fatal toluene intoxication initially suspected as inhalational exposure: oral ingestion demonstrated by quantitative analysis of gastric contents.",
-      "authors": "Shintani-Ishida K, Minamiyama T, Kawamoto M, Bandou R, Miyazaki Y",
-      "published": "2026-12-08",
-      "journal": "Forensic toxicology",
-      "pmid": "43153051",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43153051/"
-    },
-    {
-      "title": "Imaging, tissue and the conditional role of endoscopy in minimally invasive postmortem diagnosis.",
-      "authors": "Standaert L, Gemini A, Rouani N, Lefesvre P, Vanlander A",
-      "published": "2026-12-08",
-      "journal": "Forensic science, medicine, and pathology",
-      "pmid": "43153066",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43153066/"
-    },
-    {
-      "title": "Enhanced Electrolyte Atmospheric Liquid Discharge via Three-Dimensional Synergistic Effect for Trace Multielement Optical Emission Spectrometry.",
-      "authors": "Shen H, Xin YH, Xu JN, Yu YL, Liu S",
-      "published": "2026-12-08",
-      "journal": "Analytical chemistry",
-      "pmid": "43124928",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43124928/"
+      "journal": "Langmuir : the ACS journal of surfaces and colloids",
+      "pmid": "43124680",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124680/"
     },
     {
       "title": "Protocol for evaluation, sampling, and fixation of key structures of the hearing apparatus in toothed whales.",
@@ -83,12 +131,68 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43084559/"
     },
     {
-      "title": "Association of LATE-NC With Neuropathologic Lesions and Cognitive Abilities: A Population-Based Autopsy Study.",
-      "authors": "Matos Silva C, Justo AFO, Ribeiro Paes V, Grinberg LT, Pasqualucci CA",
+      "title": "Evaluation of Submandibular Gland Biopsies With Real-Time Quaking-Induced Conversion in Clinical Parkinson Disease.",
+      "authors": "Jürgens-Wemheuer WM, Martens D, Nessis L, Kulas P, Pillong L",
       "published": "2026-12-08",
       "journal": "Neurology",
-      "pmid": "42987245",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42987245/"
+      "pmid": "43013791",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43013791/"
+    },
+    {
+      "title": "Imaging, tissue and the conditional role of endoscopy in minimally invasive postmortem diagnosis.",
+      "authors": "Standaert L, Gemini A, Rouani N, Lefesvre P, Vanlander A",
+      "published": "2026-12-08",
+      "journal": "Forensic science, medicine, and pathology",
+      "pmid": "43153066",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153066/"
+    },
+    {
+      "title": "The added value of post-mortem MRI in forensic imaging: filling in the missing pieces - a case series of five stabbing incidents.",
+      "authors": "Van de Voorde P, Gregoire CAS, Nobel JM, Christiaens AIC, Peters NHMG",
+      "published": "2026-12-08",
+      "journal": "International journal of legal medicine",
+      "pmid": "43149740",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149740/"
+    },
+    {
+      "title": "Microstructure- and physics-informed LGE synthesis for robust ischemic myocardial scar segmentation.",
+      "authors": "Margolis I, Wilzeck VC, Biondo A, Stoeck CT, Manka R",
+      "published": "2026-12-08",
+      "journal": "Journal of cardiovascular magnetic resonance : official journal of the Society for Cardiovascular Magnetic Resonance",
+      "pmid": "43154477",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154477/"
+    },
+    {
+      "title": "AAV gene therapy improves motor function and neuropathology in a vanishing white matter mouse model.",
+      "authors": "Revers IM, Böck D, Bomhof ASJ, Plug BC, Schreurs RH",
+      "published": "2026-12-08",
+      "journal": "Molecular therapy : the journal of the American Society of Gene Therapy",
+      "pmid": "43155990",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155990/"
+    },
+    {
+      "title": "Characteristics of perimortem screwdriver punctures using a pig model.",
+      "authors": "Lottering TL, Meyer A, Myburgh J, Brits D",
+      "published": "2026-12-08",
+      "journal": "International journal of legal medicine",
+      "pmid": "43149741",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149741/"
+    },
+    {
+      "title": "Primary cilia in motor neuron diseases: amyotrophic lateral sclerosis and spinal muscular atrophy.",
+      "authors": "Corti S, Ottoboni L, Magni G, Rizzo F, Sironi F",
+      "published": "2026-12-08",
+      "journal": "Brain : a journal of neurology",
+      "pmid": "43150867",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150867/"
+    },
+    {
+      "title": "Oxygen Vacancies in Metal-Based Catalysts for Advanced Oxidation Processes: From Defect States to Reaction Pathways.",
+      "authors": "Wu L, Pan Z, Zhao C, She Y, Lyu C",
+      "published": "2026-12-08",
+      "journal": "Environmental science & technology",
+      "pmid": "43070433",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43070433/"
     },
     {
       "title": "From Bench to Production Line: Systematic Development and Industrial Translation of Electrochemical Antibiotic Detection Methods Guided by Analytical Quality by Design (AQbD).",
@@ -107,38 +211,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43124467/"
     },
     {
-      "title": "Microglial STING signaling mediates chemotherapy-related cognitive impairment in oxaliplatin-treated mice.",
-      "authors": "Gao Y, Yang L, Wang P, Fang J, Wang W",
-      "published": "2026-12-08",
-      "journal": "The Journal of clinical investigation",
-      "pmid": "43153251",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43153251/"
-    },
-    {
-      "title": "Concentration-Dependent Performance Reversal of Functionalized Carbon Nanotube Flow Electrodes for Simultaneous Nitrogen and Phosphorus Removal by Flow-Electrode Capacitive Deionization.",
-      "authors": "Zhao J, Song Y, Zhou Z, Tang H, Bai X",
-      "published": "2026-12-08",
-      "journal": "Langmuir : the ACS journal of surfaces and colloids",
-      "pmid": "43124680",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43124680/"
-    },
-    {
-      "title": "Primary cilia in motor neuron diseases: amyotrophic lateral sclerosis and spinal muscular atrophy.",
-      "authors": "Corti S, Ottoboni L, Magni G, Rizzo F, Sironi F",
-      "published": "2026-12-08",
-      "journal": "Brain : a journal of neurology",
-      "pmid": "43150867",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43150867/"
-    },
-    {
-      "title": "Characteristics of perimortem screwdriver punctures using a pig model.",
-      "authors": "Lottering TL, Meyer A, Myburgh J, Brits D",
-      "published": "2026-12-08",
-      "journal": "International journal of legal medicine",
-      "pmid": "43149741",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149741/"
-    },
-    {
       "title": "Protocol for fiber photometry imaging of astrocyte calcium dynamics in freely moving mice during fear conditioning.",
       "authors": "Wang KY, Derrien PA, Siemonsmeier G, Charlet A",
       "published": "2026-12-08",
@@ -147,100 +219,28 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43153391/"
     },
     {
-      "title": "The added value of post-mortem MRI in forensic imaging: filling in the missing pieces - a case series of five stabbing incidents.",
-      "authors": "Van de Voorde P, Gregoire CAS, Nobel JM, Christiaens AIC, Peters NHMG",
+      "title": "Extended Hospitalization After Achieving Clinical Readiness for Discharge in Patients with Complicated Urinary Tract Infections Treated with Intravenous Carbapenems.",
+      "authors": "Koenig SP, Ellis JJ, Chang R, Boettner DR, Yu L",
       "published": "2026-12-08",
-      "journal": "International journal of legal medicine",
-      "pmid": "43149740",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149740/"
+      "journal": "Infectious diseases and therapy",
+      "pmid": "43149902",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149902/"
     },
     {
-      "title": "Postmortem analysis of feline bone marrow composition.",
-      "authors": "Stern AW, Wilson-Frank C",
+      "title": "Medicolegal claims, their associated risk factors and professional impact among vascular surgeons.",
+      "authors": "Morales-Palma A, Prato JA, Marine M, Moreno JP, Vargas JF",
       "published": "2026-12-08",
-      "journal": "Journal of veterinary diagnostic investigation : official publication of the American Association of Veterinary Laboratory Diagnosticians, Inc",
-      "pmid": "43152362",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43152362/"
+      "journal": "Annals of vascular surgery",
+      "pmid": "43154277",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154277/"
     },
     {
-      "title": "Neuropathological correlates of age and sex differences in 18F-flortaucipir PET.",
-      "authors": "Coomans EM, Smith R, Pawlik D, Oliveira Hauer K, Palmqvist S",
+      "title": "Forensic Medical Evaluations in Obstetrics and Gynecology.",
+      "authors": "Shetty N, Truong SQ, Molina RL",
       "published": "2026-12-08",
-      "journal": "Brain : a journal of neurology",
-      "pmid": "42010343",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42010343/"
-    },
-    {
-      "title": "Genomic hallmarks of parasexual reproduction in three hybrid groups of the human pathogen Cryptococcus neoformans.",
-      "authors": "Anand R, Ma Q, Tamayo D, Paul G, Helmstetter N",
-      "published": "2026-12-08",
-      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
-      "pmid": "43117818",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43117818/"
-    },
-    {
-      "title": "The ferroptosis-neuroinflammation feedback loop in traumatic brain injury: mechanisms and therapeutic implications.",
-      "authors": "Fang Y, Xu X",
-      "published": "2026-12-07",
-      "journal": "Neuroscience",
-      "pmid": "42874955",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42874955/"
-    },
-    {
-      "title": "Comparative analysis of suicide trends and patterns in northern and southern Tunisia: a five-year autopsy-based study.",
-      "authors": "Nouma Y, Harzallah H, Hamdani M, Mlouki I, Ben Khelil M",
-      "published": "2026-12-07",
-      "journal": "Journal of public health (Oxford, England)",
-      "pmid": "42878123",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42878123/"
-    },
-    {
-      "title": "Toward an Integrated Digital Platform for Attention-Deficit/Hyperactivity Disorder Care: Strategic Priorities for a Multistakeholder Ecosystem.",
-      "authors": "Price A, Elwick H, Bryant EF, Gudka R, French B",
-      "published": "2026-12-07",
-      "journal": "JMIR mental health",
-      "pmid": "43148041",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43148041/"
-    },
-    {
-      "title": "An Open-Source Program to Analyze Muscle Sympathetic Nerve Activity and Sympathetic Transduction to Blood Pressure at Rest and During Various Stressors.",
-      "authors": "Anselmo MF, Lee EJ, Bigalke JA, Carter JR, Osborn JW",
-      "published": "2026-12-07",
-      "journal": "American journal of physiology. Heart and circulatory physiology",
-      "pmid": "43147693",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43147693/"
-    },
-    {
-      "title": "Neurotechnologies for closed-loop cortical visual neuroprostheses.",
-      "authors": "Soo L, Wang F, Raducanu BC, Schreurs P, Hahn N",
-      "published": "2026-12-07",
-      "journal": "Journal of neural engineering",
-      "pmid": "43148190",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43148190/"
-    },
-    {
-      "title": "Rapid metabolism of the immuno-PET radioligand [(68)Ga]Ga-NOTA-GZP upon in vivo administration in mice.",
-      "authors": "Kancherla S, Kranz M, Ekaney TK, Hellevik T, Haug BE",
-      "published": "2026-12-07",
-      "journal": "EJNMMI radiopharmacy and chemistry",
-      "pmid": "43147482",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43147482/"
-    },
-    {
-      "title": "Emerging systemic treatment strategies for advanced chordoma.",
-      "authors": "Zuluaga-García JP, Roundtree IA, Sierra-Delgado MA, Temel Y, Coté GM",
-      "published": "2026-12-07",
-      "journal": "Journal of neuro-oncology",
-      "pmid": "43147450",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43147450/"
-    },
-    {
-      "title": "Epidemiology and Survival Determinants of Missing Persons Requiring Search and Rescue in Eastern Black Sea Region of Türkiye.",
-      "authors": "Ersoz Genc E, Tatli O, Cicek M, Kirci GS, Genc I",
-      "published": "2026-12-07",
-      "journal": "Wilderness & environmental medicine",
-      "pmid": "43146929",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43146929/"
+      "journal": "Obstetrics and gynecology",
+      "pmid": "43157971",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157971/"
     }
   ]
 }
