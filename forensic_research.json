@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-12T12:42:44.741547Z",
+  "updated": "2026-12-13T07:08:18.803886Z",
   "source": "PubMed",
   "items": [
+    {
+      "title": "Spontaneous coronary artery dissection: implications for women's health, clinical care, and future research.",
+      "authors": "Bay B, Magnussen C, Adlam D, Al-Nasser LA, Al-Lamee R",
+      "published": "2026-12-12",
+      "journal": "Lancet (London, England)",
+      "pmid": "43057279",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43057279/"
+    },
     {
       "title": "Patients' experiences with mindfulness-based relapse prevention in a residential forensic addiction treatment facility: a qualitative study.",
       "authors": "van Blerk-Winters GTH, Venema SD, Boonstra N, Spoelstra SK",
@@ -19,108 +27,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43144860/"
     },
     {
-      "title": "Spontaneous coronary artery dissection: implications for women's health, clinical care, and future research.",
-      "authors": "Bay B, Magnussen C, Adlam D, Al-Nasser LA, Al-Lamee R",
-      "published": "2026-12-12",
-      "journal": "Lancet (London, England)",
-      "pmid": "43057279",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43057279/"
-    },
-    {
-      "title": "Mechanistic profiling of non-genotoxic carcinogens in 3D HepG2 spheroids through integrated functional and toxicogenomic assessment.",
-      "authors": "Ravnjak T, Štampar M, Lovrić M, Audebert M, Žegura B",
-      "published": "2026-12-11",
-      "journal": "Archives of toxicology",
-      "pmid": "43170935",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43170935/"
-    },
-    {
-      "title": "Pain onset and walking speed, but not gait asymmetry, improve after supervised exercise training in peripheral artery disease.",
-      "authors": "Correale L, Lanzi S, Kury L, Calanca L, Mazzolai L",
-      "published": "2026-12-11",
-      "journal": "VASA. Zeitschrift fur Gefasskrankheiten",
-      "pmid": "43168162",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43168162/"
-    },
-    {
       "title": "Pregnancy despite an intact septate hymen after non-penetrative intercourse: A case report with literature review.",
       "authors": "Akın U, Aksu T",
       "published": "2026-12-11",
       "journal": "Medicine",
       "pmid": "43172280",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43172280/"
-    },
-    {
-      "title": "Artefactual changes in Hounsfield unit values in feline whole-body computed tomography.",
-      "authors": "Näslund V, Ley C, Hansson K, Hedenqvist P, Goksel O",
-      "published": "2026-12-11",
-      "journal": "Acta veterinaria Scandinavica",
-      "pmid": "43173437",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43173437/"
-    },
-    {
-      "title": "Recommended updates by the European Clozapine Task Force for the summary of product characteristics for clozapine in relation to adverse effects.",
-      "authors": "ODonoghue B, Burke T, O'Mahony B, Friars D, Al-Harbi F",
-      "published": "2026-12-11",
-      "journal": "European psychiatry : the journal of the Association of European Psychiatrists",
-      "pmid": "43170306",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43170306/"
-    },
-    {
-      "title": "Structural left ventricular reverse remodelling and myocardial fibrosis following surgical aortic valve replacement: a prospective cardiovascular magnetic resonance study.",
-      "authors": "Balčiūnaitė G, Rudinskaitė I, Palionis D, Besusparis J, Žurauskas E",
-      "published": "2026-12-11",
-      "journal": "Open heart",
-      "pmid": "43172876",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43172876/"
-    },
-    {
-      "title": "Retrospective study on bovine neurological disorders in central Argentina.",
-      "authors": "Marrón Y, Fernández Tovo M, Fiorentino MA, Verna A, Poo J",
-      "published": "2026-12-11",
-      "journal": "Tropical animal health and production",
-      "pmid": "43171040",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43171040/"
-    },
-    {
-      "title": "Unexpected Fatalities Following Routine Medical Procedures: A Retrospective Case Series.",
-      "authors": "Nibedan S, Reddy PS",
-      "published": "2026-12-11",
-      "journal": "Annals of African medicine",
-      "pmid": "43171386",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43171386/"
-    },
-    {
-      "title": "Link between Lipids and Treatment Outcomes in Forensic Mental Health Inpatients.",
-      "authors": "Sen P, Waheed MU, Taylor F, Mottram R, Hasan M",
-      "published": "2026-12-11",
-      "journal": "European psychiatry : the journal of the Association of European Psychiatrists",
-      "pmid": "43168254",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43168254/"
-    },
-    {
-      "title": "Bridging the gap between beach litter monitoring and management: A nationwide assessment in Greece using explainable machine learning and the DPSIR framework.",
-      "authors": "Fakiris E, Politikos D, Louka Lekatsa AA, Doumpas N, Fourniotis NT",
-      "published": "2026-12-11",
-      "journal": "Journal of environmental management",
-      "pmid": "43172020",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43172020/"
-    },
-    {
-      "title": "Predicting Treatment Outcomes in Digital Mental Health Care Using Machine Learning and Real-World Data: Retrospective Cohort Study.",
-      "authors": "Lind L, Carlbring P, Åslund L, Andersson G, van den Berg R",
-      "published": "2026-12-11",
-      "journal": "JMIR formative research",
-      "pmid": "43171573",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43171573/"
-    },
-    {
-      "title": "Role of nanoparticles in alleviating copper accumulation and toxicity in plants.",
-      "authors": "Soni S, Sundriyal S, Jha AB, Sharma P",
-      "published": "2026-12-11",
-      "journal": "Plant cell reports",
-      "pmid": "43170991",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43170991/"
     },
     {
       "title": "Forensic Detection of Ketamine in Drug-Facilitated Crime Investigations.",
@@ -139,76 +51,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43172491/"
     },
     {
-      "title": "CRISPR-Cas12a/RPA Platform Based on Lyophilized Reagent Beads and CLIP Technology for Rapid On-Site Detection of High-Risk HPV.",
-      "authors": "Liu S, He C, Loutfy SA, Fattah NFA, Shawky SM",
+      "title": "[National Research Infrastructure for Pathology : Routine data and samples as a research source].",
+      "authors": "Kuderna AK, Thewes D, Windeck S, Allgoewer K, Ameisen D",
       "published": "2026-12-11",
-      "journal": "Small (Weinheim an der Bergstrasse, Germany)",
-      "pmid": "43170297",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43170297/"
-    },
-    {
-      "title": "Myocarditis as a cause of sudden cardiac death in the young: temporal trends and characteristics in a nationwide cohort.",
-      "authors": "Skjelbred T, Freedman K, Fairley J, Ross L, Leet A",
-      "published": "2026-12-11",
-      "journal": "Heart rhythm",
-      "pmid": "43172608",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43172608/"
-    },
-    {
-      "title": "Metabolic profiling of the ketamine-derived new psychoactive substance 2-oxo-PCPr in zebrafish and human urine using LC-HRMS/MS combined with in silico prediction and molecular networking.",
-      "authors": "Ma Y, Zhao J, Tang Y, Qiang H, Xiang P",
-      "published": "2026-12-11",
-      "journal": "Journal of analytical toxicology",
-      "pmid": "43167993",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43167993/"
-    },
-    {
-      "title": "Molecular mechanisms underlying iron acquisition and utilization by Salmonella during infection.",
-      "authors": "Xu X, Yan X, Huang C, Zhang Y, Yao X",
-      "published": "2026-12-11",
-      "journal": "Archives of microbiology",
-      "pmid": "43170995",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43170995/"
-    },
-    {
-      "title": "Awareness, Perception, and Anticipated Impact of Artificial Intelligence among Forensic Medicine and Toxicology Professionals: A Cross-sectional Analysis.",
-      "authors": "Verghese AJ, Shetty VV, Reddy PS, Kumar GNP",
-      "published": "2026-12-11",
-      "journal": "Annals of African medicine",
-      "pmid": "43171390",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43171390/"
-    },
-    {
-      "title": "Carbapenem-resistant Enterobacterales infections in 6 dogs at a tertiary veterinary teaching hospital.",
-      "authors": "Brookshire WC, Hellmann KT, Robinson DA, Ferdous KA, Mackin A",
-      "published": "2026-12-11",
-      "journal": "American journal of veterinary research",
-      "pmid": "43171743",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43171743/"
-    },
-    {
-      "title": "The SMART-OR framework for implementing artificial intelligence visual decision support technologies in the operating room.",
-      "authors": "Lia H, Khalid MU, Kewalramani D, Benton J, Masino C",
-      "published": "2026-12-11",
-      "journal": "Surgical endoscopy",
-      "pmid": "43173300",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43173300/"
-    },
-    {
-      "title": "Deciphering Alzheimer's Disease Pathogenesis: An Integrated Assessment of Preclinical Modelling Strategies.",
-      "authors": "Srivastava P, Sinha N, Priya N, Anttal N, Rani N",
-      "published": "2026-12-11",
-      "journal": "Ageing research reviews",
-      "pmid": "43172339",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43172339/"
-    },
-    {
-      "title": "Surface Swabbing to Monitor Drug Use Among Different High-Risk Populations: Nightclubs and Areas Frequented by Unhoused Individuals.",
-      "authors": "Palamar JJ, Abukahok N, Denn MT, Aspinall E, Acosta P",
-      "published": "2026-12-11",
-      "journal": "Journal of analytical toxicology",
-      "pmid": "43170642",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43170642/"
+      "journal": "Pathologie (Heidelberg, Germany)",
+      "pmid": "43170836",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170836/"
     },
     {
       "title": "Risk Perception in Knee Arthroplasty: Do Patients Truly Understand the Risks of Surgery-A Qualitative Study.",
@@ -219,12 +67,156 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43106539/"
     },
     {
-      "title": "Question-driven supplementary postmortem MRI with autopsy correlation.",
-      "authors": "Kojima M, Tashiro K, Hayakawa H, Kobayashi T, Nakanishi I",
+      "title": "Penetration Capacity and Rotational Behavior of Different Small-Caliber Projectiles Fired From a Pen Gun.",
+      "authors": "Gascho D, Boesch M, Enders M, Thali MJ, Bolliger SA",
       "published": "2026-12-11",
-      "journal": "Japanese journal of radiology",
-      "pmid": "43171013",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43171013/"
+      "journal": "The American journal of forensic medicine and pathology",
+      "pmid": "43167955",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167955/"
+    },
+    {
+      "title": "Predicting Treatment Outcomes in Digital Mental Health Care Using Machine Learning and Real-World Data: Retrospective Cohort Study.",
+      "authors": "Lind L, Carlbring P, Åslund L, Andersson G, van den Berg R",
+      "published": "2026-12-11",
+      "journal": "JMIR formative research",
+      "pmid": "43171573",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171573/"
+    },
+    {
+      "title": "Myocarditis as a cause of sudden cardiac death in the young: temporal trends and characteristics in a nationwide cohort.",
+      "authors": "Skjelbred T, Freedman K, Fairley J, Ross L, Leet A",
+      "published": "2026-12-11",
+      "journal": "Heart rhythm",
+      "pmid": "43172608",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172608/"
+    },
+    {
+      "title": "Pain onset and walking speed, but not gait asymmetry, improve after supervised exercise training in peripheral artery disease.",
+      "authors": "Correale L, Lanzi S, Kury L, Calanca L, Mazzolai L",
+      "published": "2026-12-11",
+      "journal": "VASA. Zeitschrift fur Gefasskrankheiten",
+      "pmid": "43168162",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168162/"
+    },
+    {
+      "title": "Role of nanoparticles in alleviating copper accumulation and toxicity in plants.",
+      "authors": "Soni S, Sundriyal S, Jha AB, Sharma P",
+      "published": "2026-12-11",
+      "journal": "Plant cell reports",
+      "pmid": "43170991",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170991/"
+    },
+    {
+      "title": "Mechanistic profiling of non-genotoxic carcinogens in 3D HepG2 spheroids through integrated functional and toxicogenomic assessment.",
+      "authors": "Ravnjak T, Štampar M, Lovrić M, Audebert M, Žegura B",
+      "published": "2026-12-11",
+      "journal": "Archives of toxicology",
+      "pmid": "43170935",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170935/"
+    },
+    {
+      "title": "Carbapenem-resistant Enterobacterales infections in 6 dogs at a tertiary veterinary teaching hospital.",
+      "authors": "Brookshire WC, Hellmann KT, Robinson DA, Ferdous KA, Mackin A",
+      "published": "2026-12-11",
+      "journal": "American journal of veterinary research",
+      "pmid": "43171743",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171743/"
+    },
+    {
+      "title": "Retrospective study on bovine neurological disorders in central Argentina.",
+      "authors": "Marrón Y, Fernández Tovo M, Fiorentino MA, Verna A, Poo J",
+      "published": "2026-12-11",
+      "journal": "Tropical animal health and production",
+      "pmid": "43171040",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171040/"
+    },
+    {
+      "title": "Later-Life Cognitive Symptoms Among Individuals Who Played Contact, Noncontact, and No Sports.",
+      "authors": "Rigney GH, Dugan JE, De Oliveira N, Jo J, Horsey JL",
+      "published": "2026-12-11",
+      "journal": "Clinical journal of sport medicine : official journal of the Canadian Academy of Sport Medicine",
+      "pmid": "43170670",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170670/"
+    },
+    {
+      "title": "A structural equation modeling analysis of adolescent delinquency: Investigating the role of gender and family dysfunction.",
+      "authors": "Tseng PC, Yen WH, Chen CH, Liao SC, Wang TY",
+      "published": "2026-12-11",
+      "journal": "Journal of the Formosan Medical Association = Taiwan yi zhi",
+      "pmid": "43173091",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173091/"
+    },
+    {
+      "title": "CRISPR-Cas12a/RPA Platform Based on Lyophilized Reagent Beads and CLIP Technology for Rapid On-Site Detection of High-Risk HPV.",
+      "authors": "Liu S, He C, Loutfy SA, Fattah NFA, Shawky SM",
+      "published": "2026-12-11",
+      "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+      "pmid": "43170297",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170297/"
+    },
+    {
+      "title": "Bridging the gap between beach litter monitoring and management: A nationwide assessment in Greece using explainable machine learning and the DPSIR framework.",
+      "authors": "Fakiris E, Politikos D, Louka Lekatsa AA, Doumpas N, Fourniotis NT",
+      "published": "2026-12-11",
+      "journal": "Journal of environmental management",
+      "pmid": "43172020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172020/"
+    },
+    {
+      "title": "Link between Lipids and Treatment Outcomes in Forensic Mental Health Inpatients.",
+      "authors": "Sen P, Waheed MU, Taylor F, Mottram R, Hasan M",
+      "published": "2026-12-11",
+      "journal": "European psychiatry : the journal of the Association of European Psychiatrists",
+      "pmid": "43168254",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168254/"
+    },
+    {
+      "title": "Structural left ventricular reverse remodelling and myocardial fibrosis following surgical aortic valve replacement: a prospective cardiovascular magnetic resonance study.",
+      "authors": "Balčiūnaitė G, Rudinskaitė I, Palionis D, Besusparis J, Žurauskas E",
+      "published": "2026-12-11",
+      "journal": "Open heart",
+      "pmid": "43172876",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172876/"
+    },
+    {
+      "title": "Surface Swabbing to Monitor Drug Use Among Different High-Risk Populations: Nightclubs and Areas Frequented by Unhoused Individuals.",
+      "authors": "Palamar JJ, Abukahok N, Denn MT, Aspinall E, Acosta P",
+      "published": "2026-12-11",
+      "journal": "Journal of analytical toxicology",
+      "pmid": "43170642",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170642/"
+    },
+    {
+      "title": "Awareness, Perception, and Anticipated Impact of Artificial Intelligence among Forensic Medicine and Toxicology Professionals: A Cross-sectional Analysis.",
+      "authors": "Verghese AJ, Shetty VV, Reddy PS, Kumar GNP",
+      "published": "2026-12-11",
+      "journal": "Annals of African medicine",
+      "pmid": "43171390",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171390/"
+    },
+    {
+      "title": "Unexpected Fatalities Following Routine Medical Procedures: A Retrospective Case Series.",
+      "authors": "Nibedan S, Reddy PS",
+      "published": "2026-12-11",
+      "journal": "Annals of African medicine",
+      "pmid": "43171386",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171386/"
+    },
+    {
+      "title": "Molecular mechanisms underlying iron acquisition and utilization by Salmonella during infection.",
+      "authors": "Xu X, Yan X, Huang C, Zhang Y, Yao X",
+      "published": "2026-12-11",
+      "journal": "Archives of microbiology",
+      "pmid": "43170995",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170995/"
+    },
+    {
+      "title": "The SMART-OR framework for implementing artificial intelligence visual decision support technologies in the operating room.",
+      "authors": "Lia H, Khalid MU, Kewalramani D, Benton J, Masino C",
+      "published": "2026-12-11",
+      "journal": "Surgical endoscopy",
+      "pmid": "43173300",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173300/"
     },
     {
       "title": "Evaluating vision-language models for robot-assisted radical prostatectomy: benchmark development and human-AI collaboration study.",
@@ -235,12 +227,20 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43170829/"
     },
     {
-      "title": "A structural equation modeling analysis of adolescent delinquency: Investigating the role of gender and family dysfunction.",
-      "authors": "Tseng PC, Yen WH, Chen CH, Liao SC, Wang TY",
+      "title": "Artefactual changes in Hounsfield unit values in feline whole-body computed tomography.",
+      "authors": "Näslund V, Ley C, Hansson K, Hedenqvist P, Goksel O",
       "published": "2026-12-11",
-      "journal": "Journal of the Formosan Medical Association = Taiwan yi zhi",
-      "pmid": "43173091",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43173091/"
+      "journal": "Acta veterinaria Scandinavica",
+      "pmid": "43173437",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173437/"
+    },
+    {
+      "title": "Recommended updates by the European Clozapine Task Force for the summary of product characteristics for clozapine in relation to adverse effects.",
+      "authors": "ODonoghue B, Burke T, O'Mahony B, Friars D, Al-Harbi F",
+      "published": "2026-12-11",
+      "journal": "European psychiatry : the journal of the Association of European Psychiatrists",
+      "pmid": "43170306",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170306/"
     }
   ]
 }
