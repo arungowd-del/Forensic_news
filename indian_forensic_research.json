@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-13T20:42:20.322925+00:00",
+  "updated": "2026-12-14T11:50:18.497784+00:00",
   "country": "India",
   "collection": "Indian Forensic Research",
   "window_days": 30,
   "items": [
+    {
+      "title": "Ethical challenges in sustaining haemodialysis after exhaustion of Karunya Benevolent Fund coverage in Kerala, India: A qualitative exploration",
+      "journal": "Indian Journal of Medical Ethics",
+      "published": "2026-12-12",
+      "authors": "E Bijoy, Sunu C Thomas, Kavumpurathu Raman Thankappan",
+      "url": "https://doi.org/10.20529/ijme.2026.074",
+      "doi": "10.20529/ijme.2026.074",
+      "source": "Crossref",
+      "country": "India"
+    },
     {
       "title": "Prospective Study on Drowning Victims in Southwestern Punjab",
       "journal": "Journal of Indian Academy of Forensic Medicine",
@@ -141,16 +151,6 @@
       "authors": "Shiva Shiva, Medha Rai, Singupuram Naimisha Priya, Manas Ranjan Sahu, Manoj Kumar Mohanty, Saubhagya Kumar Jena",
       "url": "https://doi.org/10.18231/j.ijogr.10406.1791969736",
       "doi": "10.18231/j.ijogr.10406.1791969736",
-      "source": "Crossref",
-      "country": "India"
-    },
-    {
-      "title": "Child Sexual Abuse under India’s POCSO Act: A Scoping Review of Clinical and Medico-legal Characteristics",
-      "journal": "International Journal on Child Maltreatment: Research, Policy and Practice",
-      "published": "2026-11-13",
-      "authors": "Sarbasree Bhattacharjee, Jarina Begum, Gaurav Kumar Roy, Syed Irfan Ali",
-      "url": "https://doi.org/10.1007/s42448-026-00284-0",
-      "doi": "10.1007/s42448-026-00284-0",
       "source": "Crossref",
       "country": "India"
     }
