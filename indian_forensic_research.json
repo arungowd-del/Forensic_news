@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:28:06.077680+00:00",
+  "updated": "2026-12-16T16:33:12.874123+00:00",
   "country": "India",
   "collection": "Indian Forensic Research",
   "window_days": 30,
@@ -41,6 +41,16 @@
       "authors": "Sagar Meena, Tapan S Pendro, Bajrang K Singh",
       "url": "https://doi.org/10.1177/09710973261502489",
       "doi": "10.1177/09710973261502489",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "The Role of the Mandibular Ramus in Determining Sexual Dimorphism: A Pilot Study",
+      "journal": "Journal of Indian Academy of Forensic Medicine",
+      "published": "2026-12-15",
+      "authors": "Rohini Kumar, Hima Shaheed, Venkatesan M",
+      "url": "https://doi.org/10.1177/09710973261511682",
+      "doi": "10.1177/09710973261511682",
       "source": "Crossref",
       "country": "India"
     },
