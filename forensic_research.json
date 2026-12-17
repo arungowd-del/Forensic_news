@@ -1,22 +1,14 @@
 {
-  "updated": "2026-12-17T17:40:15.240779Z",
+  "updated": "2026-12-17T21:34:25.037844Z",
   "source": "PubMed",
   "items": [
     {
-      "title": "3D-3D superimposition of paranasal sinuses for personal identification: does it work also for ethmoid cells?",
-      "authors": "Solazzo R, Cellina M, Mazzarelli D, Sforza C, Cattaneo C",
+      "title": "Identification of genistein as a novel Takeda G protein-coupled receptor 5 agonist.",
+      "authors": "Nakada Y, Takasu S, Kudo Y, Shirai F, Esaka Y",
       "published": "2026-12-17",
-      "journal": "International journal of legal medicine",
-      "pmid": "43199679",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43199679/"
-    },
-    {
-      "title": "Adhesion-mediated transition to a mesenchymal-like, fan-shaped migration mode in Dictyostelium discoideum.",
-      "authors": "Honda G, Hashimura H, Kuwana S, Adachi T, Imoto D",
-      "published": "2026-12-17",
-      "journal": "Journal of cell science",
-      "pmid": "43053691",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43053691/"
+      "journal": "Biochemical and biophysical research communications",
+      "pmid": "43067207",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43067207/"
     },
     {
       "title": "Biologically confirmed polydrug exposure among nightclub attendees in New York City.",
@@ -27,6 +19,14 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43203253/"
     },
     {
+      "title": "Adhesion-mediated transition to a mesenchymal-like, fan-shaped migration mode in Dictyostelium discoideum.",
+      "authors": "Honda G, Hashimura H, Kuwana S, Adachi T, Imoto D",
+      "published": "2026-12-17",
+      "journal": "Journal of cell science",
+      "pmid": "43053691",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43053691/"
+    },
+    {
       "title": "Identifying and responding to torture and other safeguarding concerns in immigration detention centres: case series analysis.",
       "authors": "Waterman LZ, Pillay M, Katona C, Cohen J, Forrester A",
       "published": "2026-12-17",
@@ -35,76 +35,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43200613/"
     },
     {
-      "title": "Identification of genistein as a novel Takeda G protein-coupled receptor 5 agonist.",
-      "authors": "Nakada Y, Takasu S, Kudo Y, Shirai F, Esaka Y",
+      "title": "3D-3D superimposition of paranasal sinuses for personal identification: does it work also for ethmoid cells?",
+      "authors": "Solazzo R, Cellina M, Mazzarelli D, Sforza C, Cattaneo C",
       "published": "2026-12-17",
-      "journal": "Biochemical and biophysical research communications",
-      "pmid": "43067207",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43067207/"
-    },
-    {
-      "title": "Towards a structured clinical framework for suspected ocular malingering: behavioural evidence and diagnostic uncertainty.",
-      "authors": "Ampiah EE",
-      "published": "2026-12-16",
-      "journal": "Clinical & experimental optometry",
-      "pmid": "43198496",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43198496/"
-    },
-    {
-      "title": "Artifact incidence using manual review in cerebral pressure-flow physiologic signals: a systematic scoping review of the human and animal literature.",
-      "authors": "Bergmann T, Nemoga-Stout X, Buchel A, Hasan R, Vakitbilir N",
-      "published": "2026-12-16",
-      "journal": "BMC biomedical engineering",
-      "pmid": "43200157",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43200157/"
-    },
-    {
-      "title": "Thalamocortical constraints on areal connectivity in the developing human brain.",
-      "authors": "Oldham S, Yang JY, Lautarescu A, Bonthrone AF, Cruddas J",
-      "published": "2026-12-16",
-      "journal": "Science advances",
-      "pmid": "43197827",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43197827/"
-    },
-    {
-      "title": "Synergistic charge transfer in Cu/WO(3) heterojunction nanocomposites for ultrasensitive morphine sensing.",
-      "authors": "Sameer S, Solanki R, Anil N, Kumar P, Soni A",
-      "published": "2026-12-16",
-      "journal": "RSC advances",
-      "pmid": "43151565",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43151565/"
-    },
-    {
-      "title": "MOF-Aptamer Memristor for Sensitive Detection of Neuroinflammatory TNF-α and Addiction Monitoring.",
-      "authors": "Yu D, Zhang J, Yang Z, Hou B, Chen J",
-      "published": "2026-12-16",
-      "journal": "ACS applied materials & interfaces",
-      "pmid": "43123695",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43123695/"
-    },
-    {
-      "title": "Sheep or cattle fecal contamination? Using long-read amplicon sequencing for fecal source attribution and apportionment.",
-      "authors": "Taylor W, Devane M, Coxon S, Gilpin B",
-      "published": "2026-12-16",
-      "journal": "Applied and environmental microbiology",
-      "pmid": "43049338",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43049338/"
-    },
-    {
-      "title": "'Co-Producing an Ethics Framework for Participatory Autism Research: Process, Principles and Implications'.",
-      "authors": "Del Bianco T, Holt R, Violland P, Douglas S, Puts N",
-      "published": "2026-12-16",
-      "journal": "Autism : the international journal of research and practice",
-      "pmid": "43196470",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43196470/"
-    },
-    {
-      "title": "The Surgeon-Jurist: Reclaiming Judgment in an Era of Defensive Medicine.",
-      "authors": "Salphale YS",
-      "published": "2026-12-16",
-      "journal": "The Journal of bone and joint surgery. American volume",
-      "pmid": "42607112",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42607112/"
+      "journal": "International journal of legal medicine",
+      "pmid": "43199679",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199679/"
     },
     {
       "title": "Temporal Changes in Preventable Pediatric Forensic Cases Before and Following the Onset of the COVID-19 Pandemic.",
@@ -115,44 +51,20 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43196444/"
     },
     {
-      "title": "Autism spectrum disorder: the interaction between dopaminergic and cholinergic systems in animal models.",
-      "authors": "Myslivecek J, Bacova Z, Janisova K, Bakos J",
+      "title": "Artifact incidence using manual review in cerebral pressure-flow physiologic signals: a systematic scoping review of the human and animal literature.",
+      "authors": "Bergmann T, Nemoga-Stout X, Buchel A, Hasan R, Vakitbilir N",
       "published": "2026-12-16",
-      "journal": "Reviews in the neurosciences",
-      "pmid": "42427143",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42427143/"
+      "journal": "BMC biomedical engineering",
+      "pmid": "43200157",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200157/"
     },
     {
-      "title": "Organ-specific toxicity of oral nano- and microplastics: A systematic review and quality assessment.",
-      "authors": "Lee M, Kwak J, Heo SJ, Lee SE, Yu TY",
+      "title": "Sheep or cattle fecal contamination? Using long-read amplicon sequencing for fecal source attribution and apportionment.",
+      "authors": "Taylor W, Devane M, Coxon S, Gilpin B",
       "published": "2026-12-16",
-      "journal": "Environmental pollution (Barking, Essex : 1987)",
-      "pmid": "43198694",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43198694/"
-    },
-    {
-      "title": "Stable classification of trace psychoactive drugs in artificial urine based on SERS and ensemble learning.",
-      "authors": "Xiang R, Zheng S, Yin N, Zhao H, Hou L",
-      "published": "2026-12-16",
-      "journal": "The Analyst",
-      "pmid": "43197607",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43197607/"
-    },
-    {
-      "title": "PoolConcatNeXt: A new generation CNN-based Pulmonary Arterial Hypertension Detection using Ophthalmology Images.",
-      "authors": "Erdag M, Yildirim H, Caliskan T, Kivrak T, Tasci B",
-      "published": "2026-12-16",
-      "journal": "Experimental eye research",
-      "pmid": "43198633",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43198633/"
-    },
-    {
-      "title": "Atlas for Health-learning from the nation's health on the eve of the COVID-19 pandemic in England: the nation as a cohort study.",
-      "authors": "Denaxas S, Torralbo A, Fitzpatrick NK, Ytsma CR, Tomlinson CR",
-      "published": "2026-12-16",
-      "journal": "Lancet (London, England)",
-      "pmid": "43198584",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43198584/"
+      "journal": "Applied and environmental microbiology",
+      "pmid": "43049338",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43049338/"
     },
     {
       "title": "Identification of candidate PANoptosis-related genes in chronic periodontitis through mendelian randomization and transcriptomic analysis.",
@@ -163,36 +75,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43199720/"
     },
     {
-      "title": "Subcutaneous Administration of the KV1.3 Blocking Peptide HsTX1[R14A] Improves Cognitive Performance in APP/PS1 Mice.",
-      "authors": "Keenan RJ, Monaghan ZG, de Veer M, Aulsebrook ML, Rowe MC",
+      "title": "The Surgeon-Jurist: Reclaiming Judgment in an Era of Defensive Medicine.",
+      "authors": "Salphale YS",
       "published": "2026-12-16",
-      "journal": "ACS chemical neuroscience",
-      "pmid": "43197033",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43197033/"
-    },
-    {
-      "title": "Intramyocardial Granulomatous Histoplasmosis Presenting as Narrow-Complex Ventricular Tachycardia.",
-      "authors": "Goyal S, Li S, Keefe A, Mamillapalli H, Dykoski R",
-      "published": "2026-12-16",
-      "journal": "JACC. Case reports",
-      "pmid": "42986280",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42986280/"
-    },
-    {
-      "title": "The intersection between age assessment and artificial intelligence and its implications for Australian and New Zealand Governance.",
-      "authors": "Baylis S, Dipnall JF, Bassed R",
-      "published": "2026-12-16",
-      "journal": "International journal of legal medicine",
-      "pmid": "43193664",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43193664/"
-    },
-    {
-      "title": "Biosynthesised silver nanoparticles suppress key antibiotic resistance genes (mcr-1, CTX-M, and IMP) and induce stress-response pathways in escherichia coli.",
-      "authors": "Al-Momani H, Albalwi A, Alsheikh A, Almehsen AS, Aolymat I",
-      "published": "2026-12-16",
-      "journal": "International microbiology : the official journal of the Spanish Society for Microbiology",
-      "pmid": "43193788",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43193788/"
+      "journal": "The Journal of bone and joint surgery. American volume",
+      "pmid": "42607112",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42607112/"
     },
     {
       "title": "Overcoming DRESS Syndrome With Hemophagocytic Lymphohistiocytosis and Organ Failure: The Potential Role of Benralizumab.",
@@ -203,20 +91,92 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43077241/"
     },
     {
-      "title": "Electronic Partitioning Stages Potassium Deposition Across Separator‒Interleaved Carbon Domains.",
-      "authors": "Han Y, Xu R, Chicaiza V, Mei Y, He P",
+      "title": "Implementing Trauma-Informed Care for Transgender and Gender-Diverse Patients: A Qualitative Analysis of Healthcare Professionals' Perspectives in Germany.",
+      "authors": "Borcherding H, Itz ML, Strauß B, Nieder TO",
       "published": "2026-12-16",
-      "journal": "Advanced materials (Deerfield Beach, Fla.)",
-      "pmid": "43196363",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43196363/"
+      "journal": "Archives of sexual behavior",
+      "pmid": "43199753",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199753/"
     },
     {
-      "title": "Macroscopic anatomy of the human right ventricular septal surface in the context of invasive cardiac procedures.",
-      "authors": "Jakiel M, Jakiel R, Batko J, Kurek M, Gutkowska K",
+      "title": "'Co-Producing an Ethics Framework for Participatory Autism Research: Process, Principles and Implications'.",
+      "authors": "Del Bianco T, Holt R, Violland P, Douglas S, Puts N",
       "published": "2026-12-16",
-      "journal": "Cardiovascular pathology : the official journal of the Society for Cardiovascular Pathology",
-      "pmid": "43198726",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43198726/"
+      "journal": "Autism : the international journal of research and practice",
+      "pmid": "43196470",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196470/"
+    },
+    {
+      "title": "PoolConcatNeXt: A new generation CNN-based Pulmonary Arterial Hypertension Detection using Ophthalmology Images.",
+      "authors": "Erdag M, Yildirim H, Caliskan T, Kivrak T, Tasci B",
+      "published": "2026-12-16",
+      "journal": "Experimental eye research",
+      "pmid": "43198633",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198633/"
+    },
+    {
+      "title": "Synergistic charge transfer in Cu/WO(3) heterojunction nanocomposites for ultrasensitive morphine sensing.",
+      "authors": "Sameer S, Solanki R, Anil N, Kumar P, Soni A",
+      "published": "2026-12-16",
+      "journal": "RSC advances",
+      "pmid": "43151565",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151565/"
+    },
+    {
+      "title": "Organ-specific toxicity of oral nano- and microplastics: A systematic review and quality assessment.",
+      "authors": "Lee M, Kwak J, Heo SJ, Lee SE, Yu TY",
+      "published": "2026-12-16",
+      "journal": "Environmental pollution (Barking, Essex : 1987)",
+      "pmid": "43198694",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198694/"
+    },
+    {
+      "title": "Beyond distal axonopathy: Atypical l4-s1 polyradiculopathy following organophosphate and pyrethroid co-ingestion: A case series.",
+      "authors": "Nagappan R, Singh NP, Chavali K",
+      "published": "2026-12-16",
+      "journal": "Clinical toxicology (Philadelphia, Pa.)",
+      "pmid": "43196735",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196735/"
+    },
+    {
+      "title": "Towards a structured clinical framework for suspected ocular malingering: behavioural evidence and diagnostic uncertainty.",
+      "authors": "Ampiah EE",
+      "published": "2026-12-16",
+      "journal": "Clinical & experimental optometry",
+      "pmid": "43198496",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198496/"
+    },
+    {
+      "title": "Diagnosing neurodegenerative diseases by label-free 3-D imaging of intestinal samples.",
+      "authors": "Hazart D, Moulzir M, Delhomme B, Derkinderen P, Rolli-Derkinderen M",
+      "published": "2026-12-16",
+      "journal": "Neurobiology of disease",
+      "pmid": "43198864",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198864/"
+    },
+    {
+      "title": "Mapping the tumor microenvironment of pediatric diffuse midline glioma using a spatial proteomic atlas with AI-based application.",
+      "authors": "Laternser S, Brüningk S, De Micheli AJ, McDonough E, Petrovic A",
+      "published": "2026-12-16",
+      "journal": "Science translational medicine",
+      "pmid": "43197871",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197871/"
+    },
+    {
+      "title": "Vascular anatomy of the human diaphragm: arterial and venous origins, branching patterns, and variations.",
+      "authors": "Aydin M, Sen Esmer T, Kara ZG, Yilmaz M, Seven YB",
+      "published": "2026-12-16",
+      "journal": "Surgical and radiologic anatomy : SRA",
+      "pmid": "43197100",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197100/"
+    },
+    {
+      "title": "Biosynthesised silver nanoparticles suppress key antibiotic resistance genes (mcr-1, CTX-M, and IMP) and induce stress-response pathways in escherichia coli.",
+      "authors": "Al-Momani H, Albalwi A, Alsheikh A, Almehsen AS, Aolymat I",
+      "published": "2026-12-16",
+      "journal": "International microbiology : the official journal of the Spanish Society for Microbiology",
+      "pmid": "43193788",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193788/"
     },
     {
       "title": "Numerical design and multi-parameter optimization of a BK7/Ag/Ti(3)C(2)T (x) MXene/WS(2) multilayer surface plasmon resonance biosensor for glucose detection.",
@@ -227,6 +187,46 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43151558/"
     },
     {
+      "title": "Autism spectrum disorder: the interaction between dopaminergic and cholinergic systems in animal models.",
+      "authors": "Myslivecek J, Bacova Z, Janisova K, Bakos J",
+      "published": "2026-12-16",
+      "journal": "Reviews in the neurosciences",
+      "pmid": "42427143",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42427143/"
+    },
+    {
+      "title": "Subcutaneous Administration of the KV1.3 Blocking Peptide HsTX1[R14A] Improves Cognitive Performance in APP/PS1 Mice.",
+      "authors": "Keenan RJ, Monaghan ZG, de Veer M, Aulsebrook ML, Rowe MC",
+      "published": "2026-12-16",
+      "journal": "ACS chemical neuroscience",
+      "pmid": "43197033",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197033/"
+    },
+    {
+      "title": "The intersection between age assessment and artificial intelligence and its implications for Australian and New Zealand Governance.",
+      "authors": "Baylis S, Dipnall JF, Bassed R",
+      "published": "2026-12-16",
+      "journal": "International journal of legal medicine",
+      "pmid": "43193664",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193664/"
+    },
+    {
+      "title": "Sequence-dependent variation in magnetic resonance imaging staging of distal femoral maturation for forensic age estimation in children and adolescents.",
+      "authors": "Ekizoglu O, Hocaoglu E, Er A, Bozdag M, Colomb S",
+      "published": "2026-12-16",
+      "journal": "Pediatric radiology",
+      "pmid": "43197199",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197199/"
+    },
+    {
+      "title": "High-resolution mass spectrometry enables sex estimation across mammalian species.",
+      "authors": "Garbé L, Flament S, Oueslati T, Julien MA, Auguste P",
+      "published": "2026-12-16",
+      "journal": "Journal of proteomics",
+      "pmid": "43198857",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198857/"
+    },
+    {
       "title": "Sarcomatoid Renal Cell Carcinoma With Cardiac Metastasis Causing Right Ventricular Outflow Tract Obstruction.",
       "authors": "Vinaithirthan V, Levit A, Feller M, DeWitt J, Ades S",
       "published": "2026-12-16",
@@ -235,12 +235,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42986278/"
     },
     {
-      "title": "Beyond distal axonopathy: Atypical l4-s1 polyradiculopathy following organophosphate and pyrethroid co-ingestion: A case series.",
-      "authors": "Nagappan R, Singh NP, Chavali K",
+      "title": "MOF-Aptamer Memristor for Sensitive Detection of Neuroinflammatory TNF-α and Addiction Monitoring.",
+      "authors": "Yu D, Zhang J, Yang Z, Hou B, Chen J",
       "published": "2026-12-16",
-      "journal": "Clinical toxicology (Philadelphia, Pa.)",
-      "pmid": "43196735",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43196735/"
+      "journal": "ACS applied materials & interfaces",
+      "pmid": "43123695",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123695/"
     }
   ]
 }
