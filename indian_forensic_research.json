@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:41:23.907825+00:00",
+  "updated": "2026-12-17T04:06:29.157402+00:00",
   "country": "India",
   "collection": "Indian Forensic Research",
   "window_days": 30,
@@ -91,6 +91,16 @@
       "authors": "Lala Rukh Bangash",
       "url": "https://doi.org/10.20529/ijme.2026.071",
       "doi": "10.20529/ijme.2026.071",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Strengthening Suicide Surveillance and Prevention in India: Multicenter Pilot Testing of a Hospital Autopsy-Based Minimum Data Set and Registry and the Role of Forensic Medicine Experts",
+      "journal": "Cureus",
+      "published": "2026-12-16",
+      "authors": "Nilesh Devraj, Maruti Desai, Nitin S Ninal, Alagarasan Naveen, Ramdas Ransing, Karthi Vignesh Raj K, Sankalp Chanda, Sandeep Nath, Harish K",
+      "url": "https://doi.org/10.7759/cureus.121299",
+      "doi": "10.7759/cureus.121299",
       "source": "Crossref",
       "country": "India"
     },
