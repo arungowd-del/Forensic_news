@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:28:34.131908+00:00",
+  "updated": "2026-12-19T03:22:17.026330+00:00",
   "country": "India",
   "collection": "Indian Forensic Research",
   "window_days": 30,
@@ -95,16 +95,6 @@
       "country": "India"
     },
     {
-      "title": "Strengthening Suicide Surveillance and Prevention in India: Multicenter Pilot Testing of a Hospital Autopsy-Based Minimum Data Set and Registry and the Role of Forensic Medicine Experts",
-      "journal": "Cureus",
-      "published": "2026-12-16",
-      "authors": "Nilesh Devraj, Maruti Desai, Nitin S Ninal, Alagarasan Naveen, Ramdas Ransing, Karthi Vignesh Raj K, Sankalp Chanda, Sandeep Nath, Harish K",
-      "url": "https://doi.org/10.7759/cureus.121299",
-      "doi": "10.7759/cureus.121299",
-      "source": "Crossref",
-      "country": "India"
-    },
-    {
       "title": "Challenges of caring for a mother with dementia",
       "journal": "Indian Journal of Medical Ethics",
       "published": "2026-12-07",
@@ -151,6 +141,16 @@
       "authors": "Yogendra Velicharla, Vikash Chandra, Aditya Anand, Mukul Sharma",
       "url": "https://doi.org/10.1177/26318318261508606",
       "doi": "10.1177/26318318261508606",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Aseptic Bone Flap Resorption: Surgeon's Dilemma and a Medico-Legal Challenge",
+      "journal": "Indian Journal of Neurosurgery",
+      "published": "2026-12-18",
+      "authors": "Pawan Choudhary, Prashant K. Chaudhary",
+      "url": "https://doi.org/10.1055/s-0046-1830850",
+      "doi": "10.1055/s-0046-1830850",
       "source": "Crossref",
       "country": "India"
     }
