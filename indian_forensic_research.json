@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:18:06.849702+00:00",
+  "updated": "2026-12-19T16:20:50.147976+00:00",
   "country": "India",
   "collection": "Indian Forensic Research",
   "window_days": 30,
@@ -151,6 +151,16 @@
       "authors": "Yogendra Velicharla, Vikash Chandra, Aditya Anand, Mukul Sharma",
       "url": "https://doi.org/10.1177/26318318261508606",
       "doi": "10.1177/26318318261508606",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Aseptic Bone Flap Resorption: Surgeon's Dilemma and a Medico-Legal Challenge",
+      "journal": "Indian Journal of Neurosurgery",
+      "published": "2026-12-18",
+      "authors": "Pawan Choudhary, Prashant K. Chaudhary",
+      "url": "https://doi.org/10.1055/s-0046-1830850",
+      "doi": "10.1055/s-0046-1830850",
       "source": "Crossref",
       "country": "India"
     }
