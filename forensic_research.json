@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:17:33.944353Z",
+  "updated": "2026-12-20T16:25:41.918375Z",
   "source": "PubMed",
   "items": [
     {
@@ -9,14 +9,6 @@
       "journal": "Diving and hyperbaric medicine",
       "pmid": "43181099",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43181099/"
-    },
-    {
-      "title": "DeMoDa: A global open access database for comparative research in human dental morphological variation.",
-      "authors": "Martínez de Pinillos González M, Álvarez-Fernández A, Delgado Esteban B, Delgado M, Dern LL",
-      "published": "2026-12-19",
-      "journal": "Journal of anthropological sciences = Rivista di antropologia : JASS",
-      "pmid": "43215059",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43215059/"
     },
     {
       "title": "Craniofacial superimposition as a forensic identification method in armed conflict settings: a review of methodology and prospects for implementation in Ukraine.",
@@ -43,14 +35,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43216623/"
     },
     {
-      "title": "Beyond Viral Load: Resolving Transcriptionally Active Viral Reservoirs in Hepatitis Research Through RNA Flow-FISH.",
-      "authors": "Freen-van Heeren JJ",
-      "published": "2026-12-19",
-      "journal": "Cytometry. Part A : the journal of the International Society for Analytical Cytology",
-      "pmid": "43216996",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43216996/"
-    },
-    {
       "title": "Gasdermin signaling beyond pyroptosis in MASH-Associated hepatocellular carcinoma: stellate-myeloid crosstalk and immunotherapy resistance.",
       "authors": "Al Khatib AO, Kholmurodov I, Tursunov O, Jbar RM, Jamuna KV",
       "published": "2026-12-19",
@@ -59,124 +43,28 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43213231/"
     },
     {
+      "title": "Beyond Viral Load: Resolving Transcriptionally Active Viral Reservoirs in Hepatitis Research Through RNA Flow-FISH.",
+      "authors": "Freen-van Heeren JJ",
+      "published": "2026-12-19",
+      "journal": "Cytometry. Part A : the journal of the International Society for Analytical Cytology",
+      "pmid": "43216996",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216996/"
+    },
+    {
+      "title": "DeMoDa: A global open access database for comparative research in human dental morphological variation.",
+      "authors": "Martínez de Pinillos González M, Álvarez-Fernández A, Delgado Esteban B, Delgado M, Dern LL",
+      "published": "2026-12-19",
+      "journal": "Journal of anthropological sciences = Rivista di antropologia : JASS",
+      "pmid": "43215059",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215059/"
+    },
+    {
       "title": "Stakeholder Perspectives on Antimicrobial Prescribing Practices in Dentistry and a Potential National Dental Antibiotic Audit and Feedback Intervention.",
       "authors": "Kangutkar T, Thursky K, Hall L, Baysari M, O'Connor DA",
       "published": "2026-12-19",
       "journal": "Australian dental journal",
       "pmid": "43213240",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43213240/"
-    },
-    {
-      "title": "Global mortality associated with 101 pathogens, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023.",
-      "authors": "GBD 2023 Antimicrobial Resistance Collaborators",
-      "published": "2026-12-18",
-      "journal": "The Lancet. Infectious diseases",
-      "pmid": "43216595",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43216595/"
-    },
-    {
-      "title": "DHN Melanin from Eurotium cristatum: Biosynthetic Gene Profiling, Structural Identification, and Biological Activity Assessment.",
-      "authors": "Zhao X, Liu D, Xi W, Liu T, Wang M",
-      "published": "2026-12-18",
-      "journal": "Journal of agricultural and food chemistry",
-      "pmid": "43207606",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43207606/"
-    },
-    {
-      "title": "CSF diagnostics in psychiatry: international consensus-based recommendations for clinical practice.",
-      "authors": "Hansen N, Steiner J, Neyazi A, Maier HB, Luedecke D",
-      "published": "2026-12-18",
-      "journal": "The lancet. Psychiatry",
-      "pmid": "43211647",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43211647/"
-    },
-    {
-      "title": "Probabilistic postmortem forensic toxicology interpretation: How do we model probability distributions?",
-      "authors": "Maskell PD, Desharnais B, Wilson AL, Valdes Castillo L, Jackson G",
-      "published": "2026-12-18",
-      "journal": "Journal of analytical toxicology",
-      "pmid": "43209867",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43209867/"
-    },
-    {
-      "title": "Geometric morphometric analysis of facial sexual dimorphism in a contemporary sample: An application to sex prediction of ancient human remains.",
-      "authors": "Legros J, Borde P, Savall F, Dedouit F, Crubezy E",
-      "published": "2026-12-18",
-      "journal": "Homo : internationale Zeitschrift fur die vergleichende Forschung am Menschen",
-      "pmid": "42337934",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42337934/"
-    },
-    {
-      "title": "Cassius's secret: A large pleural abscess in a saltwater crocodile (Crocodylus porosus) undiagnosed for over 40 years in captivity.",
-      "authors": "Isberg SR, Shilton CM, Webb G, Manolis SC, Scott SD",
-      "published": "2026-12-18",
-      "journal": "Australian veterinary journal",
-      "pmid": "43210994",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43210994/"
-    },
-    {
-      "title": "Predicting adverse outcomes and refining residual risk in patients with atrial fibrillation using routinely available laboratory parameters.",
-      "authors": "Vitolo M, Mantovani M, Skjelbred T, Rajan D, Køber L",
-      "published": "2026-12-18",
-      "journal": "Europace : European pacing, arrhythmias, and cardiac electrophysiology : journal of the working groups on cardiac pacing, arrhythmias, and cardiac cellular electrophysiology of the European Society of Cardiology",
-      "pmid": "43213316",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43213316/"
-    },
-    {
-      "title": "Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor.",
-      "authors": "Meng Z, Lou J, Yang Y, Wei H, Zhao W",
-      "published": "2026-12-18",
-      "journal": "Nature materials",
-      "pmid": "43212297",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43212297/"
-    },
-    {
-      "title": "Research structure and emerging frontiers of the ICF generic qualifier and ICF-based measurement tools: a bibliometric analysis (2002-2025).",
-      "authors": "Duan Y, Han Z, Liu X, Yang T",
-      "published": "2026-12-18",
-      "journal": "Disability and rehabilitation",
-      "pmid": "43210920",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43210920/"
-    },
-    {
-      "title": "Hybrid deep-feature-based classification of multiple sclerosis ataxia using plantar-pressure images.",
-      "authors": "Tasci I, Tasci B, Barua PD, Dogan S, Tuncer T",
-      "published": "2026-12-18",
-      "journal": "Technology and health care : official journal of the European Society for Engineering and Medicine",
-      "pmid": "43208871",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43208871/"
-    },
-    {
-      "title": "Developing human hair isoscapes for China using bulk and compound-specific amino acid stable isotope analysis.",
-      "authors": "Tang C, Long L, Jiang Y, Yang Y, Feng Q",
-      "published": "2026-12-18",
-      "journal": "Journal of forensic sciences",
-      "pmid": "43213228",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43213228/"
-    },
-    {
-      "title": "EnhancerAtlas 3.0: an expanded resource for enhancer annotation and target gene prediction across 1627 tissue/cell types in 26 species.",
-      "authors": "Xian Y, Xia Z, Li Y, Wu J, Zheng Z",
-      "published": "2026-12-18",
-      "journal": "Nucleic acids research",
-      "pmid": "43208860",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43208860/"
-    },
-    {
-      "title": "From Faulty Spectra to Optimal Parameters: End-to-End Multimodal Diagnosis and Control for Miniature Ion Trap Mass Spectrometers.",
-      "authors": "Zhao W, Ai J, Zhou Y, Qiu H, Li C",
-      "published": "2026-12-18",
-      "journal": "Analytical chemistry",
-      "pmid": "43210723",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43210723/"
-    },
-    {
-      "title": "A combined biomarker model using C3, C4, IL-6, and hsCRP for mortality risk stratification in ARDS A retrospective cohort study.",
-      "authors": "Xu Q, Lao Y, Huang Q, Peng L, Zhan H",
-      "published": "2026-12-18",
-      "journal": "Medicine",
-      "pmid": "43210632",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43210632/"
     },
     {
       "title": "Complete Laryngeal Dissection in Strangulation: An In Toto Technique for Detection of Hidden Laryngeal Injuries.",
@@ -195,36 +83,52 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43209576/"
     },
     {
-      "title": "Validation of an automated deep learning pipeline for impacted maxillary canines on panoramic radiographs: detection, segmentation, and longitudinal assessment.",
-      "authors": "Gracea RS, Onur ŞG, Kabacıoğlu E, Baseri Saadi S, Fontenele RC",
+      "title": "Probabilistic postmortem forensic toxicology interpretation: How do we model probability distributions?",
+      "authors": "Maskell PD, Desharnais B, Wilson AL, Valdes Castillo L, Jackson G",
       "published": "2026-12-18",
-      "journal": "Progress in orthodontics",
-      "pmid": "43210359",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43210359/"
+      "journal": "Journal of analytical toxicology",
+      "pmid": "43209867",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209867/"
     },
     {
-      "title": "Sex estimation from first rib 3D morphometry in a Thai population: Establishing baseline standards through comparative evaluation of traditional statistical and machine learning approaches.",
-      "authors": "Duangchit S, Poodendaen C, Choompoo N, Niyomkit P, Jampaain S",
+      "title": "SUD-PROM: Validation of a Patient-Reported Outcomes Measure for Patients with Substance Use Disorders.",
+      "authors": "Yao X, Zhang J, Hu X, Ren F, Li L",
       "published": "2026-12-18",
-      "journal": "Homo : internationale Zeitschrift fur die vergleichende Forschung am Menschen",
-      "pmid": "42423271",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42423271/"
+      "journal": "Journal of psychoactive drugs",
+      "pmid": "43209258",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209258/"
     },
     {
-      "title": "TRPM8 in the male reproductive system: Current evidence and potential roles in physiology and pathophysiology.",
-      "authors": "Gałuszka-Nawrocka A, Łopuszyński W, Pawlicki P",
+      "title": "Hybrid deep-feature-based classification of multiple sclerosis ataxia using plantar-pressure images.",
+      "authors": "Tasci I, Tasci B, Barua PD, Dogan S, Tuncer T",
       "published": "2026-12-18",
-      "journal": "Reproductive biology",
-      "pmid": "43211380",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43211380/"
+      "journal": "Technology and health care : official journal of the European Society for Engineering and Medicine",
+      "pmid": "43208871",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43208871/"
     },
     {
-      "title": "Acute-onset chronic inflammatory demyelinating polyneuropathy with a relapse-remitting course initially diagnosed as Guillain-Barré syndrome: A diagnostic challenge - A case report.",
-      "authors": "Lu X, Wang Z, Liang W, Miao J",
+      "title": "CSF diagnostics in psychiatry: international consensus-based recommendations for clinical practice.",
+      "authors": "Hansen N, Steiner J, Neyazi A, Maier HB, Luedecke D",
       "published": "2026-12-18",
-      "journal": "Medicine",
-      "pmid": "43210570",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43210570/"
+      "journal": "The lancet. Psychiatry",
+      "pmid": "43211647",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211647/"
+    },
+    {
+      "title": "Research structure and emerging frontiers of the ICF generic qualifier and ICF-based measurement tools: a bibliometric analysis (2002-2025).",
+      "authors": "Duan Y, Han Z, Liu X, Yang T",
+      "published": "2026-12-18",
+      "journal": "Disability and rehabilitation",
+      "pmid": "43210920",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210920/"
+    },
+    {
+      "title": "Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor.",
+      "authors": "Meng Z, Lou J, Yang Y, Wei H, Zhao W",
+      "published": "2026-12-18",
+      "journal": "Nature materials",
+      "pmid": "43212297",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212297/"
     },
     {
       "title": "Podocyte LACTB couples mitochondrial oxidized-phospholipid homeostasis to GSTA4-dependent glutathione defense in DKD.",
@@ -235,12 +139,108 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205822/"
     },
     {
-      "title": "SUD-PROM: Validation of a Patient-Reported Outcomes Measure for Patients with Substance Use Disorders.",
-      "authors": "Yao X, Zhang J, Hu X, Ren F, Li L",
+      "title": "A combined biomarker model using C3, C4, IL-6, and hsCRP for mortality risk stratification in ARDS A retrospective cohort study.",
+      "authors": "Xu Q, Lao Y, Huang Q, Peng L, Zhan H",
       "published": "2026-12-18",
-      "journal": "Journal of psychoactive drugs",
-      "pmid": "43209258",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43209258/"
+      "journal": "Medicine",
+      "pmid": "43210632",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210632/"
+    },
+    {
+      "title": "Predicting adverse outcomes and refining residual risk in patients with atrial fibrillation using routinely available laboratory parameters.",
+      "authors": "Vitolo M, Mantovani M, Skjelbred T, Rajan D, Køber L",
+      "published": "2026-12-18",
+      "journal": "Europace : European pacing, arrhythmias, and cardiac electrophysiology : journal of the working groups on cardiac pacing, arrhythmias, and cardiac cellular electrophysiology of the European Society of Cardiology",
+      "pmid": "43213316",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213316/"
+    },
+    {
+      "title": "Global mortality associated with 101 pathogens, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023.",
+      "authors": "GBD 2023 Antimicrobial Resistance Collaborators",
+      "published": "2026-12-18",
+      "journal": "The Lancet. Infectious diseases",
+      "pmid": "43216595",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216595/"
+    },
+    {
+      "title": "Cassius's secret: A large pleural abscess in a saltwater crocodile (Crocodylus porosus) undiagnosed for over 40 years in captivity.",
+      "authors": "Isberg SR, Shilton CM, Webb G, Manolis SC, Scott SD",
+      "published": "2026-12-18",
+      "journal": "Australian veterinary journal",
+      "pmid": "43210994",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210994/"
+    },
+    {
+      "title": "Acute-onset chronic inflammatory demyelinating polyneuropathy with a relapse-remitting course initially diagnosed as Guillain-Barré syndrome: A diagnostic challenge - A case report.",
+      "authors": "Lu X, Wang Z, Liang W, Miao J",
+      "published": "2026-12-18",
+      "journal": "Medicine",
+      "pmid": "43210570",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210570/"
+    },
+    {
+      "title": "Validation of an automated deep learning pipeline for impacted maxillary canines on panoramic radiographs: detection, segmentation, and longitudinal assessment.",
+      "authors": "Gracea RS, Onur ŞG, Kabacıoğlu E, Baseri Saadi S, Fontenele RC",
+      "published": "2026-12-18",
+      "journal": "Progress in orthodontics",
+      "pmid": "43210359",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210359/"
+    },
+    {
+      "title": "From Faulty Spectra to Optimal Parameters: End-to-End Multimodal Diagnosis and Control for Miniature Ion Trap Mass Spectrometers.",
+      "authors": "Zhao W, Ai J, Zhou Y, Qiu H, Li C",
+      "published": "2026-12-18",
+      "journal": "Analytical chemistry",
+      "pmid": "43210723",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210723/"
+    },
+    {
+      "title": "Geometric morphometric analysis of facial sexual dimorphism in a contemporary sample: An application to sex prediction of ancient human remains.",
+      "authors": "Legros J, Borde P, Savall F, Dedouit F, Crubezy E",
+      "published": "2026-12-18",
+      "journal": "Homo : internationale Zeitschrift fur die vergleichende Forschung am Menschen",
+      "pmid": "42337934",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42337934/"
+    },
+    {
+      "title": "TRPM8 in the male reproductive system: Current evidence and potential roles in physiology and pathophysiology.",
+      "authors": "Gałuszka-Nawrocka A, Łopuszyński W, Pawlicki P",
+      "published": "2026-12-18",
+      "journal": "Reproductive biology",
+      "pmid": "43211380",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211380/"
+    },
+    {
+      "title": "EnhancerAtlas 3.0: an expanded resource for enhancer annotation and target gene prediction across 1627 tissue/cell types in 26 species.",
+      "authors": "Xian Y, Xia Z, Li Y, Wu J, Zheng Z",
+      "published": "2026-12-18",
+      "journal": "Nucleic acids research",
+      "pmid": "43208860",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43208860/"
+    },
+    {
+      "title": "DHN Melanin from Eurotium cristatum: Biosynthetic Gene Profiling, Structural Identification, and Biological Activity Assessment.",
+      "authors": "Zhao X, Liu D, Xi W, Liu T, Wang M",
+      "published": "2026-12-18",
+      "journal": "Journal of agricultural and food chemistry",
+      "pmid": "43207606",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207606/"
+    },
+    {
+      "title": "Sex estimation from first rib 3D morphometry in a Thai population: Establishing baseline standards through comparative evaluation of traditional statistical and machine learning approaches.",
+      "authors": "Duangchit S, Poodendaen C, Choompoo N, Niyomkit P, Jampaain S",
+      "published": "2026-12-18",
+      "journal": "Homo : internationale Zeitschrift fur die vergleichende Forschung am Menschen",
+      "pmid": "42423271",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42423271/"
+    },
+    {
+      "title": "Developing human hair isoscapes for China using bulk and compound-specific amino acid stable isotope analysis.",
+      "authors": "Tang C, Long L, Jiang Y, Yang Y, Feng Q",
+      "published": "2026-12-18",
+      "journal": "Journal of forensic sciences",
+      "pmid": "43213228",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213228/"
     }
   ]
 }
