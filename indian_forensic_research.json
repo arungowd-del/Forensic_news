@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:45:45.638220+00:00",
+  "updated": "2026-12-20T03:01:55.909691+00:00",
   "country": "India",
   "collection": "Indian Forensic Research",
   "window_days": 30,
@@ -135,22 +135,22 @@
       "country": "India"
     },
     {
-      "title": "Association of body mass index with morphology of various organs in autopsy-proven sudden natural death cases: an autopsy-based study from Southern India",
-      "journal": "Egyptian Journal of Forensic Sciences",
-      "published": "2026-11-19",
-      "authors": "Vishal Rangsa Marak, Pavanchand Shetty, B Suresh Kumar Shetty, Jagadish Rao Padubidri, Mayur Sudhir Balbudhe, Deepa Adiga S A, Prateek Rastogi",
-      "url": "https://doi.org/10.1186/s41935-026-00597-8",
-      "doi": "10.1186/s41935-026-00597-8",
-      "source": "Crossref",
-      "country": "India"
-    },
-    {
       "title": "Bobbitt Syndrome Revisited in the Indian Medicolegal Context: A Case Report",
       "journal": "Journal of Psychosexual Health",
       "published": "2026-12-17",
       "authors": "Yogendra Velicharla, Vikash Chandra, Aditya Anand, Mukul Sharma",
       "url": "https://doi.org/10.1177/26318318261508606",
       "doi": "10.1177/26318318261508606",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Aseptic Bone Flap Resorption: Surgeon's Dilemma and a Medico-Legal Challenge",
+      "journal": "Indian Journal of Neurosurgery",
+      "published": "2026-12-18",
+      "authors": "Pawan Choudhary, Prashant K. Chaudhary",
+      "url": "https://doi.org/10.1055/s-0046-1830850",
+      "doi": "10.1055/s-0046-1830850",
       "source": "Crossref",
       "country": "India"
     }
