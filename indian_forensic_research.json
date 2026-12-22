@@ -1,9 +1,29 @@
 {
-  "updated": "2026-12-22T05:27:19.410937+00:00",
+  "updated": "2026-12-22T13:18:31.493205+00:00",
   "country": "India",
   "collection": "Indian Forensic Research",
   "window_days": 30,
   "items": [
+    {
+      "title": "Methodological Considerations and a Social-ecological Perspective on Sexual Assault–Related Pregnancy in Rajasthan",
+      "journal": "Journal of Indian Academy of Forensic Medicine",
+      "published": "2026-12-22",
+      "authors": "Aga Natalis",
+      "url": "https://doi.org/10.1177/09710973261514596",
+      "doi": "10.1177/09710973261514596",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Multianalyte Mathematical Models Unveiling Postmortem Dynamics of Cerebrospinal Fluid (CSF) Chemicals in Tropical Climate: A 3-year Prospective Study in South India",
+      "journal": "Journal of Indian Academy of Forensic Medicine",
+      "published": "2026-12-22",
+      "authors": "Ambika Prasad Patra, Jhansi Lakshmi Mylapalli, Kusa Kumar Shaha, Zachariah Bobby, R. Amala",
+      "url": "https://doi.org/10.1177/09710973261514175",
+      "doi": "10.1177/09710973261514175",
+      "source": "Crossref",
+      "country": "India"
+    },
     {
       "title": "Ethical challenges in sustaining haemodialysis after exhaustion of Karunya Benevolent Fund coverage in Kerala, India: A qualitative exploration",
       "journal": "Indian Journal of Medical Ethics",
@@ -25,6 +45,16 @@
       "country": "India"
     },
     {
+      "title": "Preventing Pesticide Poisoning: Current Challenges and Future Directions",
+      "journal": "Journal of Indian Academy of Forensic Medicine",
+      "published": "2026-12-22",
+      "authors": "Shiv Bhagwan Asopa, Arti Aneja",
+      "url": "https://doi.org/10.1177/09710973261514178",
+      "doi": "10.1177/09710973261514178",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
       "title": "Storm After the Calm: A Case of Autopsy Unmasking Disseminated Philadelphia Chromosome–Positive B-ALL with Multiorgan Infiltration in an Adult",
       "journal": "Journal of Indian Academy of Forensic Medicine",
       "published": "2026-11-26",
@@ -41,6 +71,16 @@
       "authors": "Sagar Meena, Tapan S Pendro, Bajrang K Singh",
       "url": "https://doi.org/10.1177/09710973261502489",
       "doi": "10.1177/09710973261502489",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "A Study to Assess the Effectiveness of Health Education on Incentive Spirometry and Breathing Exercises on Health Outcomes of Postoperative Patients with Cancer in a Cancer Hospital, Guwahati, Assam",
+      "journal": "Journal of Indian Academy of Forensic Medicine",
+      "published": "2026-12-22",
+      "authors": "Krishangi Kashyap, Anjan Jyoti Bhuyan, Monoj Kumar Baruah, Manoj Kumar Choudhury, Putul Mahanta, Shankhadhwaj Borah, Alaka Das",
+      "url": "https://doi.org/10.1177/09710973261512051",
+      "doi": "10.1177/09710973261512051",
       "source": "Crossref",
       "country": "India"
     },
@@ -95,12 +135,32 @@
       "country": "India"
     },
     {
+      "title": "Skeletons, consent, and colonial legacies in anatomy education",
+      "journal": "Indian Journal of Medical Ethics",
+      "published": "2026-12-21",
+      "authors": "Snigdha Mishra, Vivek Perumal, Sambit Dash",
+      "url": "https://doi.org/10.20529/ijme.2026.076",
+      "doi": "10.20529/ijme.2026.076",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
       "title": "Strengthening Suicide Surveillance and Prevention in India: Multicenter Pilot Testing of a Hospital Autopsy-Based Minimum Data Set and Registry and the Role of Forensic Medicine Experts",
       "journal": "Cureus",
       "published": "2026-12-16",
       "authors": "Nilesh Devraj, Maruti Desai, Nitin S Ninal, Alagarasan Naveen, Ramdas Ransing, Karthi Vignesh Raj K, Sankalp Chanda, Sandeep Nath, Harish K",
       "url": "https://doi.org/10.7759/cureus.121299",
       "doi": "10.7759/cureus.121299",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "The practice of public health at the margins: Reflections on Ramani Atkuri’s Staying Alive",
+      "journal": "Indian Journal of Medical Ethics",
+      "published": "2026-12-15",
+      "authors": "Anand Zachariah",
+      "url": "https://doi.org/10.20529/ijme.2026.075",
+      "doi": "10.20529/ijme.2026.075",
       "source": "Crossref",
       "country": "India"
     },
