@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:41:00.415376+00:00",
+  "updated": "2026-12-23T04:17:26.555350+00:00",
   "country": "India",
   "collection": "Indian Forensic Research",
   "window_days": 30,
@@ -41,6 +41,16 @@
       "authors": "Karan Pramod, Rajiv Joshi, Shilekh Mittal",
       "url": "https://doi.org/10.1177/09710973261505596",
       "doi": "10.1177/09710973261505596",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Correlation of Stature with Hand Length: A Cross-sectional Study Among Medical Students of Shillong, Meghalaya, Who Are Permanent Residents of the North Eastern Region of India",
+      "journal": "Journal of Indian Academy of Forensic Medicine",
+      "published": "2026-12-22",
+      "authors": "Jayanta Talukdar, Diganta Thakuria, Nayan Mani Choudhury, Jularene Durie Khonglah",
+      "url": "https://doi.org/10.1177/09710973261508685",
+      "doi": "10.1177/09710973261508685",
       "source": "Crossref",
       "country": "India"
     },
@@ -191,6 +201,16 @@
       "authors": "Yogendra Velicharla, Vikash Chandra, Aditya Anand, Mukul Sharma",
       "url": "https://doi.org/10.1177/26318318261508606",
       "doi": "10.1177/26318318261508606",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Forensic parameters and genetic relationships of the central Indian population based on the 6-dye microreader™ 28 a ID system",
+      "journal": "Legal Medicine",
+      "published": "2026-12-01",
+      "authors": "Pankaj Shrivastava, Shivani Dixit, R.K. Kumawat, Gyaneshwer Chaubey",
+      "url": "https://doi.org/10.1016/j.legalmed.2026.103090",
+      "doi": "10.1016/j.legalmed.2026.103090",
       "source": "Crossref",
       "country": "India"
     },
