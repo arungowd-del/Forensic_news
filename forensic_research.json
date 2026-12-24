@@ -1,14 +1,38 @@
 {
-  "updated": "2026-12-24T03:53:47.258851Z",
+  "updated": "2026-12-24T12:53:10.445208Z",
   "source": "PubMed",
   "items": [
     {
-      "title": "Phase-adapted dual-phase ratiometric fluorescence platform for on-site monitoring of gas-liquid partitioning sulfides.",
-      "authors": "Wang X, Yang W, Xiong J, Liao L, Zhang J",
+      "title": "Whole-Body Optoacoustic Tomography Unveils Shape-Directed Organ Targeting Dynamics of Gold Nanostars.",
+      "authors": "Zhang R, Deán-Ben XL, Barmin RA, Mavrakis G, Remlova E",
+      "published": "2026-12-24",
+      "journal": "ACS nano",
+      "pmid": "43234745",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234745/"
+    },
+    {
+      "title": "Unintentional Role Drift and the Ethics of Generative AI in Forensic Expert Testimony.",
+      "authors": "MacIntyre MR, Appel JM, Newman AW",
       "published": "2026-12-23",
-      "journal": "Chemical communications (Cambridge, England)",
-      "pmid": "43231293",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43231293/"
+      "journal": "The journal of the American Academy of Psychiatry and the Law",
+      "pmid": "43234468",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234468/"
+    },
+    {
+      "title": "Biologically oriented approaches to orthodontic relapse: pharmacological, biomaterial, and laser-assisted interventions.",
+      "authors": "Xu J, Liu F, Wang T, Tang J, Yang X",
+      "published": "2026-12-23",
+      "journal": "International journal of oral science",
+      "pmid": "43234849",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234849/"
+    },
+    {
+      "title": "Child sexual exploitation and abuse in digital environments: Structure, evolution and gaps of an expanding research field. A multilingual bibliometric analysis using open-access databases (2000-2026).",
+      "authors": "Guardo Rua D",
+      "published": "2026-12-23",
+      "journal": "Child abuse & neglect",
+      "pmid": "43233722",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233722/"
     },
     {
       "title": "From symptom to circuit: a network imbalance framework for visual hallucinations.",
@@ -19,6 +43,70 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43225074/"
     },
     {
+      "title": "An antibiotic-treated mouse model reveals the progression of intestinal botulism.",
+      "authors": "Matsumura T, Kobayashi N, Amatsu S, Saito K, Yamaguchi A",
+      "published": "2026-12-23",
+      "journal": "mSphere",
+      "pmid": "43006869",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43006869/"
+    },
+    {
+      "title": "Craniopharyngioma in a cow in Argentina.",
+      "authors": "Pachiani M, García JA, Scioli MV, Britos G, Barale J",
+      "published": "2026-12-23",
+      "journal": "Journal of veterinary diagnostic investigation : official publication of the American Association of Veterinary Laboratory Diagnosticians, Inc",
+      "pmid": "43235070",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235070/"
+    },
+    {
+      "title": "Phase-adapted dual-phase ratiometric fluorescence platform for on-site monitoring of gas-liquid partitioning sulfides.",
+      "authors": "Wang X, Yang W, Xiong J, Liao L, Zhang J",
+      "published": "2026-12-23",
+      "journal": "Chemical communications (Cambridge, England)",
+      "pmid": "43231293",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43231293/"
+    },
+    {
+      "title": "Functional capacity and reality distortion symptoms in relation to clinical insight in first-episode psychosis and chronic schizophrenia.",
+      "authors": "Borrell J, Pousa E, Gonzalez-Blanch C, Ortiz-García de la Foz V, BACapp and VRFCAT CIBERSAM Group",
+      "published": "2026-12-23",
+      "journal": "Schizophrenia research",
+      "pmid": "43233715",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233715/"
+    },
+    {
+      "title": "Spatial clustering of anti-apolipoprotein A-1 autoantibody levels, environmental exposures, and neighborhood-level years of potential life lost or gained in a Swiss urban population.",
+      "authors": "Jawal L, Fellay N, Pagano S, Marques-Vidal P, Vollenweider P",
+      "published": "2026-12-23",
+      "journal": "Journal of autoimmunity",
+      "pmid": "43233848",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233848/"
+    },
+    {
+      "title": "Ethical, Legal, Organizational, Social, and Environmental Implications of Automated Adverse Drug Reaction Detection: VALIDATE-Informed Scoping Review and Stakeholder Consultation.",
+      "authors": "Delgado J, Toledo-Chávarri A, Torres-Castaño A, Ramos-García V, Abt-Sacks A",
+      "published": "2026-12-23",
+      "journal": "Online journal of public health informatics",
+      "pmid": "43233493",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233493/"
+    },
+    {
+      "title": "Polysaccharide-enhanced thermoresponsive bioadhesive and electroconductive hydrogels: Preliminary assessment for cardiac tissue engineering.",
+      "authors": "Pollini M, Ruggeri M, Tommasino C, Vigani B, Boselli C",
+      "published": "2026-12-23",
+      "journal": "International journal of biological macromolecules",
+      "pmid": "43234251",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234251/"
+    },
+    {
+      "title": "Visualizing Dynamic Risk: Development and Implementation of a Forensic Psychiatry Clinical Dashboard.",
+      "authors": "Koegl CJ, Chu C, Elkhayat M, Simpson AIF, Lo B",
+      "published": "2026-12-23",
+      "journal": "Applied clinical informatics",
+      "pmid": "43234015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234015/"
+    },
+    {
       "title": "Black Phosphorus Nanomaterial and Curcumin for Light Antimicrobial Therapy Against Antibiotic-Resistant Bacteria.",
       "authors": "Amendola G, Soofivand F, Papalini A, Lorenz CD, Di Luca M",
       "published": "2026-12-23",
@@ -27,12 +115,20 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43171732/"
     },
     {
-      "title": "An antibiotic-treated mouse model reveals the progression of intestinal botulism.",
-      "authors": "Matsumura T, Kobayashi N, Amatsu S, Saito K, Yamaguchi A",
+      "title": "Retraction notice to \"Influence of physiological activation on touch DNA deposition and STR profile quality during competitive computer gaming: A forensic pilot study\" [Forensic Sci. Int.: Genet. 87 (2027) 103599].",
+      "authors": "Alketbi SK, Ahmed SR",
       "published": "2026-12-23",
-      "journal": "mSphere",
-      "pmid": "43006869",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43006869/"
+      "journal": "Forensic science international. Genetics",
+      "pmid": "43234725",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234725/"
+    },
+    {
+      "title": "[Application of nanotechnology-enhanced circulating tumor DNA detection in lung cancer].",
+      "authors": "Ji CE, Liu JQ, Zhang CP",
+      "published": "2026-12-23",
+      "journal": "Zhonghua zhong liu za zhi [Chinese journal of oncology]",
+      "pmid": "43235677",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235677/"
     },
     {
       "title": "Ropivacaine-induced local anesthetic systemic toxicity: a 29-year narrative review of published cases.",
@@ -43,116 +139,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43126633/"
     },
     {
-      "title": "Shifting epidemiology of fatal unintentional drowning in Finland: a population-based study of the emerging 'senior risk'.",
-      "authors": "Lunetta P, Haikonen K",
+      "title": "Mixture Complexity Drives Species- and Tissue-Specific Toxicity of Psychiatric Pharmaceuticals in Earthworms.",
+      "authors": "Zhang C, Barron LP, Stürzenbaum SR",
       "published": "2026-12-22",
-      "journal": "Injury prevention : journal of the International Society for Child and Adolescent Injury Prevention",
-      "pmid": "43051968",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43051968/"
-    },
-    {
-      "title": "Fluoro-edenite-induced malignant pleural mesothelioma: Integrating environmental exposure, pathology, molecular biology, and clinical perspectives.",
-      "authors": "La Cava G, Caltabiano R, Loreto C, Lombardo C, Filetti V",
-      "published": "2026-12-22",
-      "journal": "Histology and histopathology",
-      "pmid": "43225053",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43225053/"
-    },
-    {
-      "title": "Self-Referenced Thresholding Strategy for Determining the Consistency of Ink Entries by DESI-MS.",
-      "authors": "Chen Y, Yuan Y, Han X, Wang M, Chen Z",
-      "published": "2026-12-22",
-      "journal": "Analytical chemistry",
-      "pmid": "43165755",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43165755/"
-    },
-    {
-      "title": "Rara Avis: A Candidate Early-Stage Progressive Supranuclear Palsy Marker With Autopsy Validation.",
-      "authors": "Golbe LI",
-      "published": "2026-12-22",
-      "journal": "Neurology",
-      "pmid": "43118378",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43118378/"
-    },
-    {
-      "title": "Proteogenomic analyses uncover the role of RBM22-PNKD axis in hepatocellular carcinoma stemness and mitochondrial respiration.",
-      "authors": "Herman-Sánchez N, Reixachs-Solé M, Closa A, Guerrero-Misas M, Luque RM",
-      "published": "2026-12-22",
-      "journal": "Molecular biomedicine",
-      "pmid": "43224146",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43224146/"
-    },
-    {
-      "title": "A small molecule activates mRNA m6A methylation and suppresses genome instability in vivo.",
-      "authors": "Wang Z, Zheng Z, Li Y, Jiang D, Sheng X",
-      "published": "2026-12-22",
-      "journal": "Molecular therapy : the journal of the American Society of Gene Therapy",
-      "pmid": "43229556",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43229556/"
-    },
-    {
-      "title": "Fatal suicidal acts during and after pregnancy: A 10-year medico-legal analysis of reproductive and psychosocial circumstances.",
-      "authors": "Gökçay H, Dağ MA, Doğan M, Yılmaz ME, Üzün İ",
-      "published": "2026-12-22",
-      "journal": "Journal of forensic sciences",
-      "pmid": "43229387",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43229387/"
-    },
-    {
-      "title": "Programmable diagnostics: Modular design, artificial intelligence, and the path to clinical translation.",
-      "authors": "Jeon H, Cho B, Kim J, Cho E, Lee Y",
-      "published": "2026-12-22",
-      "journal": "Biotechnology advances",
-      "pmid": "43228066",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43228066/"
-    },
-    {
-      "title": "First Identification of Dermal Telocytes and Detailed Epidermal Differentiation in the Dusky Grouper Skin (Epinephelus marginatus): A Histological and Immunofluorescence Analysis.",
-      "authors": "El-Gendy SAA, Ali MAM, Mohamed HM, Rudayni HA, Ez Elarab SM",
-      "published": "2026-12-22",
-      "journal": "Journal of experimental zoology. Part A, Ecological and integrative physiology",
-      "pmid": "43229681",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43229681/"
-    },
-    {
-      "title": "Practicing at the Intersection of Care and Justice: A Scoping Review of Sexual Assault Nurse Examiners' Experiences.",
-      "authors": "Callari Robinson JF, Anderson AA, Luebke J, Wesp L, Kako PM",
-      "published": "2026-12-22",
-      "journal": "Journal of emergency nursing",
-      "pmid": "43231273",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43231273/"
-    },
-    {
-      "title": "Exposure to promoters of e-cigarettes and heated tobacco products among underage students in Italy.",
-      "authors": "Gallus S, Romelli M, Giangreco D, Odone A, Lugo A",
-      "published": "2026-12-22",
-      "journal": "Tobacco control",
-      "pmid": "43119743",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43119743/"
-    },
-    {
-      "title": "Recognition of lane change interaction patterns and risk evolution analysis based on risk perception and spatiotemporal feature fusion.",
-      "authors": "Li G, Chen C, Song R, Qian C, Tang D",
-      "published": "2026-12-22",
-      "journal": "Accident; analysis and prevention",
-      "pmid": "43227601",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43227601/"
-    },
-    {
-      "title": "First detection and characterization of Alongshan virus in Ixodes ricinus ticks from Italy, 2021-2022.",
-      "authors": "Fabi S, Vardeu M, Martini A, Franchin E, Valente E",
-      "published": "2026-12-22",
-      "journal": "Ticks and tick-borne diseases",
-      "pmid": "43227874",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43227874/"
-    },
-    {
-      "title": "The third object: autopsy, language and modernity from the afterlife.",
-      "authors": "Kentish E",
-      "published": "2026-12-22",
-      "journal": "Medical humanities",
-      "pmid": "43039692",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43039692/"
+      "journal": "Environmental science & technology",
+      "pmid": "43156227",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156227/"
     },
     {
       "title": "Using Police Records to Identify Trends of Self-Harm and Suicide From 2017 to 2021 in New South Wales: Text Mining Study.",
@@ -163,20 +155,44 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43226753/"
     },
     {
-      "title": "Incidence and risk factors of acute respiratory illness associated with influenza, COVID-19, and respiratory syncytial virus within a birth cohort study.",
-      "authors": "Bird B, Thorn L, Aminisani N, Wood T, Seeds R",
+      "title": "Unexplained stillbirth and the role of postpartum investigations: A retrospective register-based cohort study in Stockholm 2001-2024.",
+      "authors": "Lundén M, Levin A, Hulthén Varli I, Kopp Kallner H, Åmark H",
       "published": "2026-12-22",
-      "journal": "Journal of virology",
-      "pmid": "42992825",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42992825/"
+      "journal": "Acta obstetricia et gynecologica Scandinavica",
+      "pmid": "43229466",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229466/"
     },
     {
-      "title": "Generative AI for crime scene simulation: A synthetic dataset for forensic object detection.",
-      "authors": "Femi-Adeyinka C, Varol C, Aydogan AF, Tutt ME",
+      "title": "The third object: autopsy, language and modernity from the afterlife.",
+      "authors": "Kentish E",
+      "published": "2026-12-22",
+      "journal": "Medical humanities",
+      "pmid": "43039692",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43039692/"
+    },
+    {
+      "title": "Programmable diagnostics: Modular design, artificial intelligence, and the path to clinical translation.",
+      "authors": "Jeon H, Cho B, Kim J, Cho E, Lee Y",
+      "published": "2026-12-22",
+      "journal": "Biotechnology advances",
+      "pmid": "43228066",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228066/"
+    },
+    {
+      "title": "Suicide in individuals without any detected mental diagnosis: An observational study: Suicide chez les personnes ne présentant aucun diagnostic de trouble de santé mentale : Une étude d'observation.",
+      "authors": "Chan PPM, Danaee E, Men VY, Schaffer A, Steinberg R",
+      "published": "2026-12-22",
+      "journal": "Canadian journal of psychiatry. Revue canadienne de psychiatrie",
+      "pmid": "43226260",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226260/"
+    },
+    {
+      "title": "Experimental validation of timing advance for device-to-cell distance estimation in cellular forensic analysis.",
+      "authors": "Kostanic I, Zec J",
       "published": "2026-12-22",
       "journal": "Journal of forensic sciences",
-      "pmid": "43229318",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43229318/"
+      "pmid": "43229413",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229413/"
     },
     {
       "title": "Risk of Idiopathic Intracranial Hypertension Following Anemia in Young Adults: A Retrospective Cohort TriNetX Database Study.",
@@ -187,28 +203,20 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43056663/"
     },
     {
-      "title": "Evolution of disease concepts in gastroenterology, future perspectives, and the Mexican trajectory.",
-      "authors": "Panduro A, Mariscal-Martinez IM, Roman S, Jose-Abrego A, Martin-Quiñones TS",
+      "title": "The risks of playing doctor: agency, accountability, and trust in the use of clinical AI.",
+      "authors": "Price WN 2nd, Nong P, Shuman AG, Cohen IG",
       "published": "2026-12-22",
-      "journal": "World journal of gastrointestinal pathophysiology",
-      "pmid": "43229994",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43229994/"
+      "journal": "NPJ digital medicine",
+      "pmid": "43228850",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228850/"
     },
     {
-      "title": "Evidential value of waste products from fused filament fabrication for forensic purposes.",
-      "authors": "Stimpson LJV, Robinson B, Langley B",
+      "title": "Metabolic profiling of brain and cerebrospinal fluid in cerebral malaria.",
+      "authors": "Sachdeva C, Forster R, Fazzari M, Rubin M, Kelly L",
       "published": "2026-12-22",
-      "journal": "Journal of forensic sciences",
-      "pmid": "43229366",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43229366/"
-    },
-    {
-      "title": "Diagnostic Accuracy of Clinical Phenotypes for Specific Neuropathologic Diagnosis in Patients With Atypical Parkinsonian Syndromes.",
-      "authors": "Fumi RG, Theilmann Jensen M, Wu LY, Vaughan DP, Khan Z",
-      "published": "2026-12-22",
-      "journal": "Neurology",
-      "pmid": "43118379",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43118379/"
+      "journal": "iScience",
+      "pmid": "43066088",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43066088/"
     },
     {
       "title": "Prenatal RNF213-associated disorder with severe cardiac dysfunction and hydramnios.",
@@ -219,28 +227,20 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43228318/"
     },
     {
-      "title": "Experiences of childhood maltreatment and compulsive sexual behavior in a Canadian sample of adults.",
-      "authors": "Scoglio AAJ, Bőthe B, Kim AH, Nagy L, Koós M",
+      "title": "Self-Referenced Thresholding Strategy for Determining the Consistency of Ink Entries by DESI-MS.",
+      "authors": "Chen Y, Yuan Y, Han X, Wang M, Chen Z",
       "published": "2026-12-22",
-      "journal": "Journal of behavioral addictions",
-      "pmid": "43007345",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43007345/"
+      "journal": "Analytical chemistry",
+      "pmid": "43165755",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165755/"
     },
     {
-      "title": "Mixture Complexity Drives Species- and Tissue-Specific Toxicity of Psychiatric Pharmaceuticals in Earthworms.",
-      "authors": "Zhang C, Barron LP, Stürzenbaum SR",
+      "title": "A small molecule activates mRNA m6A methylation and suppresses genome instability in vivo.",
+      "authors": "Wang Z, Zheng Z, Li Y, Jiang D, Sheng X",
       "published": "2026-12-22",
-      "journal": "Environmental science & technology",
-      "pmid": "43156227",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43156227/"
-    },
-    {
-      "title": "Neuropathologic Correlates of Cognitive Decline in Community-Dwelling Elders Who Die as Centenarians.",
-      "authors": "Mojdeganlou P, Agrawal S, Yu L, Bennett DA, Schneider JA",
-      "published": "2026-12-22",
-      "journal": "Neurology",
-      "pmid": "43077654",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077654/"
+      "journal": "Molecular therapy : the journal of the American Society of Gene Therapy",
+      "pmid": "43229556",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229556/"
     }
   ]
 }
