@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-25T22:15:31.671573Z",
+  "updated": "2026-12-26T03:36:44.446703Z",
   "source": "PubMed",
   "items": [
+    {
+      "title": "Ineupatorolide B alleviates postpartum depression-like behaviors via the gut microbiota-butyrate-brain axis.",
+      "authors": "Duan X, Tian F, Liu W, Yang Y, Gao Y",
+      "published": "2026-12-26",
+      "journal": "European journal of pharmacology",
+      "pmid": "42913991",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42913991/"
+    },
+    {
+      "title": "NTRK2-altered Pilocytic Astrocytoma in a Patient With von Hippel-Lindau Syndrome: Case Report and Literature Review.",
+      "authors": "Frank F, Lent B, Gallus S, Long C, Kuwabara M",
+      "published": "2026-12-25",
+      "journal": "Journal of pediatric hematology/oncology",
+      "pmid": "43241297",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241297/"
+    },
     {
       "title": "Epidemiology and Financial Cost of Public Swimming Pool-Associated Cryptosporidiosis Outbreaks in Australia.",
       "authors": "Babineau M, Ly SL, McAllister J, Larkins A, Dougall S",
@@ -27,44 +43,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43241478/"
     },
     {
-      "title": "NTRK2-altered Pilocytic Astrocytoma in a Patient With von Hippel-Lindau Syndrome: Case Report and Literature Review.",
-      "authors": "Frank F, Lent B, Gallus S, Long C, Kuwabara M",
-      "published": "2026-12-25",
-      "journal": "Journal of pediatric hematology/oncology",
-      "pmid": "43241297",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43241297/"
-    },
-    {
       "title": "Comparative Genomic Analysis of an Emerging Pathogenic Escherichia coli Cryptic Clade I Isolate from Poultry Intestine.",
       "authors": "Zafar K, Rahmat Ullah S, Mehmood K, Ahsan A, Rahman A",
       "published": "2026-12-24",
       "journal": "Microbial pathogenesis",
       "pmid": "43240727",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43240727/"
-    },
-    {
-      "title": "Barriers to Timely Disclosure of Child Sexual Abuse: A Systematic Review Using the Social Ecological Model.",
-      "authors": "Sood S, Bond G, Griffin Z",
-      "published": "2026-12-24",
-      "journal": "Trauma, violence & abuse",
-      "pmid": "43237145",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43237145/"
-    },
-    {
-      "title": "Analytical Strategies for Wastewater-Based Surveillance of Nitazene Opioids: Method Performance, Biomarker Gaps, and Early-Warning Applications-A Scoping Review.",
-      "authors": "Atasoy Aydin A",
-      "published": "2026-12-24",
-      "journal": "Critical reviews in analytical chemistry",
-      "pmid": "43239869",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43239869/"
-    },
-    {
-      "title": "Whole-Body Optoacoustic Tomography Unveils Shape-Directed Organ Targeting Dynamics of Gold Nanostars.",
-      "authors": "Zhang R, Deán-Ben XL, Barmin RA, Mavrakis G, Remlova E",
-      "published": "2026-12-24",
-      "journal": "ACS nano",
-      "pmid": "43234745",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43234745/"
     },
     {
       "title": "Conformational Remodeling of the Cholesterol-Interaction Landscape of TRPV3 Revealed by Multiscale Simulations.",
@@ -83,36 +67,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43241369/"
     },
     {
-      "title": "Percentage-Based Change of Direction Deficit More Directly Measures Change of Direction Ability at the NFL Combine Than Absolute Measures.",
-      "authors": "Mann JB, Doyle BP, Weakley J, Yentes JM, Chengavarayan KP",
+      "title": "Analytical Strategies for Wastewater-Based Surveillance of Nitazene Opioids: Method Performance, Biomarker Gaps, and Early-Warning Applications-A Scoping Review.",
+      "authors": "Atasoy Aydin A",
       "published": "2026-12-24",
-      "journal": "Journal of strength and conditioning research",
-      "pmid": "43240099",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43240099/"
-    },
-    {
-      "title": "Labral preservation and capsular closure improve hip stability: A cadaveric, biomechanical study.",
-      "authors": "Ortiz Monteza J, Espinoza Escudero C, Santos Páucar J, Revilla Cachi B, Castillo Suárez R",
-      "published": "2026-12-24",
-      "journal": "Journal of ISAKOS : joint disorders & orthopaedic sports medicine",
-      "pmid": "43240198",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43240198/"
-    },
-    {
-      "title": "Craniofacial fibro-osseous dysplastic lesions in paleopathological research: A group-based study in four Bronze Age sites from the Northern Caucasus.",
-      "authors": "Gresky J, Berezina N, Stoessel A, Fuchs K",
-      "published": "2026-12-24",
-      "journal": "International journal of paleopathology",
-      "pmid": "43240229",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43240229/"
-    },
-    {
-      "title": "Governing forensic and medico-legal services in Uganda: Fragmented authority across police, health and justice systems.",
-      "authors": "Odulusi D, Apunyo D, Kyokunda LT",
-      "published": "2026-12-24",
-      "journal": "Medicine, science, and the law",
-      "pmid": "43237140",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43237140/"
+      "journal": "Critical reviews in analytical chemistry",
+      "pmid": "43239869",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239869/"
     },
     {
       "title": "Real-Time Detection of Drug-Contaminated Dust Particles Using Single-Particle Mass Spectrometry.",
@@ -123,44 +83,52 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43240214/"
     },
     {
-      "title": "Spatial clustering of anti-apolipoprotein A-1 autoantibody levels, environmental exposures, and neighborhood-level years of potential life lost or gained in a Swiss urban population.",
-      "authors": "Jawal L, Fellay N, Pagano S, Marques-Vidal P, Vollenweider P",
-      "published": "2026-12-23",
-      "journal": "Journal of autoimmunity",
-      "pmid": "43233848",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43233848/"
+      "title": "Labral preservation and capsular closure improve hip stability: A cadaveric, biomechanical study.",
+      "authors": "Ortiz Monteza J, Espinoza Escudero C, Santos Páucar J, Revilla Cachi B, Castillo Suárez R",
+      "published": "2026-12-24",
+      "journal": "Journal of ISAKOS : joint disorders & orthopaedic sports medicine",
+      "pmid": "43240198",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240198/"
     },
     {
-      "title": "Retraction notice to \"Influence of physiological activation on touch DNA deposition and STR profile quality during competitive computer gaming: A forensic pilot study\" [Forensic Sci. Int.: Genet. 87 (2027) 103599].",
-      "authors": "Alketbi SK, Ahmed SR",
-      "published": "2026-12-23",
-      "journal": "Forensic science international. Genetics",
-      "pmid": "43234725",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43234725/"
+      "title": "Governing forensic and medico-legal services in Uganda: Fragmented authority across police, health and justice systems.",
+      "authors": "Odulusi D, Apunyo D, Kyokunda LT",
+      "published": "2026-12-24",
+      "journal": "Medicine, science, and the law",
+      "pmid": "43237140",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237140/"
     },
     {
-      "title": "Unintentional Role Drift and the Ethics of Generative AI in Forensic Expert Testimony.",
-      "authors": "MacIntyre MR, Appel JM, Newman AW",
-      "published": "2026-12-23",
-      "journal": "The journal of the American Academy of Psychiatry and the Law",
-      "pmid": "43234468",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43234468/"
+      "title": "Percentage-Based Change of Direction Deficit More Directly Measures Change of Direction Ability at the NFL Combine Than Absolute Measures.",
+      "authors": "Mann JB, Doyle BP, Weakley J, Yentes JM, Chengavarayan KP",
+      "published": "2026-12-24",
+      "journal": "Journal of strength and conditioning research",
+      "pmid": "43240099",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240099/"
     },
     {
-      "title": "Craniopharyngioma in a cow in Argentina.",
-      "authors": "Pachiani M, García JA, Scioli MV, Britos G, Barale J",
-      "published": "2026-12-23",
-      "journal": "Journal of veterinary diagnostic investigation : official publication of the American Association of Veterinary Laboratory Diagnosticians, Inc",
-      "pmid": "43235070",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43235070/"
+      "title": "Whole-Body Optoacoustic Tomography Unveils Shape-Directed Organ Targeting Dynamics of Gold Nanostars.",
+      "authors": "Zhang R, Deán-Ben XL, Barmin RA, Mavrakis G, Remlova E",
+      "published": "2026-12-24",
+      "journal": "ACS nano",
+      "pmid": "43234745",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234745/"
     },
     {
-      "title": "Polysaccharide-enhanced thermoresponsive bioadhesive and electroconductive hydrogels: Preliminary assessment for cardiac tissue engineering.",
-      "authors": "Pollini M, Ruggeri M, Tommasino C, Vigani B, Boselli C",
-      "published": "2026-12-23",
-      "journal": "International journal of biological macromolecules",
-      "pmid": "43234251",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43234251/"
+      "title": "Craniofacial fibro-osseous dysplastic lesions in paleopathological research: A group-based study in four Bronze Age sites from the Northern Caucasus.",
+      "authors": "Gresky J, Berezina N, Stoessel A, Fuchs K",
+      "published": "2026-12-24",
+      "journal": "International journal of paleopathology",
+      "pmid": "43240229",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240229/"
+    },
+    {
+      "title": "Barriers to Timely Disclosure of Child Sexual Abuse: A Systematic Review Using the Social Ecological Model.",
+      "authors": "Sood S, Bond G, Griffin Z",
+      "published": "2026-12-24",
+      "journal": "Trauma, violence & abuse",
+      "pmid": "43237145",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237145/"
     },
     {
       "title": "Functional capacity and reality distortion symptoms in relation to clinical insight in first-episode psychosis and chronic schizophrenia.",
@@ -171,20 +139,28 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43233715/"
     },
     {
-      "title": "Protective effects of Acacia senegal gum against copper sulfate-induced nephrotoxicity in male rats.",
-      "authors": "Gad El Hak HN, Abomosallam M, ELrayess RA",
+      "title": "Medical malpractice in pediatric care: A nationwide analysis in Türkiye.",
+      "authors": "Şimşeker S, Şimşeker ÖF, Karbuz A",
       "published": "2026-12-23",
-      "journal": "Tissue & cell",
-      "pmid": "43240433",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43240433/"
+      "journal": "Journal of forensic and legal medicine",
+      "pmid": "43240354",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240354/"
     },
     {
-      "title": "Child sexual exploitation and abuse in digital environments: Structure, evolution and gaps of an expanding research field. A multilingual bibliometric analysis using open-access databases (2000-2026).",
-      "authors": "Guardo Rua D",
+      "title": "Retraction notice to \"Influence of physiological activation on touch DNA deposition and STR profile quality during competitive computer gaming: A forensic pilot study\" [Forensic Sci. Int.: Genet. 87 (2027) 103599].",
+      "authors": "Alketbi SK, Ahmed SR",
       "published": "2026-12-23",
-      "journal": "Child abuse & neglect",
-      "pmid": "43233722",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43233722/"
+      "journal": "Forensic science international. Genetics",
+      "pmid": "43234725",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234725/"
+    },
+    {
+      "title": "Black Phosphorus Nanomaterial and Curcumin for Light Antimicrobial Therapy Against Antibiotic-Resistant Bacteria.",
+      "authors": "Amendola G, Soofivand F, Papalini A, Lorenz CD, Di Luca M",
+      "published": "2026-12-23",
+      "journal": "ACS applied materials & interfaces",
+      "pmid": "43171732",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171732/"
     },
     {
       "title": "An antibiotic-treated mouse model reveals the progression of intestinal botulism.",
@@ -203,20 +179,44 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43233493/"
     },
     {
-      "title": "From symptom to circuit: a network imbalance framework for visual hallucinations.",
-      "authors": "Tao H, Chen X, Tao L",
+      "title": "Child sexual exploitation and abuse in digital environments: Structure, evolution and gaps of an expanding research field. A multilingual bibliometric analysis using open-access databases (2000-2026).",
+      "authors": "Guardo Rua D",
       "published": "2026-12-23",
-      "journal": "Reviews in the neurosciences",
-      "pmid": "43225074",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43225074/"
+      "journal": "Child abuse & neglect",
+      "pmid": "43233722",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233722/"
     },
     {
-      "title": "Medical malpractice in pediatric care: A nationwide analysis in Türkiye.",
-      "authors": "Şimşeker S, Şimşeker ÖF, Karbuz A",
+      "title": "Liver nirvana: Injury repair and regeneration led by bioengineering.",
+      "authors": "Wang R, Yang X, Tang X, Wu B, Li H",
       "published": "2026-12-23",
-      "journal": "Journal of forensic and legal medicine",
-      "pmid": "43240354",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43240354/"
+      "journal": "Chinese medical journal",
+      "pmid": "43239637",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239637/"
+    },
+    {
+      "title": "[Application of nanotechnology-enhanced circulating tumor DNA detection in lung cancer].",
+      "authors": "Ji CE, Liu JQ, Zhang CP",
+      "published": "2026-12-23",
+      "journal": "Zhonghua zhong liu za zhi [Chinese journal of oncology]",
+      "pmid": "43235677",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235677/"
+    },
+    {
+      "title": "Phase-adapted dual-phase ratiometric fluorescence platform for on-site monitoring of gas-liquid partitioning sulfides.",
+      "authors": "Wang X, Yang W, Xiong J, Liao L, Zhang J",
+      "published": "2026-12-23",
+      "journal": "Chemical communications (Cambridge, England)",
+      "pmid": "43231293",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43231293/"
+    },
+    {
+      "title": "Spatial clustering of anti-apolipoprotein A-1 autoantibody levels, environmental exposures, and neighborhood-level years of potential life lost or gained in a Swiss urban population.",
+      "authors": "Jawal L, Fellay N, Pagano S, Marques-Vidal P, Vollenweider P",
+      "published": "2026-12-23",
+      "journal": "Journal of autoimmunity",
+      "pmid": "43233848",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233848/"
     },
     {
       "title": "Biologically oriented approaches to orthodontic relapse: pharmacological, biomaterial, and laser-assisted interventions.",
@@ -227,20 +227,20 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43234849/"
     },
     {
-      "title": "Black Phosphorus Nanomaterial and Curcumin for Light Antimicrobial Therapy Against Antibiotic-Resistant Bacteria.",
-      "authors": "Amendola G, Soofivand F, Papalini A, Lorenz CD, Di Luca M",
+      "title": "From symptom to circuit: a network imbalance framework for visual hallucinations.",
+      "authors": "Tao H, Chen X, Tao L",
       "published": "2026-12-23",
-      "journal": "ACS applied materials & interfaces",
-      "pmid": "43171732",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43171732/"
+      "journal": "Reviews in the neurosciences",
+      "pmid": "43225074",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225074/"
     },
     {
-      "title": "Phase-adapted dual-phase ratiometric fluorescence platform for on-site monitoring of gas-liquid partitioning sulfides.",
-      "authors": "Wang X, Yang W, Xiong J, Liao L, Zhang J",
+      "title": "Craniopharyngioma in a cow in Argentina.",
+      "authors": "Pachiani M, García JA, Scioli MV, Britos G, Barale J",
       "published": "2026-12-23",
-      "journal": "Chemical communications (Cambridge, England)",
-      "pmid": "43231293",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43231293/"
+      "journal": "Journal of veterinary diagnostic investigation : official publication of the American Association of Veterinary Laboratory Diagnosticians, Inc",
+      "pmid": "43235070",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235070/"
     }
   ]
 }
