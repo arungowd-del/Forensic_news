@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T04:07:35.187113+00:00",
+  "updated": "2026-12-28T15:18:53.577792+00:00",
   "country": "India",
   "collection": "Indian Forensic Research",
   "window_days": 30,
@@ -91,6 +91,26 @@
       "authors": "Rahul Kaushik, Juhi Sharma, Pankaj Shrivastava, G. K. Mathur, Seema Sharma, Shivani Dixit, R. K. Kumawat",
       "url": "https://doi.org/10.1007/s00414-026-04090-8",
       "doi": "10.1007/s00414-026-04090-8",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Scientific research: Untrustworthy and irreproducible?",
+      "journal": "Indian Journal of Medical Ethics",
+      "published": "2026-12-26",
+      "authors": "Sanjay A Pai",
+      "url": "https://doi.org/10.20529/ijme.2026.078",
+      "doi": "10.20529/ijme.2026.078",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Beyond procedures: Informed consent, therapeutic uncertainty, and the ethics of disclosure in routine paediatric prescribing",
+      "journal": "Indian Journal of Medical Ethics",
+      "published": "2026-12-24",
+      "authors": "Inderdeep Singh Kochar",
+      "url": "https://doi.org/10.20529/ijme.2026.077",
+      "doi": "10.20529/ijme.2026.077",
       "source": "Crossref",
       "country": "India"
     },
