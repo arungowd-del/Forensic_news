@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-29T01:19:34.575775Z",
+  "updated": "2026-12-29T14:05:55.907143Z",
   "source": "PubMed",
   "items": [
+    {
+      "title": "First Usutu virus detections in wild birds in Scotland, 2025.",
+      "authors": "Ionescu AM, Jones B, Bruce RC, Mccraken F, Johnson N",
+      "published": "2026-12-28",
+      "journal": "Medical and veterinary entomology",
+      "pmid": "43244684",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244684/"
+    },
+    {
+      "title": "Filicide versus parricide in Türkiye: Divergent clinical profiles, convergent criminal responsibility opinions.",
+      "authors": "Boylu ME, Sezgin M, Suda MA, Kırbıyık F, Kavla Y",
+      "published": "2026-12-28",
+      "journal": "Medicine, science, and the law",
+      "pmid": "43244873",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244873/"
+    },
+    {
+      "title": "Assessment of the Predictive Value of (68)Ga-PSMA PET and mpMRI in Guiding Radical Prostatectomy Without Biopsy for Clinically Significant Prostate Cancer.",
+      "authors": "Kaba M, Atan A, Bulut EC, Erten KS, Yesil S",
+      "published": "2026-12-28",
+      "journal": "The Prostate",
+      "pmid": "43250110",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250110/"
+    },
     {
       "title": "Uncovering the Unexpected: Diagnostic Contributions of Fetal Autopsy Beyond Prenatal Ultrasonography.",
       "authors": "Sontakke BR, Kirubhanand C, Gathe SAD, Maske SS, Tarnekar AM",
@@ -19,12 +43,20 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43243942/"
     },
     {
-      "title": "First Usutu virus detections in wild birds in Scotland, 2025.",
-      "authors": "Ionescu AM, Jones B, Bruce RC, Mccraken F, Johnson N",
+      "title": "Recognition and Treatment of Primary Aldosteronism in the Updated Guideline Era.",
+      "authors": "Tsai CH, Chang YC, Chang CC, Wu WC, Chang YY",
       "published": "2026-12-28",
-      "journal": "Medical and veterinary entomology",
-      "pmid": "43244684",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43244684/"
+      "journal": "European journal of endocrinology",
+      "pmid": "43244228",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244228/"
+    },
+    {
+      "title": "Lightning Injury Severity Predictor Model.",
+      "authors": "Basu P, Dalal D, Saha S, Dey A",
+      "published": "2026-12-28",
+      "journal": "Annals of African medicine",
+      "pmid": "43250021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250021/"
     },
     {
       "title": "Diagnostic value of myocardial histological changes in sudden cardiac death and other deaths with suspected arrhythmic mechanisms: A systematic review.",
@@ -33,6 +65,14 @@
       "journal": "Medicine, science, and the law",
       "pmid": "43244862",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43244862/"
+    },
+    {
+      "title": "Socio-ecological Drivers of Mosquito Community Dynamics across Urban and Rural Landscapes in Northern Tamil Nadu.",
+      "authors": "Priyadarshini M, Kumar PS, Vaidyanathan R",
+      "published": "2026-12-28",
+      "journal": "Annals of African medicine",
+      "pmid": "43245399",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43245399/"
     },
     {
       "title": "Machine Learning-Enabled Identification of Isomers from High-Resolution Mass Spectrometry Data with Interpretable Fragment Ion Feature.",
@@ -51,30 +91,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43190554/"
     },
     {
-      "title": "Socio-ecological Drivers of Mosquito Community Dynamics across Urban and Rural Landscapes in Northern Tamil Nadu.",
-      "authors": "Priyadarshini M, Kumar PS, Vaidyanathan R",
-      "published": "2026-12-28",
-      "journal": "Annals of African medicine",
-      "pmid": "43245399",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43245399/"
-    },
-    {
-      "title": "Assessment of the Predictive Value of (68)Ga-PSMA PET and mpMRI in Guiding Radical Prostatectomy Without Biopsy for Clinically Significant Prostate Cancer.",
-      "authors": "Kaba M, Atan A, Bulut EC, Erten KS, Yesil S",
-      "published": "2026-12-28",
-      "journal": "The Prostate",
-      "pmid": "43250110",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43250110/"
-    },
-    {
-      "title": "Short-term immobilization in mice triggers neuromuscular alterations and ultrastructural changes counteracted by early rehabilitation.",
-      "authors": "Pietrangelo L, Brasile A, Girolami B, Ravara B, Lupoli M",
-      "published": "2026-12-28",
-      "journal": "European journal of translational myology",
-      "pmid": "43245124",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43245124/"
-    },
-    {
       "title": "Total and cause-specific mortality and disability in patients with substance-induced psychosis: a cohort study in three national registries.",
       "authors": "Rognli EB, Hjorthøj C, Taipale H, Hauge LJ, Erlangsen A",
       "published": "2026-12-28",
@@ -91,28 +107,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43244346/"
     },
     {
-      "title": "Lightning Injury Severity Predictor Model.",
-      "authors": "Basu P, Dalal D, Saha S, Dey A",
+      "title": "Short-term immobilization in mice triggers neuromuscular alterations and ultrastructural changes counteracted by early rehabilitation.",
+      "authors": "Pietrangelo L, Brasile A, Girolami B, Ravara B, Lupoli M",
       "published": "2026-12-28",
-      "journal": "Annals of African medicine",
-      "pmid": "43250021",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43250021/"
-    },
-    {
-      "title": "Recognition and Treatment of Primary Aldosteronism in the Updated Guideline Era.",
-      "authors": "Tsai CH, Chang YC, Chang CC, Wu WC, Chang YY",
-      "published": "2026-12-28",
-      "journal": "European journal of endocrinology",
-      "pmid": "43244228",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43244228/"
-    },
-    {
-      "title": "Filicide versus parricide in Türkiye: Divergent clinical profiles, convergent criminal responsibility opinions.",
-      "authors": "Boylu ME, Sezgin M, Suda MA, Kırbıyık F, Kavla Y",
-      "published": "2026-12-28",
-      "journal": "Medicine, science, and the law",
-      "pmid": "43244873",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43244873/"
+      "journal": "European journal of translational myology",
+      "pmid": "43245124",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43245124/"
     },
     {
       "title": "Structuring and retrieval of veterinary pathology reports using an open-source large language model pipeline.",
@@ -155,14 +155,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43243056/"
     },
     {
-      "title": "Human interaction with AI and algorithmic decision support in forensic identification: A systematic review.",
-      "authors": "Emamhadi M, Nikpour S",
-      "published": "2026-12-26",
-      "journal": "Legal medicine (Tokyo, Japan)",
-      "pmid": "43243657",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43243657/"
-    },
-    {
       "title": "Beyond pollutant removal in healthcare-waste treatment: Environmental fate, risk transfer and ecological safety.",
       "authors": "Ali SS, Khan K, Fars H, Al-Tohamy R, Ali A",
       "published": "2026-12-26",
@@ -171,20 +163,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43242920/"
     },
     {
-      "title": "NTRK2-altered Pilocytic Astrocytoma in a Patient With von Hippel-Lindau Syndrome: Case Report and Literature Review.",
-      "authors": "Frank F, Lent B, Gallus S, Long C, Kuwabara M",
-      "published": "2026-12-25",
-      "journal": "Journal of pediatric hematology/oncology",
-      "pmid": "43241297",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43241297/"
-    },
-    {
-      "title": "Epidemiology and Financial Cost of Public Swimming Pool-Associated Cryptosporidiosis Outbreaks in Australia.",
-      "authors": "Babineau M, Ly SL, McAllister J, Larkins A, Dougall S",
-      "published": "2026-12-25",
-      "journal": "The Journal of infectious diseases",
-      "pmid": "43241294",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43241294/"
+      "title": "Human interaction with AI and algorithmic decision support in forensic identification: A systematic review.",
+      "authors": "Emamhadi M, Nikpour S",
+      "published": "2026-12-26",
+      "journal": "Legal medicine (Tokyo, Japan)",
+      "pmid": "43243657",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243657/"
     },
     {
       "title": "Magnetic resonance imaging characteristics and volumetric assessment of ethylene glycol-methanol-phenol-fixed beagle dog brains.",
@@ -211,28 +195,44 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42661536/"
     },
     {
-      "title": "Hydrogen-Bond Network Regulation in Polyoxometalate-Based Coordination Polymers for Enhanced Proton Conduction.",
-      "authors": "Liu HR, Li Z, Zhu YJ, Cui YM, Wang NH",
-      "published": "2026-12-24",
-      "journal": "Inorganic chemistry",
-      "pmid": "43241369",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43241369/"
+      "title": "NTRK2-altered Pilocytic Astrocytoma in a Patient With von Hippel-Lindau Syndrome: Case Report and Literature Review.",
+      "authors": "Frank F, Lent B, Gallus S, Long C, Kuwabara M",
+      "published": "2026-12-25",
+      "journal": "Journal of pediatric hematology/oncology",
+      "pmid": "43241297",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241297/"
     },
     {
-      "title": "Governing forensic and medico-legal services in Uganda: Fragmented authority across police, health and justice systems.",
-      "authors": "Odulusi D, Apunyo D, Kyokunda LT",
-      "published": "2026-12-24",
-      "journal": "Medicine, science, and the law",
-      "pmid": "43237140",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43237140/"
+      "title": "Epidemiology and Financial Cost of Public Swimming Pool-Associated Cryptosporidiosis Outbreaks in Australia.",
+      "authors": "Babineau M, Ly SL, McAllister J, Larkins A, Dougall S",
+      "published": "2026-12-25",
+      "journal": "The Journal of infectious diseases",
+      "pmid": "43241294",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241294/"
     },
     {
-      "title": "Labral preservation and capsular closure improve hip stability: A cadaveric, biomechanical study.",
-      "authors": "Ortiz Monteza J, Espinoza Escudero C, Santos Páucar J, Revilla Cachi B, Castillo Suárez R",
+      "title": "Comparative Genomic Analysis of an Emerging Pathogenic Escherichia coli Cryptic Clade I Isolate from Poultry Intestine.",
+      "authors": "Zafar K, Rahmat Ullah S, Mehmood K, Ahsan A, Rahman A",
       "published": "2026-12-24",
-      "journal": "Journal of ISAKOS : joint disorders & orthopaedic sports medicine",
-      "pmid": "43240198",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43240198/"
+      "journal": "Microbial pathogenesis",
+      "pmid": "43240727",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240727/"
+    },
+    {
+      "title": "Craniofacial fibro-osseous dysplastic lesions in paleopathological research: A group-based study in four Bronze Age sites from the Northern Caucasus.",
+      "authors": "Gresky J, Berezina N, Stoessel A, Fuchs K",
+      "published": "2026-12-24",
+      "journal": "International journal of paleopathology",
+      "pmid": "43240229",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240229/"
+    },
+    {
+      "title": "Real-Time Detection of Drug-Contaminated Dust Particles Using Single-Particle Mass Spectrometry.",
+      "authors": "Hakkim H, Hehet P, Schmidt M, Dumlao M, Kalamašņikovs A",
+      "published": "2026-12-24",
+      "journal": "Journal of the American Society for Mass Spectrometry",
+      "pmid": "43240214",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240214/"
     },
     {
       "title": "Time toxicity in patients receiving brachytherapy and hormonal therapy for recurrent prostate cancer: a cohort study.",
