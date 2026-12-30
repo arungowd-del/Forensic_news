@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:59:31.698207+00:00",
+  "updated": "2026-12-30T04:26:01.073751+00:00",
   "country": "India",
   "collection": "Indian Forensic Research",
   "window_days": 30,
@@ -11,6 +11,16 @@
       "authors": "Aga Natalis",
       "url": "https://doi.org/10.1177/09710973261514596",
       "doi": "10.1177/09710973261514596",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Informed Consent in Indian Medical Practice: Historical Evolution, Ethical Foundations, Legal Framework and Contemporary Medico-Legal Dilemmas",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "Abhiroop Kumar, Vanshika Malik",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.16",
+      "doi": "10.21088/ijfmp.0974.3383.19426.16",
       "source": "Crossref",
       "country": "India"
     },
@@ -35,12 +45,72 @@
       "country": "India"
     },
     {
+      "title": "From Powder to Pixels: A Framework for Rapid On-Site Latent Fingerprint Identification Using Contactless Imaging and National Biometric Databases in India",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "Zubin Philip, Sankarganesh Arunanchalam",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.7",
+      "doi": "10.21088/ijfmp.0974.3383.19426.7",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "The Role of Pathology in the Detection and Identification of Drugs in Autopsy Tissue",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "Vinod Dhingra",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.1",
+      "doi": "10.21088/ijfmp.0974.3383.19426.1",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Acute Kidney Injury Associated with Paraquat Poisoning: A Rare Presentation",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "Mohammad Abdurrahman Khan, Manisha Verma, Kaweri Dande",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.18",
+      "doi": "10.21088/ijfmp.0974.3383.19426.18",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Pattern and Epidemiological Profile of Cranio Cerebral Trauma Cases in Pedestrian in Road Traffic Accidents: A One Year Autopsy Based Prospective Study",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "Nayan Chavda, Jaiminiben Vasava",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.3",
+      "doi": "10.21088/ijfmp.0974.3383.19426.3",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
       "title": "Correlation of Stature with Hand Length: A Cross-sectional Study Among Medical Students of Shillong, Meghalaya, Who Are Permanent Residents of the North Eastern Region of India",
       "journal": "Journal of Indian Academy of Forensic Medicine",
       "published": "2026-12-22",
       "authors": "Jayanta Talukdar, Diganta Thakuria, Nayan Mani Choudhury, Jularene Durie Khonglah",
       "url": "https://doi.org/10.1177/09710973261508685",
       "doi": "10.1177/09710973261508685",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Knowledge and Attitude toward Forensic Odontology among Undergraduate Dental Students: A Cross-Sectional Study",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "Thaneja R, Manigandan T",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.11",
+      "doi": "10.21088/ijfmp.0974.3383.19426.11",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Profile of Maternal Mortality Cases brought for Autopsy at Tertiary Care Centre: Two year Retrospective Study",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "Andleeb Riyaz, H.S. Tatiya, V.T. Jadhav, Abhijit Bandgar, H.V. Vaidya, Jaydev Thakre, Saurabh Yadav",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.9",
+      "doi": "10.21088/ijfmp.0974.3383.19426.9",
       "source": "Crossref",
       "country": "India"
     },
@@ -61,6 +131,126 @@
       "authors": "Shiv Bhagwan Asopa, Arti Aneja",
       "url": "https://doi.org/10.1177/09710973261514178",
       "doi": "10.1177/09710973261514178",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "A Study of Sudden Death Cases Brought to Mortuary of Civil Hospital, Ahmedabad",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "Jaiminiben Vasava, Nayan Chavda, Rakesh Padmraj",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.6",
+      "doi": "10.21088/ijfmp.0974.3383.19426.6",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Time Elapse Study of DNA Analysis using the Modified Differential Extraction Protocol",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "Rinkal Chaudhary, Kamlesh Kaitholia, Fakhruddin Ali Ahmad, Manish Shandilya",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.15",
+      "doi": "10.21088/ijfmp.0974.3383.19426.15",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Claws of the Wild: Forensic Perspectives on Bear Attack Survivors",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.19",
+      "doi": "10.21088/ijfmp.0974.3383.19426.19",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Evaluation of Prosthetic Wear and Oral Pathological Changes for Forensic Age Estimation: A Cross-Sectional Study",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "Anita Kumari Misra, Sadananda Hota",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.2",
+      "doi": "10.21088/ijfmp.0974.3383.19426.2",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "To Study Survivin Expression in Patients with Colorectal Carcinoma",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "Sathiya Murthy Divyasree, B. Shobana, R. Ajitha",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.10",
+      "doi": "10.21088/ijfmp.0974.3383.19426.10",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Unmasking the Imposter: Medullary Thyroid Carcinoma Presenting as a Multinodular Goitre: A Case Report",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "Vinodini S., Revathi Shree, Priyanka P., S. Fernandez Vinola",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.20",
+      "doi": "10.21088/ijfmp.0974.3383.19426.20",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "When Placental Blood Flow Fails: An Anatomical and Pathological insight into Fetal Vascular Malperfusion",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "Kavya Sudarsan, Mary Anelia, Revathy Sakthimohan, Thanka J",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.17",
+      "doi": "10.21088/ijfmp.0974.3383.19426.17",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Coagulation Profile Abnormalities in Type 2 Diabetes Mellitus Patients and its Association with HBA1C Levels",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "Sathiya Murthy Divyasree, Divyalakshmi P.K., Kavya Sudarsan, Subasri V",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.12",
+      "doi": "10.21088/ijfmp.0974.3383.19426.12",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Sexual Dimorphism and Morphometric Correlation Between Sacral Ala Length and Transverse Diameter of the First Sacral Vertebra",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "Thumma Amar, Aditya Kidiyoor, Shilpa T Patil, Vijayakumar Nair G",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.8",
+      "doi": "10.21088/ijfmp.0974.3383.19426.8",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Comparative analysis of Microbial Succession in Biological Samples Deposited during Summer and Monsoon Seasons: Implications for Season-specific Estimation of Time Since Deposition",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "Shefali Anand, Kunal Kishor",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.14",
+      "doi": "10.21088/ijfmp.0974.3383.19426.14",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Association of Facial Form Using Canine Tooth Dimensions and Intercanine Width: An Odontometric and Craniofacial Anthropometric Analysis in Adult Individuals",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "Anoli Agrawal, Arun Dodamani, Harish Chaitram Jadhav, Sharvari Tadas, Saloni Wankhede, Ankita Gadekar",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.13",
+      "doi": "10.21088/ijfmp.0974.3383.19426.13",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "An Attempt to Quantify the Palmprint Impression from Pen Holding Posture of Hand: A Methodological Approach to Identify the Actual Writer's Identity",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "Shruti Sengupta, Biswarup Dey, Pratichi Bhattacharjee, Ankita Singha, Piyali Das, Arijit Dey",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.5",
+      "doi": "10.21088/ijfmp.0974.3383.19426.5",
       "source": "Crossref",
       "country": "India"
     },
@@ -111,96 +301,6 @@
       "authors": "Sanjay A Pai",
       "url": "https://doi.org/10.20529/ijme.2026.078",
       "doi": "10.20529/ijme.2026.078",
-      "source": "Crossref",
-      "country": "India"
-    },
-    {
-      "title": "Beyond procedures: Informed consent, therapeutic uncertainty, and the ethics of disclosure in routine paediatric prescribing",
-      "journal": "Indian Journal of Medical Ethics",
-      "published": "2026-12-24",
-      "authors": "Inderdeep Singh Kochar",
-      "url": "https://doi.org/10.20529/ijme.2026.077",
-      "doi": "10.20529/ijme.2026.077",
-      "source": "Crossref",
-      "country": "India"
-    },
-    {
-      "title": "Skeletons, consent, and colonial legacies in anatomy education",
-      "journal": "Indian Journal of Medical Ethics",
-      "published": "2026-12-21",
-      "authors": "Snigdha Mishra, Vivek Perumal, Sambit Dash",
-      "url": "https://doi.org/10.20529/ijme.2026.076",
-      "doi": "10.20529/ijme.2026.076",
-      "source": "Crossref",
-      "country": "India"
-    },
-    {
-      "title": "Strengthening Suicide Surveillance and Prevention in India: Multicenter Pilot Testing of a Hospital Autopsy-Based Minimum Data Set and Registry and the Role of Forensic Medicine Experts",
-      "journal": "Cureus",
-      "published": "2026-12-16",
-      "authors": "Nilesh Devraj, Maruti Desai, Nitin S Ninal, Alagarasan Naveen, Ramdas Ransing, Karthi Vignesh Raj K, Sankalp Chanda, Sandeep Nath, Harish K",
-      "url": "https://doi.org/10.7759/cureus.121299",
-      "doi": "10.7759/cureus.121299",
-      "source": "Crossref",
-      "country": "India"
-    },
-    {
-      "title": "The practice of public health at the margins: Reflections on Ramani Atkuri’s Staying Alive",
-      "journal": "Indian Journal of Medical Ethics",
-      "published": "2026-12-15",
-      "authors": "Anand Zachariah",
-      "url": "https://doi.org/10.20529/ijme.2026.075",
-      "doi": "10.20529/ijme.2026.075",
-      "source": "Crossref",
-      "country": "India"
-    },
-    {
-      "title": "Challenges of caring for a mother with dementia",
-      "journal": "Indian Journal of Medical Ethics",
-      "published": "2026-12-07",
-      "authors": "Daksha C Parmar",
-      "url": "https://doi.org/10.20529/ijme.2026.073",
-      "doi": "10.20529/ijme.2026.073",
-      "source": "Crossref",
-      "country": "India"
-    },
-    {
-      "title": "Bobbitt Syndrome Revisited in the Indian Medicolegal Context: A Case Report",
-      "journal": "Journal of Psychosexual Health",
-      "published": "2026-12-17",
-      "authors": "Yogendra Velicharla, Vikash Chandra, Aditya Anand, Mukul Sharma",
-      "url": "https://doi.org/10.1177/26318318261508606",
-      "doi": "10.1177/26318318261508606",
-      "source": "Crossref",
-      "country": "India"
-    },
-    {
-      "title": "Forensic parameters and genetic relationships of the central Indian population based on the 6-dye microreader™ 28 a ID system",
-      "journal": "Legal Medicine",
-      "published": "2026-12-01",
-      "authors": "Pankaj Shrivastava, Shivani Dixit, R.K. Kumawat, Gyaneshwer Chaubey",
-      "url": "https://doi.org/10.1016/j.legalmed.2026.103090",
-      "doi": "10.1016/j.legalmed.2026.103090",
-      "source": "Crossref",
-      "country": "India"
-    },
-    {
-      "title": "Bacteriological Profile of Fatal Burn Cases: An Autopsy-Based Study in Eastern Odisha",
-      "journal": "International Journal of Medical and Biomedical Studies",
-      "published": "2026-12-22",
-      "authors": "Subasini Majhi, Jasoda Majhi, Mohan Kumar Hansda",
-      "url": "https://doi.org/10.32553/ijmbs.v10i12.3724",
-      "doi": "10.32553/ijmbs.v10i12.3724",
-      "source": "Crossref",
-      "country": "India"
-    },
-    {
-      "title": "Aseptic Bone Flap Resorption: Surgeon's Dilemma and a Medico-Legal Challenge",
-      "journal": "Indian Journal of Neurosurgery",
-      "published": "2026-12-18",
-      "authors": "Pawan Choudhary, Prashant K. Chaudhary",
-      "url": "https://doi.org/10.1055/s-0046-1830850",
-      "doi": "10.1055/s-0046-1830850",
       "source": "Crossref",
       "country": "India"
     }
