@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T04:26:01.073751+00:00",
+  "updated": "2026-12-30T13:31:26.883170+00:00",
   "country": "India",
   "collection": "Indian Forensic Research",
   "window_days": 30,
@@ -225,16 +225,6 @@
       "country": "India"
     },
     {
-      "title": "Comparative analysis of Microbial Succession in Biological Samples Deposited during Summer and Monsoon Seasons: Implications for Season-specific Estimation of Time Since Deposition",
-      "journal": "Indian Journal of Forensic Medicine and Pathology",
-      "published": "2026-12-30",
-      "authors": "Shefali Anand, Kunal Kishor",
-      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.14",
-      "doi": "10.21088/ijfmp.0974.3383.19426.14",
-      "source": "Crossref",
-      "country": "India"
-    },
-    {
       "title": "Association of Facial Form Using Canine Tooth Dimensions and Intercanine Width: An Odontometric and Craniofacial Anthropometric Analysis in Adult Individuals",
       "journal": "Indian Journal of Forensic Medicine and Pathology",
       "published": "2026-12-30",
@@ -251,6 +241,16 @@
       "authors": "Shruti Sengupta, Biswarup Dey, Pratichi Bhattacharjee, Ankita Singha, Piyali Das, Arijit Dey",
       "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.5",
       "doi": "10.21088/ijfmp.0974.3383.19426.5",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Comparative analysis of Microbial Succession in Biological Samples Deposited during Summer and Monsoon Seasons: Implications for Season-specific Estimation of Time Since Deposition",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "Shefali Anand, Kunal Kishor",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.14",
+      "doi": "10.21088/ijfmp.0974.3383.19426.14",
       "source": "Crossref",
       "country": "India"
     },
