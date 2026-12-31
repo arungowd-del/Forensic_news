@@ -1,95 +1,7 @@
 {
-  "updated": "2026-12-31T04:02:39.224217Z",
+  "updated": "2026-12-31T13:35:23.280664Z",
   "source": "PubMed",
   "items": [
-    {
-      "title": "Antidepressant-like effects of valproic acid in rodents go back to the 1980s: a comment to enrich the reviewed evidence by Goudarzi et al. (2026) \"Valproic acid effects on stress-induced depression-like behavior in rodent models: a systematic review and meta-analysis\".",
-      "authors": "Fernández-Teruel A",
-      "published": "2026-12-31",
-      "journal": "Stress (Amsterdam, Netherlands)",
-      "pmid": "42530025",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42530025/"
-    },
-    {
-      "title": "Health promotion as relational, practical, and structurally constrained work in forensic psychiatric care: a qualitative study on registered nurses' experiences.",
-      "authors": "Björk A, Basim J, Sundberg M, Hammarström L, Kristiansen L",
-      "published": "2026-12-31",
-      "journal": "International journal of qualitative studies on health and well-being",
-      "pmid": "41961061",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41961061/"
-    },
-    {
-      "title": "Why dentists should return to the anatomy laboratory.",
-      "authors": "Iwanaga J, Kasahara K, Kawazoe Y, Katafuchi M, Okuno S",
-      "published": "2026-12-31",
-      "journal": "Anatomy & cell biology",
-      "pmid": "42957372",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42957372/"
-    },
-    {
-      "title": "Pathogenesis and virulence of cytomegalovirus: Clinical landscape, entry complexes, and cellular immunity.",
-      "authors": "Marrocco R, Simoes C, Benedict CA",
-      "published": "2026-12-31",
-      "journal": "Virulence",
-      "pmid": "43152408",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43152408/"
-    },
-    {
-      "title": "Full-length 16S rRNA nanopore sequencing enables species resolution of Fusobacterium associated with colorectal cancer.",
-      "authors": "Rosenbaum W, Rubio Garcia M, Löfgren-Burström A, Larsson P, Edin S",
-      "published": "2026-12-31",
-      "journal": "Gut microbes",
-      "pmid": "41963777",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41963777/"
-    },
-    {
-      "title": "Identification of genes and pathways associated with chronic restraint stress-induced anxiodepressive-like behaviors in female mice by transcriptomic and genome-wide DNA methylation combinational-analysis.",
-      "authors": "Luo ML, Li YH, Yang YJ, Gao XM",
-      "published": "2026-12-31",
-      "journal": "Stress (Amsterdam, Netherlands)",
-      "pmid": "42671142",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42671142/"
-    },
-    {
-      "title": "External anatomical landmark method for localization of the developing mandibular first molar in postnatal rats: a pilot study.",
-      "authors": "Alwan MH, Ghani BA",
-      "published": "2026-12-31",
-      "journal": "Anatomy & cell biology",
-      "pmid": "43053666",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43053666/"
-    },
-    {
-      "title": "Stature estimation from skull measurements using computed tomography images in a contemporary Thai dry skull sample.",
-      "authors": "Du Z, Navic P, Sinthubua A, Palee P, Mahakkanukrauh P",
-      "published": "2026-12-31",
-      "journal": "Anatomy & cell biology",
-      "pmid": "43015077",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43015077/"
-    },
-    {
-      "title": "Conduct and counter-conduct in everyday patient encounters: a foucauldian interpretation of nurses' lived experiences in forensic psychiatric inpatient care.",
-      "authors": "Hammarström L, Andreassen Devik S",
-      "published": "2026-12-31",
-      "journal": "International journal of qualitative studies on health and well-being",
-      "pmid": "42286873",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42286873/"
-    },
-    {
-      "title": "Early-life microbiota in the LIMIT cohort: unveiling meconium microbiota types beyond maternal lifestyle.",
-      "authors": "El Masri D, Meriggi N, Loperfido F, Bianco I, Ferrara C",
-      "published": "2026-12-31",
-      "journal": "Gut microbes",
-      "pmid": "42552739",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42552739/"
-    },
-    {
-      "title": "Akkermansia muciniphila protects diabetes-associated cognitive decline by enhancing leucine catabolism and suppressing neuronal excessive mitophagy.",
-      "authors": "Ye X, Cai Q, Li Y, You M, Chen J",
-      "published": "2026-12-31",
-      "journal": "Gut microbes",
-      "pmid": "42816131",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42816131/"
-    },
     {
       "title": "Overcoming challenges to conducting global legal epidemiology research.",
       "authors": "Nanyangwe-Moyo T, Weldon I, Clifford Astbury C, Penney TL, Viens AM",
@@ -99,60 +11,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42323703/"
     },
     {
-      "title": "HLA-B27-associated gut microbiota and amino acid perturbations promote ankylosing spondylitis through M1 macrophage activation.",
-      "authors": "Huang T, Yang H, Zhang L, Wang X, Chen Y",
+      "title": "Combining pubic symphysis and rib end morphology for adult male age estimation: a regression approach.",
+      "authors": "Hache M, Ekizoglu O, Baccino E, Loiseau M, Martrille L",
       "published": "2026-12-31",
-      "journal": "Gut microbes",
-      "pmid": "41698880",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41698880/"
-    },
-    {
-      "title": "High-throughput identification of bacterial β-glucuronidase inhibitors using machine learning.",
-      "authors": "Zhang B, Yue H, Skalse A, Sangfuang N, Shorthouse D",
-      "published": "2026-12-31",
-      "journal": "Gut microbes",
-      "pmid": "42249636",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42249636/"
-    },
-    {
-      "title": "Dysregulated microbiota-gut-brain axis induced by intermittent access to palatable food is associated with binge-like eating regardless of obesity development.",
-      "authors": "Aeschlimann L, Nassirnia S, Bouzourene N, Clavien C, Bangerter M",
-      "published": "2026-12-31",
-      "journal": "Gut microbes",
-      "pmid": "43024513",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43024513/"
-    },
-    {
-      "title": "AI-assisted post-mortem classification of vehicle trauma in free-roaming cats using transformer-based large language models.",
-      "authors": "Jo H, Baek JS, Lee D, Kim AY, Lee K",
-      "published": "2026-12-31",
-      "journal": "The veterinary quarterly",
-      "pmid": "42544936",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42544936/"
-    },
-    {
-      "title": "Muribaculum intestinale negatively impacts glioma growth in mice through the toll-like receptor 2.",
-      "authors": "Marrocco F, Cocozza G, Antonangeli F, Khan R, Pietropaolo G",
-      "published": "2026-12-31",
-      "journal": "Gut microbes",
-      "pmid": "41612972",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41612972/"
-    },
-    {
-      "title": "Utility of the brief Patient Health Questionnaire-2 and Generalized Anxiety Disorder-2 screeners for depression and generalized anxiety symptom identification in people with human immunodeficiency virus.",
-      "authors": "Lee GY, Latimer MC, Kelly SM, Verinumbe T, Agee T",
-      "published": "2026-12-31",
-      "journal": "HIV research & clinical practice",
-      "pmid": "41566210",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41566210/"
-    },
-    {
-      "title": "\"You are given space to be yourself\": relational and institutional conditions for health promotion in forensic psychiatric care.",
-      "authors": "Björk A, Hammarström L, Nyman MY, Persson B, Kristiansen L",
-      "published": "2026-12-31",
-      "journal": "International journal of qualitative studies on health and well-being",
-      "pmid": "43153340",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43153340/"
+      "journal": "Anatomy & cell biology",
+      "pmid": "43258967",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258967/"
     },
     {
       "title": "Stage-specific ROMO1 in rheumatoid arthritis: predictive immune insights into the MIF pathway and HLA-DR/IL2RA axis via integrated GWAS, transcriptomic, single-cell, and spatial profiling.",
@@ -163,12 +27,100 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42700177/"
     },
     {
+      "title": "Muribaculum intestinale negatively impacts glioma growth in mice through the toll-like receptor 2.",
+      "authors": "Marrocco F, Cocozza G, Antonangeli F, Khan R, Pietropaolo G",
+      "published": "2026-12-31",
+      "journal": "Gut microbes",
+      "pmid": "41612972",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41612972/"
+    },
+    {
+      "title": "Akkermansia muciniphila protects diabetes-associated cognitive decline by enhancing leucine catabolism and suppressing neuronal excessive mitophagy.",
+      "authors": "Ye X, Cai Q, Li Y, You M, Chen J",
+      "published": "2026-12-31",
+      "journal": "Gut microbes",
+      "pmid": "42816131",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42816131/"
+    },
+    {
+      "title": "Pathogenesis and virulence of cytomegalovirus: Clinical landscape, entry complexes, and cellular immunity.",
+      "authors": "Marrocco R, Simoes C, Benedict CA",
+      "published": "2026-12-31",
+      "journal": "Virulence",
+      "pmid": "43152408",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152408/"
+    },
+    {
+      "title": "Stature estimation from skull measurements using computed tomography images in a contemporary Thai dry skull sample.",
+      "authors": "Du Z, Navic P, Sinthubua A, Palee P, Mahakkanukrauh P",
+      "published": "2026-12-31",
+      "journal": "Anatomy & cell biology",
+      "pmid": "43015077",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43015077/"
+    },
+    {
+      "title": "Identification of genes and pathways associated with chronic restraint stress-induced anxiodepressive-like behaviors in female mice by transcriptomic and genome-wide DNA methylation combinational-analysis.",
+      "authors": "Luo ML, Li YH, Yang YJ, Gao XM",
+      "published": "2026-12-31",
+      "journal": "Stress (Amsterdam, Netherlands)",
+      "pmid": "42671142",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42671142/"
+    },
+    {
+      "title": "HLA-B27-associated gut microbiota and amino acid perturbations promote ankylosing spondylitis through M1 macrophage activation.",
+      "authors": "Huang T, Yang H, Zhang L, Wang X, Chen Y",
+      "published": "2026-12-31",
+      "journal": "Gut microbes",
+      "pmid": "41698880",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41698880/"
+    },
+    {
+      "title": "Health promotion as relational, practical, and structurally constrained work in forensic psychiatric care: a qualitative study on registered nurses' experiences.",
+      "authors": "Björk A, Basim J, Sundberg M, Hammarström L, Kristiansen L",
+      "published": "2026-12-31",
+      "journal": "International journal of qualitative studies on health and well-being",
+      "pmid": "41961061",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41961061/"
+    },
+    {
       "title": "Characterization of the follicular fluid microbiome in endometriosis patients undergoing in vitro fertilization.",
       "authors": "Zhao W, Zhang Y, Ma H, Sun P, Zhang Y",
       "published": "2026-12-31",
       "journal": "Gynecological endocrinology : the official journal of the International Society of Gynecological Endocrinology",
       "pmid": "41508594",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41508594/"
+    },
+    {
+      "title": "AI-assisted post-mortem classification of vehicle trauma in free-roaming cats using transformer-based large language models.",
+      "authors": "Jo H, Baek JS, Lee D, Kim AY, Lee K",
+      "published": "2026-12-31",
+      "journal": "The veterinary quarterly",
+      "pmid": "42544936",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42544936/"
+    },
+    {
+      "title": "Dysregulated microbiota-gut-brain axis induced by intermittent access to palatable food is associated with binge-like eating regardless of obesity development.",
+      "authors": "Aeschlimann L, Nassirnia S, Bouzourene N, Clavien C, Bangerter M",
+      "published": "2026-12-31",
+      "journal": "Gut microbes",
+      "pmid": "43024513",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43024513/"
+    },
+    {
+      "title": "Forensic Entomotoxicology: An Analysis of the Current Status and Necessary Further Developments.",
+      "authors": "Shayya S, Amendt J",
+      "published": "2026-12-31",
+      "journal": "Drug testing and analysis",
+      "pmid": "43259524",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259524/"
+    },
+    {
+      "title": "External anatomical landmark method for localization of the developing mandibular first molar in postnatal rats: a pilot study.",
+      "authors": "Alwan MH, Ghani BA",
+      "published": "2026-12-31",
+      "journal": "Anatomy & cell biology",
+      "pmid": "43053666",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43053666/"
     },
     {
       "title": "Tetrathionate sensing enables Vibrio parahaemolyticus to repress quorum sensing for intestinal colonization.",
@@ -179,20 +131,68 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42878223/"
     },
     {
-      "title": "Trends in Suicide Mortality by Documented Disclosure of Suicidal Intent.",
-      "authors": "Zhang Z, Keyes KM, Sarker A, Tsai AC, Brown TT",
-      "published": "2026-12-30",
-      "journal": "JAMA psychiatry",
-      "pmid": "43257639",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43257639/"
+      "title": "Ectopic Bone in the Tongue due to Mandibular Bone Formation.",
+      "authors": "Utama V, Kawasaki M, Kawasaki K, Kesuma A, Fukushima M",
+      "published": "2026-12-31",
+      "journal": "Oral diseases",
+      "pmid": "43259490",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259490/"
     },
     {
-      "title": "Higher baseline HAI titers reduce seroconversion after PCR-confirmed influenza virus infection.",
-      "authors": "Zhong JC, Touyon L, Lau YC, Au NYM, Bird B",
-      "published": "2026-12-30",
-      "journal": "The Journal of infectious diseases",
-      "pmid": "43256777",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43256777/"
+      "title": "Utility of the brief Patient Health Questionnaire-2 and Generalized Anxiety Disorder-2 screeners for depression and generalized anxiety symptom identification in people with human immunodeficiency virus.",
+      "authors": "Lee GY, Latimer MC, Kelly SM, Verinumbe T, Agee T",
+      "published": "2026-12-31",
+      "journal": "HIV research & clinical practice",
+      "pmid": "41566210",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41566210/"
+    },
+    {
+      "title": "Why dentists should return to the anatomy laboratory.",
+      "authors": "Iwanaga J, Kasahara K, Kawazoe Y, Katafuchi M, Okuno S",
+      "published": "2026-12-31",
+      "journal": "Anatomy & cell biology",
+      "pmid": "42957372",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42957372/"
+    },
+    {
+      "title": "Full-length 16S rRNA nanopore sequencing enables species resolution of Fusobacterium associated with colorectal cancer.",
+      "authors": "Rosenbaum W, Rubio Garcia M, Löfgren-Burström A, Larsson P, Edin S",
+      "published": "2026-12-31",
+      "journal": "Gut microbes",
+      "pmid": "41963777",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41963777/"
+    },
+    {
+      "title": "\"You are given space to be yourself\": relational and institutional conditions for health promotion in forensic psychiatric care.",
+      "authors": "Björk A, Hammarström L, Nyman MY, Persson B, Kristiansen L",
+      "published": "2026-12-31",
+      "journal": "International journal of qualitative studies on health and well-being",
+      "pmid": "43153340",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153340/"
+    },
+    {
+      "title": "Early-life microbiota in the LIMIT cohort: unveiling meconium microbiota types beyond maternal lifestyle.",
+      "authors": "El Masri D, Meriggi N, Loperfido F, Bianco I, Ferrara C",
+      "published": "2026-12-31",
+      "journal": "Gut microbes",
+      "pmid": "42552739",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42552739/"
+    },
+    {
+      "title": "Conduct and counter-conduct in everyday patient encounters: a foucauldian interpretation of nurses' lived experiences in forensic psychiatric inpatient care.",
+      "authors": "Hammarström L, Andreassen Devik S",
+      "published": "2026-12-31",
+      "journal": "International journal of qualitative studies on health and well-being",
+      "pmid": "42286873",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42286873/"
+    },
+    {
+      "title": "High-throughput identification of bacterial β-glucuronidase inhibitors using machine learning.",
+      "authors": "Zhang B, Yue H, Skalse A, Sangfuang N, Shorthouse D",
+      "published": "2026-12-31",
+      "journal": "Gut microbes",
+      "pmid": "42249636",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42249636/"
     },
     {
       "title": "Consolidating cause-of-death evidence for children and adolescents through an updated systematic review and known investigator-tracing.",
@@ -201,6 +201,22 @@
       "journal": "Journal of global health",
       "pmid": "43256881",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43256881/"
+    },
+    {
+      "title": "Identification and functional characterization of ADAM metallopeptidase with thrombospondin type 1 motif 17 (adamts17) as a candidate growth-related gene in giant grouper (Epinephelus lanceolatus).",
+      "authors": "Peng J, Gao C, Li M, Zhou Q, Du K",
+      "published": "2026-12-30",
+      "journal": "International journal of biological macromolecules",
+      "pmid": "43258853",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258853/"
+    },
+    {
+      "title": "Unveiling altered hemorheology in adolescent idiopathic scoliosis: A cross-sectional case-control study.",
+      "authors": "Karip B, Keles A, Mazi AR, Guler EM, Keles P",
+      "published": "2026-12-30",
+      "journal": "Microvascular research",
+      "pmid": "43258655",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258655/"
     },
     {
       "title": "Beyond texture: understanding the impact of rare sugars on flavour and acrylamide formation in biscuits.",
@@ -219,28 +235,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43207606/"
     },
     {
-      "title": "Validation of cadre TopMatch-3D scanners for algorithm-based ballistic evidence triage.",
-      "authors": "Davis M, Hanley E, Homburger N, Marino S, Trevino J",
-      "published": "2026-12-29",
-      "journal": "Journal of forensic sciences",
-      "pmid": "43251907",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43251907/"
-    },
-    {
-      "title": "Forensic sciences without borders.",
-      "authors": "Caruso JL",
-      "published": "2026-12-29",
-      "journal": "Journal of forensic sciences",
-      "pmid": "43252782",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43252782/"
-    },
-    {
-      "title": "Cross-platform toxicity profiling and toxicophore mapping of eight benzodiazepine-related compounds.",
-      "authors": "Jurowski K, Niżnik Ł, Kobylarz D, Fijałkowska O",
-      "published": "2026-12-29",
-      "journal": "Toxicology mechanisms and methods",
-      "pmid": "43252380",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43252380/"
+      "title": "Trends in Suicide Mortality by Documented Disclosure of Suicidal Intent.",
+      "authors": "Zhang Z, Keyes KM, Sarker A, Tsai AC, Brown TT",
+      "published": "2026-12-30",
+      "journal": "JAMA psychiatry",
+      "pmid": "43257639",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257639/"
     }
   ]
 }
