@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:00:34.074112+00:00",
+  "updated": "2027-01-01T04:51:30.519948+00:00",
   "country": "India",
   "collection": "Indian Forensic Research",
   "window_days": 30,
@@ -215,22 +215,22 @@
       "country": "India"
     },
     {
-      "title": "Sexual Dimorphism and Morphometric Correlation Between Sacral Ala Length and Transverse Diameter of the First Sacral Vertebra",
-      "journal": "Indian Journal of Forensic Medicine and Pathology",
-      "published": "2026-12-30",
-      "authors": "Thumma Amar, Aditya Kidiyoor, Shilpa T Patil, Vijayakumar Nair G",
-      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.8",
-      "doi": "10.21088/ijfmp.0974.3383.19426.8",
-      "source": "Crossref",
-      "country": "India"
-    },
-    {
       "title": "Comparative analysis of Microbial Succession in Biological Samples Deposited during Summer and Monsoon Seasons: Implications for Season-specific Estimation of Time Since Deposition",
       "journal": "Indian Journal of Forensic Medicine and Pathology",
       "published": "2026-12-30",
       "authors": "Shefali Anand, Kunal Kishor",
       "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.14",
       "doi": "10.21088/ijfmp.0974.3383.19426.14",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Sexual Dimorphism and Morphometric Correlation Between Sacral Ala Length and Transverse Diameter of the First Sacral Vertebra",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "Thumma Amar, Aditya Kidiyoor, Shilpa T Patil, Vijayakumar Nair G",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.8",
+      "doi": "10.21088/ijfmp.0974.3383.19426.8",
       "source": "Crossref",
       "country": "India"
     },
@@ -275,16 +275,6 @@
       "country": "India"
     },
     {
-      "title": "Prevalence, Pattern and Outcome of Blunt Thoraco-Abdominal Injuries: A Retrospective Study from a Tertiary Care Centre",
-      "journal": "Indian Journal of Forensic Medicine and Pathology",
-      "published": "2026-12-01",
-      "authors": "Pratibha R Kulkarni, Raghavendra B Kotabagi",
-      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.4",
-      "doi": "10.21088/ijfmp.0974.3383.19426.4",
-      "source": "Crossref",
-      "country": "India"
-    },
-    {
       "title": "An autopsy-based study of gross pathology of heart in deceased individuals at Civil Hospital, Ahmedabad, India",
       "journal": "Sri Lanka Journal of Forensic Medicine, Science &amp; Law",
       "published": "2026-12-30",
@@ -301,6 +291,16 @@
       "authors": "Sanjay A Pai",
       "url": "https://doi.org/10.20529/ijme.2026.078",
       "doi": "10.20529/ijme.2026.078",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Beyond procedures: Informed consent, therapeutic uncertainty, and the ethics of disclosure in routine paediatric prescribing",
+      "journal": "Indian Journal of Medical Ethics",
+      "published": "2026-12-24",
+      "authors": "Inderdeep Singh Kochar",
+      "url": "https://doi.org/10.20529/ijme.2026.077",
+      "doi": "10.20529/ijme.2026.077",
       "source": "Crossref",
       "country": "India"
     }
