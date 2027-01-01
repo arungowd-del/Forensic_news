@@ -1,38 +1,86 @@
 {
-  "updated": "2027-01-01T04:20:20.587386Z",
+  "updated": "2027-01-01T14:03:06.987322Z",
   "source": "PubMed",
   "items": [
     {
-      "title": "Mobbing and Workers' Health: A Narrative Review of Psychophysical Outcomes and Medico-Legal Implications.",
-      "authors": "Cecannecchia C, De Simone S, Bellomo A, Cipolloni L, Cioffi A",
+      "title": "Clinicoepidemiologic Profile of Oral Kaposi Sarcoma in People Living With HIV: A Systematic Review and Meta-Analysis.",
+      "authors": "Otávio E, Badaró RF, Rodrigues DPM, Silva GM, de Arruda JAA",
+      "published": "2027-01-01",
+      "journal": "Head & neck",
+      "pmid": "42897633",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42897633/"
+    },
+    {
+      "title": "Assessing the role of pharmacists in drug poisoning prevention: a structured narrative review.",
+      "authors": "Al-Hur A, Madkhali F, Alharthi R, Alharbi H, Alghamdi L",
       "published": "2027-01-01",
       "journal": "La Clinica terapeutica",
-      "pmid": "43170620",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43170620/"
+      "pmid": "43170636",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170636/"
     },
     {
-      "title": "Care in the Aftermath: A Scoping Review of Acute Sexual Assault Response Models and Their Documented Effects.",
-      "authors": "Sitoh A, Whitehouse C",
+      "title": "Assessment of Ankle Ossification for Forensic Age Estimation via 3.0 T MRI: A Preliminary Study.",
+      "authors": "Altinsoy HB, Has B, Gurses MS, Ozel MA",
       "published": "2027-01-01",
-      "journal": "Trauma, violence & abuse",
-      "pmid": "41618845",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41618845/"
+      "journal": "RoFo : Fortschritte auf dem Gebiete der Rontgenstrahlen und der Nuklearmedizin",
+      "pmid": "41985468",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41985468/"
     },
     {
-      "title": "Retrospective analysis of heroin and 6-acetylmorphine in fingerprints: Toward multi-drug detection.",
-      "authors": "Jang M, Costa C, Bailey M",
+      "title": "Cerebrospinal fluid-based Onco-mNGS for the identification of neoplastic meningitis: CNV profiling and exploratory microbial analysis.",
+      "authors": "Gao D, Fang K, Jiang X, Ren R, Zhang Y",
       "published": "2027-01-01",
-      "journal": "Forensic science international",
-      "pmid": "42987651",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42987651/"
+      "journal": "Journal of microbiological methods",
+      "pmid": "42926070",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42926070/"
     },
     {
-      "title": "IBDKinship: An LR-based kinship analysis method for distant relatives up to the seventh degree using IBD segments.",
-      "authors": "Chen J, Ji X, Chi L, Xiong M, Wu L",
+      "title": "Inheritance patterns of mitochondrial DNA in multi-generational maternal pedigrees: Insights from mitochondrial whole-genome sequencing.",
+      "authors": "Lun M, Yang X, Xiao G, Xu Q, Liu C",
       "published": "2027-01-01",
       "journal": "Forensic science international. Genetics",
-      "pmid": "42531991",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42531991/"
+      "pmid": "42296931",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42296931/"
+    },
+    {
+      "title": "Prevalence of unruptured intracranial aneurysms in Finland and Norway: a systematic review and meta-analysis of population-based and high-risk cohorts.",
+      "authors": "Bahadori AR, Raja C, Yazdi N, Zamotin V, Laakso A",
+      "published": "2027-01-01",
+      "journal": "Brain & spine",
+      "pmid": "43249356",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43249356/"
+    },
+    {
+      "title": "Paleoproteomics and public health: From ancient patients to current sanitary issues.",
+      "authors": "Rinifa A, Charlier P",
+      "published": "2027-01-01",
+      "journal": "Annales pharmaceutiques francaises",
+      "pmid": "43057515",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43057515/"
+    },
+    {
+      "title": "Generalizability of cloud-based AI software for anterior tooth segmentation in multicenter CBCT datasets: an external validation study.",
+      "authors": "Adiverci GC, Julião ELD, Leite AF, Neves FS, Fontenele RC",
+      "published": "2027-01-01",
+      "journal": "Journal of dentistry",
+      "pmid": "42637207",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42637207/"
+    },
+    {
+      "title": "Leveraging microhaplotype information from hybridization capture SNP panels to enhance pairwise kinship inference.",
+      "authors": "Wang H, Shan T, Wang Y, Hou T, Yang C",
+      "published": "2027-01-01",
+      "journal": "Forensic science international. Genetics",
+      "pmid": "42275995",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42275995/"
+    },
+    {
+      "title": "Acute hepatic necrosis associated with Trema micranthum poisoning in cattle in Brazil.",
+      "authors": "Silva WDM, Sabino L, Gottardi LM, Rondon JAOP, Souza MA",
+      "published": "2027-01-01",
+      "journal": "Journal of veterinary diagnostic investigation : official publication of the American Association of Veterinary Laboratory Diagnosticians, Inc",
+      "pmid": "42725635",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42725635/"
     },
     {
       "title": "Activation by statins unveils two putative agonist binding sites in the pore domain of TRPA1.",
@@ -43,12 +91,44 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42833425/"
     },
     {
-      "title": "FMR1-associated diminished ovarian reserve: reduced oocyte yield without loss of per-embryo ploidy.",
-      "authors": "Fouks Y, Morse B, Stern C, Kirshenbaum M, Lalioti M",
+      "title": "Irisin as a multi-target renoprotective mediator in chronic kidney disease: from molecular mechanisms to therapeutic perspectives.",
+      "authors": "Bandral SS, Ahuja S, Singh TG, Kaur R",
       "published": "2027-01-01",
-      "journal": "Fertility and sterility",
-      "pmid": "42772432",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42772432/"
+      "journal": "Clinica chimica acta; international journal of clinical chemistry",
+      "pmid": "42303153",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42303153/"
+    },
+    {
+      "title": "Targeted Screening of Traditional and Novel Stimulants in Dried Blood Spots Using LC-MS/MS.",
+      "authors": "Hintermeister J, Geraldo de Campos E",
+      "published": "2027-01-01",
+      "journal": "Methods in molecular biology (Clifton, N.J.)",
+      "pmid": "42965825",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42965825/"
+    },
+    {
+      "title": "Evaluation of AutoMate and EZ2 extraction methods with surface cleaning pretreatments for ancient DNA recovery from pre-Hispanic individual using STR and SNP analyses.",
+      "authors": "Navarro-Romero MT, Aguirre-Samudio AJ, Martínez-Campos C, Hernández-Ramírez D, Martínez-Romero W",
+      "published": "2027-01-01",
+      "journal": "Forensic science international. Genetics",
+      "pmid": "42263326",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42263326/"
+    },
+    {
+      "title": "Progressive Pulmonary Alveolar Proteinosis Diagnosis Masking Pneumonic Lung Carcinoma: Anchoring Bias in Critical Care.",
+      "authors": "Wheeler D, Murray R, Legesse T, Mesa H",
+      "published": "2027-01-01",
+      "journal": "Cytopathology : official journal of the British Society for Clinical Cytology",
+      "pmid": "42452796",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42452796/"
+    },
+    {
+      "title": "Comparison of key diagnostics for probabilistic interpretation of STR mixture data generated with length-based and MPS methodologies.",
+      "authors": "Duke K, Cuenca D, Cheng K, Wallin J",
+      "published": "2027-01-01",
+      "journal": "Forensic science international. Genetics",
+      "pmid": "42372428",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42372428/"
     },
     {
       "title": "Coupled compressible flow and hyperelastic deformation in gas-driven channels within brain tissue with forensic applications.",
@@ -59,188 +139,108 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42901133/"
     },
     {
-      "title": "Drug consumption pattern of drivers causing traffic accidents with a motor vehicle in Hungary (2014-2023).",
-      "authors": "Kovács K, Hidvégi E, Rárosi F, Berkecz R, Kereszty ÉM",
+      "title": "Prevalence of 37 Psychoactive Substances in Hair of Suicide Victims in 2020-2021: Development and Validation of a New Liquid Chromatography-Tandem Mass Spectrometry Method.",
+      "authors": "Haddad LPE, Rodrigues LC, Martins AF, Oliveira KD, Lanaro R",
       "published": "2027-01-01",
-      "journal": "Forensic science international",
-      "pmid": "42998650",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42998650/"
+      "journal": "Journal of separation science",
+      "pmid": "43256871",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256871/"
     },
     {
-      "title": "Targeting RET in advanced thyroid cancers.",
-      "authors": "Jungels C, Costante G",
+      "title": "Engineering a highly active thermophilic F(1)-ATPase through a homolog-guided and machine-learning-assisted approach.",
+      "authors": "Kobayashi R, Miyake K, Oya T, Ueno H, Saito Y",
       "published": "2027-01-01",
-      "journal": "Current opinion in oncology",
-      "pmid": "43070838",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43070838/"
+      "journal": "Protein science : a publication of the Protein Society",
+      "pmid": "43252620",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252620/"
     },
     {
-      "title": "Genomic and proteomic insights into hidradenitis suppurativa.",
-      "authors": "Argyropoulou M, Stylianakis E, Ricaño-Ponce I, Keur N, Kanni T",
+      "title": "Spontaneous metastatic mammary carcinomas in 2 capuchin monkeys: pathology and immunohistochemical findings with a brief literature review.",
+      "authors": "Macêdo IL, Cerqueira LA, G Fonseca YN, Souza AR, G L Chisté AL",
       "published": "2027-01-01",
-      "journal": "Journal of the European Academy of Dermatology and Venereology : JEADV",
-      "pmid": "41793208",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41793208/"
+      "journal": "Journal of veterinary diagnostic investigation : official publication of the American Association of Veterinary Laboratory Diagnosticians, Inc",
+      "pmid": "42698194",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42698194/"
     },
     {
-      "title": "A Case of Ovarian Primary Solid Pseudopapillary Neoplasm With Multiple Organ Metastases.",
-      "authors": "Ebihara H, Kouchi Y, Nakama K, Okuya R, Horikoshi T",
+      "title": "Litigation After Sport-Related Fatalities in US Middle School, High School, and Collegiate Athletes: A Retrospective Review.",
+      "authors": "Meyer CM, Kucera KL, Winkelmann ZK, Scarneo-Miller SE, Osborne B",
       "published": "2027-01-01",
-      "journal": "International journal of gynecological pathology : official journal of the International Society of Gynecological Pathologists",
-      "pmid": "41744282",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41744282/"
+      "journal": "The American journal of sports medicine",
+      "pmid": "43263930",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263930/"
     },
     {
-      "title": "Transcriptional Control as a Therapeutic Strategy in Acute Myeloid Leukemia.",
-      "authors": "Ilmi AN, Nugroho RA, Junedi S, Goto H",
-      "published": "2027-01-01",
-      "journal": "Oncology research",
-      "pmid": "43225282",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43225282/"
-    },
-    {
-      "title": "Preventive versus therapeutic effects of sildenafil in an experimental model of aluminum chloride-induced lung injury in albino rats.",
-      "authors": "Boushra AF, Salama A, Alhelf M, Ouais GN, El Amin Ali AM",
-      "published": "2027-01-01",
-      "journal": "The international journal of biochemistry & cell biology",
-      "pmid": "43160512",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43160512/"
-    },
-    {
-      "title": "Determination of Drugs of Abuse and Psychoactive Medications in Oral Fluid by LC-MS/MS.",
-      "authors": "de-Castro-Ríos A, Lendoiro E",
+      "title": "Determination of Tryptamines in Biological Specimens.",
+      "authors": "Varì MR, Aquilina V, Di Trana A, Minutillo A, Pellegrini M",
       "published": "2027-01-01",
       "journal": "Methods in molecular biology (Clifton, N.J.)",
-      "pmid": "42965816",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42965816/"
+      "pmid": "42965823",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42965823/"
     },
     {
-      "title": "Identification of Leachates from Synthetic and Modified Natural Textiles During in Vitro Human Digestion.",
-      "authors": "Dawson AL, Kerr E, Stockwell S, Beale DJ, Bose U",
+      "title": "Calibrating public genome archives for AMR surveillance: Four decades of redundancy-aware phylogenomics of pandemic Escherichia coli ST131.",
+      "authors": "White RT, Biggs PJ, Burgess SA, Collis RM, Cookson AL",
       "published": "2027-01-01",
-      "journal": "Environmental pollution (Barking, Essex : 1987)",
-      "pmid": "43020251",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43020251/"
+      "journal": "Drug resistance updates : reviews and commentaries in antimicrobial and anticancer chemotherapy",
+      "pmid": "42981809",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42981809/"
     },
     {
-      "title": "Global, regional, and national burden of gallbladder and biliary diseases in 204 countries and territories, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023.",
-      "authors": "GBD 2023 Gallbladder and Biliary Disease Collaborators",
-      "published": "2027-01-01",
-      "journal": "The lancet. Gastroenterology & hepatology",
-      "pmid": "42982068",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42982068/"
-    },
-    {
-      "title": "Simultaneous Quantification of Δ(9)-Tetrahydrocannabinol, 11-Hydroxy-Δ(9)-Tetrahydrocannabinol, and 11-Nor-9-Carboxy-Δ(9)-Tetrahydrocannabinol in Human Urine by Gas Chromatography-Mass Spectrometry (GC-MS) Following Tandem Enzyme-Alkaline Hydrolysis and Solid-Phase Extraction.",
-      "authors": "Fernández N, Marossero M, Quiroga PN",
-      "published": "2027-01-01",
-      "journal": "Methods in molecular biology (Clifton, N.J.)",
-      "pmid": "42965810",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42965810/"
-    },
-    {
-      "title": "PDFormer: A Multimodal Transformer for Quantifying Motor Symptom Severity in Parkinson's Disease.",
-      "authors": "Li Y, Ahmed M, Ba F, Gong M, Cheng L",
-      "published": "2027-01-01",
-      "journal": "Medical image analysis",
-      "pmid": "42785226",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42785226/"
-    },
-    {
-      "title": "The Secretome of menstrual blood-derived endometrial stem cells ameliorates chemotherapy-induced ovarian injury by inhibiting necroptosis via the HSPA8-ATRIP axis.",
-      "authors": "Liu Y, Sun Y, Zhao J, Wang Y, Xu D",
-      "published": "2027-01-01",
-      "journal": "Cellular signalling",
-      "pmid": "42874831",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42874831/"
-    },
-    {
-      "title": "Expanding amelogenin peptide panels to address target-specific loss in enamel-based sex determination.",
-      "authors": "Gorshkov V, Nielsen KN, Elleskov SN, Pedersen DD, Kjeldsen F",
-      "published": "2027-01-01",
-      "journal": "Methods (San Diego, Calif.)",
-      "pmid": "42957076",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42957076/"
-    },
-    {
-      "title": "Determination of Novel Psychoactive Substances in Hair.",
-      "authors": "Hwang S, Pego AMF",
-      "published": "2027-01-01",
-      "journal": "Methods in molecular biology (Clifton, N.J.)",
-      "pmid": "42965821",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42965821/"
-    },
-    {
-      "title": "Development and Validation of a Model for Predicting MYC Rearrangement in Large B-Cell Lymphoma: Integrating Clinicopathological and Morphological Features.",
-      "authors": "Tang W, Xie H, He H, Chen Y, Zhao M",
-      "published": "2027-01-01",
-      "journal": "Hematological oncology",
-      "pmid": "43253190",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43253190/"
-    },
-    {
-      "title": "Tissue-Specific Insulin Resistance Pattern Underlies Heterogeneous Disease Severity and Complications in MASLD.",
-      "authors": "Teng L, Luo L, Shao C, Sun Y, Lai J",
-      "published": "2027-01-01",
-      "journal": "Journal of the American Nutrition Association",
-      "pmid": "42899947",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42899947/"
-    },
-    {
-      "title": "Prediction of age using shotgun metagenomic sequencing and random forest algorithm based on cadaveric colon.",
-      "authors": "Su K, Wu D, Xia Y, Tian S, Li C",
-      "published": "2027-01-01",
-      "journal": "Forensic science international",
-      "pmid": "42843234",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42843234/"
-    },
-    {
-      "title": "Presepsin outperforms conventional biomarkers for Sepsis diagnosis and 30-day mortality prediction: A multicenter prospective study in a north African ICU cohort.",
-      "authors": "Allam I, Derdoum A, Said A, Boussaha H, Merah F",
-      "published": "2027-01-01",
-      "journal": "Clinica chimica acta; international journal of clinical chemistry",
-      "pmid": "42364890",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42364890/"
-    },
-    {
-      "title": "Thematic analysis of portable medical summaries: Pediatric to adult transition.",
-      "authors": "Noel C, Blair S, Dornbush S, Molloy M, Peterson R",
-      "published": "2027-01-01",
-      "journal": "Health care transitions",
-      "pmid": "43151713",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43151713/"
-    },
-    {
-      "title": "Patterns and trends of maternal mortality, Sierra Leone 2018-2024.",
-      "authors": "Meh C, Hailu BG, Assalif A, Gelband H, Carshon-Marsh R",
-      "published": "2027-01-01",
-      "journal": "Bulletin of the World Health Organization",
-      "pmid": "43261524",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43261524/"
-    },
-    {
-      "title": "Tannic acid-serum albumin (TASA) complex maintains cell viability and protects from oxidative damage during hypothermic preservation.",
-      "authors": "Chaudhary D, Puspitasari IF, Kim JY, Lee JH, Kausar R",
-      "published": "2027-01-01",
-      "journal": "Theranostics",
-      "pmid": "43106755",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43106755/"
-    },
-    {
-      "title": "Effects of heat-induced DNA degradation on STR and Y-STR profiling: Limitations of the degradation index.",
-      "authors": "Nakao S, Mori K, Yoshida J, Kitagawa M, Suzuki K",
+      "title": "Advancing justice: Insights from exceptional cases.",
+      "authors": "Prieto L, Parson W",
       "published": "2027-01-01",
       "journal": "Forensic science international. Genetics",
-      "pmid": "42501587",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42501587/"
+      "pmid": "42309884",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42309884/"
     },
     {
-      "title": "Genome-wide identification of a MINK1 variant associated with asymptomatic paroxysmal atrial fibrillation.",
-      "authors": "Okamura S, Furutani M, Nakashima M, Oda N, Tokuyama T",
+      "title": "Fusarium thoracic spondylodiscitis in an immunocompromised patient: A rare case with imaging-pathologic correlation.",
+      "authors": "Savarese LG, Herrero CFPDS, Pádua JDB, Nogueira-Barbosa MH",
       "published": "2027-01-01",
-      "journal": "Heart rhythm",
-      "pmid": "42476390",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42476390/"
+      "journal": "Radiology case reports",
+      "pmid": "43214379",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214379/"
+    },
+    {
+      "title": "A multi-resolution hybrid deep feature extraction and ensemble learning framework for OCT-based methamphetamine addiction detection.",
+      "authors": "Bayrak M, Dal D, Barua PD, Dogan S, Tuncer T",
+      "published": "2027-01-01",
+      "journal": "Psychiatry research. Neuroimaging",
+      "pmid": "42743688",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42743688/"
+    },
+    {
+      "title": "Psychiatric Assessment of Patients with Suicidal Attempt Admitted in a Tertiary Care Hospital of Bangladesh.",
+      "authors": "Ahamed F, Khan MK, Ferdous J, Akhter S, Kamrul-Hasan AB",
+      "published": "2027-01-01",
+      "journal": "Mymensingh medical journal : MMJ",
+      "pmid": "43259152",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259152/"
+    },
+    {
+      "title": "Attention-based deep learning in forensic anthropology: Validation of YOLOv12 architecture for automated skeletal fracture detection.",
+      "authors": "Çatak C, Ocak M",
+      "published": "2027-01-01",
+      "journal": "Forensic science international",
+      "pmid": "42950783",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42950783/"
+    },
+    {
+      "title": "Synergistic integration of forensic transcriptome and microbiome: A robust multi-marker strategy combined with machine learning for accurate body fluid identification.",
+      "authors": "Wang X, Liang Q, Yuan X, Cai M, Zhu B",
+      "published": "2027-01-01",
+      "journal": "Forensic science international. Genetics",
+      "pmid": "42531989",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42531989/"
+    },
+    {
+      "title": "Detection of Piperazines in Biological Samples Using Solid-Phase Extraction and Solid-Phase Microextraction by Gas Chromatography-Mass Spectrometry.",
+      "authors": "Costa S, Rosendo LM",
+      "published": "2027-01-01",
+      "journal": "Methods in molecular biology (Clifton, N.J.)",
+      "pmid": "42965824",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42965824/"
     }
   ]
 }
