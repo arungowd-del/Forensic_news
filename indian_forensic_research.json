@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:05:02.047099+00:00",
+  "updated": "2027-01-02T04:20:00.939702+00:00",
   "country": "India",
   "collection": "Indian Forensic Research",
   "window_days": 30,
@@ -215,22 +215,22 @@
       "country": "India"
     },
     {
-      "title": "Comparative analysis of Microbial Succession in Biological Samples Deposited during Summer and Monsoon Seasons: Implications for Season-specific Estimation of Time Since Deposition",
-      "journal": "Indian Journal of Forensic Medicine and Pathology",
-      "published": "2026-12-30",
-      "authors": "Shefali Anand, Kunal Kishor",
-      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.14",
-      "doi": "10.21088/ijfmp.0974.3383.19426.14",
-      "source": "Crossref",
-      "country": "India"
-    },
-    {
       "title": "Sexual Dimorphism and Morphometric Correlation Between Sacral Ala Length and Transverse Diameter of the First Sacral Vertebra",
       "journal": "Indian Journal of Forensic Medicine and Pathology",
       "published": "2026-12-30",
       "authors": "Thumma Amar, Aditya Kidiyoor, Shilpa T Patil, Vijayakumar Nair G",
       "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.8",
       "doi": "10.21088/ijfmp.0974.3383.19426.8",
+      "source": "Crossref",
+      "country": "India"
+    },
+    {
+      "title": "Comparative analysis of Microbial Succession in Biological Samples Deposited during Summer and Monsoon Seasons: Implications for Season-specific Estimation of Time Since Deposition",
+      "journal": "Indian Journal of Forensic Medicine and Pathology",
+      "published": "2026-12-30",
+      "authors": "Shefali Anand, Kunal Kishor",
+      "url": "https://doi.org/10.21088/ijfmp.0974.3383.19426.14",
+      "doi": "10.21088/ijfmp.0974.3383.19426.14",
       "source": "Crossref",
       "country": "India"
     },
